@@ -11759,18 +11759,18 @@
       "home_team_id": 25,
       "away_team_id": 19,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 38,
-      "away_score": 72,
+      "home_score": 42,
+      "away_score": 77,
       "period_scores": {
         "home": [
           21,
           17,
-          0
+          4
         ],
         "away": [
           30,
           38,
-          4
+          9
         ]
       },
       "vegas_spread": 6.5,
@@ -11795,14 +11795,14 @@
       "home_team_id": 4,
       "away_team_id": 3,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 16,
-      "away_score": 21,
+      "home_score": 18,
+      "away_score": 27,
       "period_scores": {
         "home": [
-          16
+          18
         ],
         "away": [
-          21
+          27
         ]
       },
       "vegas_spread": -6.5,
@@ -11855,7 +11855,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 12.5,
+      "vegas_spread": 13.5,
       "vegas_total": 222.5,
       "home_team": {
         "code": "MIL",
@@ -11930,8 +11930,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 3.5,
+      "vegas_total": 229.5,
       "home_team": {
         "code": "MEM",
         "full_name": "Memphis Grizzlies",
@@ -116171,14 +116171,14 @@
         "home_team_id": 4,
         "away_team_id": 3,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 16,
-        "away_score": 21,
+        "home_score": 18,
+        "away_score": 27,
         "period_scores": {
           "home": [
-            16
+            18
           ],
           "away": [
-            21
+            27
           ]
         },
         "vegas_spread": -6.5,
@@ -117300,7 +117300,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": 12.5,
+        "vegas_spread": 13.5,
         "vegas_total": 222.5,
         "home_team": {
           "code": "MIL",
@@ -117670,18 +117670,18 @@
         "home_team_id": 25,
         "away_team_id": 19,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 38,
-        "away_score": 72,
+        "home_score": 42,
+        "away_score": 77,
         "period_scores": {
           "home": [
             21,
             17,
-            0
+            4
           ],
           "away": [
             30,
             38,
-            4
+            9
           ]
         },
         "vegas_spread": 6.5,
@@ -117721,7 +117721,7 @@
       "predicted_total": 237.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:12.955454",
+      "created_at": "2026-11-28T23:30:12.386079",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -118045,7 +118045,7 @@
             131
           ]
         },
-        "generated_at": "2026-11-28T23:00:12"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 308,
@@ -118094,7 +118094,7 @@
       "predicted_total": 216.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.014788",
+      "created_at": "2026-11-28T23:30:12.452759",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -118418,7 +118418,7 @@
             73
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 312,
@@ -118454,20 +118454,20 @@
       "id": 289,
       "match_id": 309,
       "recommended_team_id": 13,
-      "confidence_score": 76.0,
-      "spread_logic": "AI projects LAL to win by 6.6 pts",
-      "spread_logic_zh": "AI 預測 LAL 贏 6.6 分",
-      "line_info": "0.0",
-      "ou_pick": "OVER",
-      "ou_line": 225.0,
-      "ou_confidence": 50.0,
-      "analysis_content": "## The Call\nThe number says LAL, on the road.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has LAL by 6.6, a 69% win probability.\nConfidence is moderate at 76%.\n## Season So Far\nLAL is 15-5 (8-3 home, 7-2 away), scoring 117.5 (5th of 30) and allowing 112.5 (15th of 30) for a +5.1 margin (9th of 30), currently on a L1 run. Last out: W 106-104 vs SAC, W 109-94 vs UTAH, L 96-99 at SA.\nMEM is 16-5, scoring 119.6 (2nd of 30) and allowing 110.0 (7th of 30) for a +9.6 margin (2nd of 30), on a W3 run. Last out: W 117-111 at CHA, W 115-97 vs LAC, W 114-109 at MIN.\nAgainst the number: LAL 11-7 against the spread (61%); 11 over / 7 under; MEM 14-5 against the spread (74%); 11 over / 8 under.\nHead to head, LAL is 3-0 in the last 3 meetings with an average margin of +6.0 (most recent 2026-01-04: W 120-114).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-05-11), LAL's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — LAL gives up 107.1 to 132.0 (league avg 115.8; LAL 7th vs MEM 29th of 30).\n• **Net margin** — LAL outscores opponents by -4.9 per game against -20.4 (league avg -4.7; LAL 15th vs MEM 30th of 30).\n• **3P%** — LAL hits 38.5% from three against 34.6% (league avg 34.9%; LAL 5th vs MEM 14th of 30).\n• **FG%** — LAL shoots 47.6% from the floor to 44.6% (league avg 45.8%; LAL 6th vs MEM 20th of 30).\nWhere MEM pushes back:\n• **Bench points** — MEM holds the better number, 37.9 to LAL's 21.6 (league avg 35.3; LAL 28th vs MEM 12th of 30).\n• **Points** — MEM holds the better number, 111.6 to LAL's 102.2 (league avg 111.1; LAL 29th vs MEM 14th of 30).\n• **Turnovers** — MEM holds the better number, 14.5 to LAL's 17.0 (league avg 13.6; LAL 29th vs MEM 23rd of 30).\nConsistency check: LAL's game margins over this stretch vary by ±13.8 points (one standard deviation) against ±12.8 for MEM; the more volatile side is LAL.\n## Schedule & Rest\nLAL has one day off; MEM has one day off.\nMEM has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 237.1 points and the two defences concede 222.4; on record they attempt 71 threes between them (league pair average 73) with 24 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 225.3 total points against a line of 225.0, 0.3 points above the number. With totals spreading ±18.7 points around the line, that is a 51% probability of the over; published confidence is 50%.\n## Model Track Record\nThis season, published spread picks are 128-148 (46%); at 76%+ confidence they are 39-55; totals are 141-140 (50%).\n## What Could Go Wrong\nHonest caveats: MEM's edge in Bench points (37.9 vs 21.6) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n數字指向 LAL（客場）。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 LAL 贏 6.6 分，勝率 69%。\n信心中等（76%）。\n## 本季至今\nLAL 戰績 15-5（主 8-3、客 7-2），場均得 117.5（30 隊中第 5）、失 112.5（30 隊中第 15），淨勝 +5.1（30 隊中第 9），目前 L1。近況：主場勝 SAC 106-104、主場勝 UTAH 109-94、客場負 SA 96-99。\nMEM 戰績 16-5，場均得 119.6（30 隊中第 2）、失 110.0（30 隊中第 7），淨勝 +9.6（30 隊中第 2），目前 W3。近況：客場勝 CHA 117-111、主場勝 LAC 115-97、客場勝 MIN 114-109。\n對盤口表現：LAL 讓分 11 勝 7 負 (61%)；大分 11 次、小分 7 次；MEM 讓分 14 勝 5 負 (74%)；大分 11 次、小分 8 次。\n近 3 次交手 LAL 3 勝 0 負，平均分差 +6.0（最近一次 2026-01-04：勝 120-114）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-05-11）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：LAL 場均失 107.1 分，對手 132.0（聯盟平均 115.8；LAL 第 7、MEM 第 29／30 隊）。\n• **淨勝分**：LAL 場均淨勝 -4.9 分，對手 -20.4（聯盟平均 -4.7；LAL 第 15、MEM 第 30／30 隊）。\n• **三分命中率**：LAL 三分命中 38.5%，對手 34.6%（聯盟平均 34.9%；LAL 第 5、MEM 第 14／30 隊）。\n• **命中率**：LAL 命中率 47.6%，對手 44.6%（聯盟平均 45.8%；LAL 第 6、MEM 第 20／30 隊）。\nMEM 能反擊的地方：\n• **板凳得分**：MEM 這項較好，37.9 對 LAL 的 21.6（聯盟平均 35.3；LAL 第 28、MEM 第 12／30 隊）。\n• **得分**：MEM 這項較好，111.6 對 LAL 的 102.2（聯盟平均 111.1；LAL 第 29、MEM 第 14／30 隊）。\n• **失誤**：MEM 這項較好，14.5 對 LAL 的 17.0（聯盟平均 13.6；LAL 第 29、MEM 第 23／30 隊）。\n穩定度：這段期間 LAL 單場分差的標準差是 ±13.8 分，MEM 是 ±12.8 分；LAL 的表現起伏較大。\n## 賽程與休息\nLAL 休一天；MEM 休一天。\nMEM 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 237.1 分，防守合計失 222.4 分；近況合計每場出手 71 記三分（聯盟兩隊平均 73）、快攻 24 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 225.3，盤口 225.0，高於盤口 0.3 分。以總分相對盤口 ±18.7 分的分佈換算，大分機率 51%；公布信心 50%。\n## 模型本季戰績\n本季至今，已發佈讓分 128 勝 148 負（46%）；信心 76% 以上的場次 39 勝 55 負；大小分 141 勝 140 負（50%）。\n## 風險\n坦白說：MEM 在板凳得分上的優勢（37.9 對 21.6）是翻掉這份判讀最直接的路徑。",
-      "predicted_margin": 6.56,
+      "confidence_score": 59.0,
+      "spread_logic": "AI projects LAL to win by 5.9 pts",
+      "spread_logic_zh": "AI 預測 LAL 贏 5.9 分",
+      "line_info": "3.5",
+      "ou_pick": "UNDER",
+      "ou_line": 229.5,
+      "ou_confidence": 62.0,
+      "analysis_content": "## The Call\nThe number says LAL, on the road.\nThe market has LAL at -3.5, which implies a 3.5-point win and a 60% win probability. Our projection is +5.9 for LAL (67% to win), a gap of 2.4 points in favour of the cover.\nConverted with measured from 267 games this season, a 2.4-point edge is a 57% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 59%.\n## Season So Far\nLAL is 15-5 (8-3 home, 7-2 away), scoring 117.5 (5th of 30) and allowing 112.5 (15th of 30) for a +5.1 margin (9th of 30), currently on a L1 run. Last out: W 106-104 vs SAC, W 109-94 vs UTAH, L 96-99 at SA.\nMEM is 16-5, scoring 119.6 (2nd of 30) and allowing 110.0 (7th of 30) for a +9.6 margin (2nd of 30), on a W3 run. Last out: W 117-111 at CHA, W 115-97 vs LAC, W 114-109 at MIN.\nAgainst the number: LAL 11-7 against the spread (61%); 11 over / 7 under; MEM 14-5 against the spread (74%); 11 over / 8 under.\nHead to head, LAL is 3-0 in the last 3 meetings with an average margin of +6.0 (most recent 2026-01-04: W 120-114).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-05-11), LAL's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — LAL gives up 107.1 to 132.0 (league avg 115.8; LAL 7th vs MEM 29th of 30).\n• **Net margin** — LAL outscores opponents by -4.9 per game against -20.4 (league avg -4.7; LAL 15th vs MEM 30th of 30).\n• **3P%** — LAL hits 38.5% from three against 34.6% (league avg 34.9%; LAL 5th vs MEM 14th of 30).\n• **FG%** — LAL shoots 47.6% from the floor to 44.6% (league avg 45.8%; LAL 6th vs MEM 20th of 30).\nWhere MEM pushes back:\n• **Bench points** — MEM holds the better number, 37.9 to LAL's 21.6 (league avg 35.3; LAL 28th vs MEM 12th of 30).\n• **Points** — MEM holds the better number, 111.6 to LAL's 102.2 (league avg 111.1; LAL 29th vs MEM 14th of 30).\n• **Turnovers** — MEM holds the better number, 14.5 to LAL's 17.0 (league avg 13.6; LAL 29th vs MEM 23rd of 30).\nConsistency check: LAL's game margins over this stretch vary by ±13.8 points (one standard deviation) against ±12.8 for MEM; the more volatile side is LAL.\n## Schedule & Rest\nLAL has one day off; MEM has one day off.\nMEM has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 229.5\nTempo check: this season the two offences combine for 237.1 points and the two defences concede 222.4; on record they attempt 71 threes between them (league pair average 73) with 24 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 225.3 total points against a line of 229.5, 4.2 points below the number. With totals spreading ±18.7 points around the line, that is a 59% probability of the under; published confidence is 62%.\n## Model Track Record\nThis season, published spread picks are 128-148 (46%); at 59%+ confidence they are 95-111; totals are 141-140 (50%).\n## What Could Go Wrong\nHonest caveats: MEM's edge in Bench points (37.9 vs 21.6) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n數字指向 LAL（客場）。\n市場開 LAL -3.5，等於預期贏 3.5 分、勝率 60%；模型估 LAL +5.9（勝率 67%），與盤口差 2.4 分，有利於過盤。\n以本季 267 場實際結果量得換算，2.4 分的優勢等於 57% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（59%）。\n## 本季至今\nLAL 戰績 15-5（主 8-3、客 7-2），場均得 117.5（30 隊中第 5）、失 112.5（30 隊中第 15），淨勝 +5.1（30 隊中第 9），目前 L1。近況：主場勝 SAC 106-104、主場勝 UTAH 109-94、客場負 SA 96-99。\nMEM 戰績 16-5，場均得 119.6（30 隊中第 2）、失 110.0（30 隊中第 7），淨勝 +9.6（30 隊中第 2），目前 W3。近況：客場勝 CHA 117-111、主場勝 LAC 115-97、客場勝 MIN 114-109。\n對盤口表現：LAL 讓分 11 勝 7 負 (61%)；大分 11 次、小分 7 次；MEM 讓分 14 勝 5 負 (74%)；大分 11 次、小分 8 次。\n近 3 次交手 LAL 3 勝 0 負，平均分差 +6.0（最近一次 2026-01-04：勝 120-114）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-05-11）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：LAL 場均失 107.1 分，對手 132.0（聯盟平均 115.8；LAL 第 7、MEM 第 29／30 隊）。\n• **淨勝分**：LAL 場均淨勝 -4.9 分，對手 -20.4（聯盟平均 -4.7；LAL 第 15、MEM 第 30／30 隊）。\n• **三分命中率**：LAL 三分命中 38.5%，對手 34.6%（聯盟平均 34.9%；LAL 第 5、MEM 第 14／30 隊）。\n• **命中率**：LAL 命中率 47.6%，對手 44.6%（聯盟平均 45.8%；LAL 第 6、MEM 第 20／30 隊）。\nMEM 能反擊的地方：\n• **板凳得分**：MEM 這項較好，37.9 對 LAL 的 21.6（聯盟平均 35.3；LAL 第 28、MEM 第 12／30 隊）。\n• **得分**：MEM 這項較好，111.6 對 LAL 的 102.2（聯盟平均 111.1；LAL 第 29、MEM 第 14／30 隊）。\n• **失誤**：MEM 這項較好，14.5 對 LAL 的 17.0（聯盟平均 13.6；LAL 第 29、MEM 第 23／30 隊）。\n穩定度：這段期間 LAL 單場分差的標準差是 ±13.8 分，MEM 是 ±12.8 分；LAL 的表現起伏較大。\n## 賽程與休息\nLAL 休一天；MEM 休一天。\nMEM 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 229.5\n節奏觀察：本季兩隊進攻合計 237.1 分，防守合計失 222.4 分；近況合計每場出手 71 記三分（聯盟兩隊平均 73）、快攻 24 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 225.3，盤口 229.5，低於盤口 4.2 分。以總分相對盤口 ±18.7 分的分佈換算，小分機率 59%；公布信心 62%。\n## 模型本季戰績\n本季至今，已發佈讓分 128 勝 148 負（46%）；信心 59% 以上的場次 95 勝 111 負；大小分 141 勝 140 負（50%）。\n## 風險\n坦白說：MEM 在板凳得分上的優勢（37.9 對 21.6）是翻掉這份判讀最直接的路徑。",
+      "predicted_margin": 5.95,
       "predicted_total": 225.32,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.073954",
+      "created_at": "2026-11-28T23:30:12.519877",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -118748,20 +118748,20 @@
           }
         ],
         "projection": {
-          "model_margin": 6.6,
+          "model_margin": 5.9,
           "raw_margin": 6.6,
-          "market_margin": 0.0,
-          "edge": 6.6,
+          "market_margin": 3.5,
+          "edge": 2.4,
           "pred_total": 225.3,
-          "total_line": 225.0,
-          "total_edge": 0.3,
-          "total_is_default": true
+          "total_line": 229.5,
+          "total_edge": -4.2,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.686,
-          "win_model": 0.686,
-          "win_market": null,
-          "total": 0.507,
+          "cover": 0.572,
+          "win_model": 0.67,
+          "win_market": 0.602,
+          "total": 0.589,
           "sigma_spread": 13.6,
           "sigma_total": 18.7,
           "sigma_measured": true
@@ -118787,11 +118787,11 @@
             140
           ],
           "spread_at_conf": [
-            39,
-            55
+            95,
+            111
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 309,
@@ -118803,8 +118803,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 3.5,
+        "vegas_total": 229.5,
         "home_team": {
           "code": "MEM",
           "full_name": "Memphis Grizzlies",
@@ -118840,7 +118840,7 @@
       "predicted_total": 231.73,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.131039",
+      "created_at": "2026-11-28T23:30:12.583886",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -119164,7 +119164,7 @@
             82
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 315,
@@ -119213,7 +119213,7 @@
       "predicted_total": 229.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.190562",
+      "created_at": "2026-11-28T23:30:12.652160",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-15",
@@ -119537,7 +119537,7 @@
             135
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 317,
@@ -119586,7 +119586,7 @@
       "predicted_total": 225.01,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.252702",
+      "created_at": "2026-11-28T23:30:12.717081",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -119910,7 +119910,7 @@
             135
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 314,
@@ -119959,7 +119959,7 @@
       "predicted_total": 228.15,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.314411",
+      "created_at": "2026-11-28T23:30:12.787138",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -120283,7 +120283,7 @@
             73
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 316,
@@ -120332,7 +120332,7 @@
       "predicted_total": 215.7,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.378233",
+      "created_at": "2026-11-28T23:30:12.862119",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -120656,7 +120656,7 @@
             37
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 313,
@@ -120705,7 +120705,7 @@
       "predicted_total": 214.85,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.442306",
+      "created_at": "2026-11-28T23:30:12.934391",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -121029,7 +121029,7 @@
             99
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:12"
       },
       "matches": {
         "id": 310,
@@ -121078,7 +121078,7 @@
       "predicted_total": 235.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T23:00:13.503253",
+      "created_at": "2026-11-28T23:30:13.003831",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -121402,7 +121402,7 @@
             128
           ]
         },
-        "generated_at": "2026-11-28T23:00:13"
+        "generated_at": "2026-11-28T23:30:13"
       },
       "matches": {
         "id": 311,
