@@ -11763,7 +11763,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 3.5,
-      "vegas_total": 219.5,
+      "vegas_total": 220.5,
       "home_team": {
         "code": "WSH",
         "full_name": "Washington Wizards",
@@ -11837,7 +11837,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 11.5,
+      "vegas_spread": 12.5,
       "vegas_total": 228.5,
       "home_team": {
         "code": "MIL",
@@ -12500,6 +12500,281 @@
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
       },
       "home_team_nba_id": 1610612757,
+      "away_team_nba_id": 1610612750
+    },
+    {
+      "id": 333,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T00:00Z",
+      "home_team_id": 9,
+      "away_team_id": 14,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "DET",
+        "full_name": "Detroit Pistons",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+      },
+      "away_team": {
+        "code": "MEM",
+        "full_name": "Memphis Grizzlies",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+      },
+      "home_team_nba_id": 1610612765,
+      "away_team_nba_id": 1610612763
+    },
+    {
+      "id": 334,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T00:00Z",
+      "home_team_id": 20,
+      "away_team_id": 8,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "PHI",
+        "full_name": "Philadelphia 76ers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
+      },
+      "away_team": {
+        "code": "DEN",
+        "full_name": "Denver Nuggets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
+      },
+      "home_team_nba_id": 1610612755,
+      "away_team_nba_id": 1610612743
+    },
+    {
+      "id": 335,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T00:30Z",
+      "home_team_id": 2,
+      "away_team_id": 4,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "BOS",
+        "full_name": "Boston Celtics",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+      },
+      "away_team": {
+        "code": "CHA",
+        "full_name": "Charlotte Hornets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+      },
+      "home_team_nba_id": 1610612738,
+      "away_team_nba_id": 1610612766
+    },
+    {
+      "id": 336,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T01:00Z",
+      "home_team_id": 7,
+      "away_team_id": 19,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "DAL",
+        "full_name": "Dallas Mavericks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+      },
+      "away_team": {
+        "code": "ORL",
+        "full_name": "Orlando Magic",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+      },
+      "home_team_nba_id": 1610612742,
+      "away_team_nba_id": 1610612753
+    },
+    {
+      "id": 337,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T01:00Z",
+      "home_team_id": 16,
+      "away_team_id": 28,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "MIL",
+        "full_name": "Milwaukee Bucks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
+      },
+      "away_team": {
+        "code": "NY",
+        "full_name": "New York Knicks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+      },
+      "home_team_nba_id": 1610612749,
+      "away_team_nba_id": 1610612752
+    },
+    {
+      "id": 338,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T01:00Z",
+      "home_team_id": 27,
+      "away_team_id": 13,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "NO",
+        "full_name": "New Orleans Pelicans",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+      },
+      "away_team": {
+        "code": "LAL",
+        "full_name": "Los Angeles Lakers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+      },
+      "home_team_nba_id": 1610612740,
+      "away_team_nba_id": 1610612747
+    },
+    {
+      "id": 339,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T01:00Z",
+      "home_team_id": 18,
+      "away_team_id": 3,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "OKC",
+        "full_name": "Oklahoma City Thunder",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+      },
+      "away_team": {
+        "code": "BKN",
+        "full_name": "Brooklyn Nets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+      },
+      "home_team_nba_id": 1610612760,
+      "away_team_nba_id": 1610612751
+    },
+    {
+      "id": 340,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T01:00Z",
+      "home_team_id": 1,
+      "away_team_id": 11,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "ATL",
+        "full_name": "Atlanta Hawks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
+      },
+      "away_team": {
+        "code": "IND",
+        "full_name": "Indiana Pacers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+      },
+      "home_team_nba_id": 1610612737,
+      "away_team_nba_id": 1610612754
+    },
+    {
+      "id": 341,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T01:00Z",
+      "home_team_id": 29,
+      "away_team_id": 24,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "SA",
+        "full_name": "San Antonio Spurs",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+      },
+      "away_team": {
+        "code": "TOR",
+        "full_name": "Toronto Raptors",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+      },
+      "home_team_nba_id": 1610612759,
+      "away_team_nba_id": 1610612761
+    },
+    {
+      "id": 342,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T02:00Z",
+      "home_team_id": 21,
+      "away_team_id": 23,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "PHX",
+        "full_name": "Phoenix Suns",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
+      },
+      "away_team": {
+        "code": "SAC",
+        "full_name": "Sacramento Kings",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
+      },
+      "home_team_nba_id": 1610612756,
+      "away_team_nba_id": 1610612758
+    },
+    {
+      "id": 343,
+      "date": "2026-12-02",
+      "start_time": "2026-12-03T03:30Z",
+      "home_team_id": 12,
+      "away_team_id": 17,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "LAC",
+        "full_name": "LA Clippers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+      },
+      "away_team": {
+        "code": "MIN",
+        "full_name": "Minnesota Timberwolves",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+      },
+      "home_team_nba_id": 1610612746,
       "away_team_nba_id": 1610612750
     }
   ],
@@ -117000,7 +117275,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": 11.5,
+        "vegas_spread": 12.5,
         "vegas_total": 228.5,
         "home_team": {
           "code": "MIL",
@@ -117374,7 +117649,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 3.5,
-        "vegas_total": 219.5,
+        "vegas_total": 220.5,
         "home_team": {
           "code": "WSH",
           "full_name": "Washington Wizards",
@@ -117410,7 +117685,7 @@
       "predicted_total": 237.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.102889",
+      "created_at": "2026-11-28T16:00:13.194414",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -117734,7 +118009,7 @@
             148
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 308,
@@ -117783,7 +118058,7 @@
       "predicted_total": 216.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.169787",
+      "created_at": "2026-11-28T16:00:13.253619",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -118107,7 +118382,7 @@
             73
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 312,
@@ -118156,7 +118431,7 @@
       "predicted_total": 225.32,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.233051",
+      "created_at": "2026-11-28T16:00:13.318411",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -118480,7 +118755,7 @@
             55
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 309,
@@ -118529,7 +118804,7 @@
       "predicted_total": 231.73,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.295122",
+      "created_at": "2026-11-28T16:00:13.375497",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -118853,7 +119128,7 @@
             82
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 315,
@@ -118902,7 +119177,7 @@
       "predicted_total": 229.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.361244",
+      "created_at": "2026-11-28T16:00:13.435976",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-15",
@@ -119226,7 +119501,7 @@
             135
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 317,
@@ -119275,7 +119550,7 @@
       "predicted_total": 225.01,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.430843",
+      "created_at": "2026-11-28T16:00:13.494465",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -119599,7 +119874,7 @@
             135
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 314,
@@ -119648,7 +119923,7 @@
       "predicted_total": 228.15,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.515588",
+      "created_at": "2026-11-28T16:00:13.556383",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -119972,7 +120247,7 @@
             73
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 316,
@@ -120021,7 +120296,7 @@
       "predicted_total": 215.7,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.582715",
+      "created_at": "2026-11-28T16:00:13.620365",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -120345,7 +120620,7 @@
             37
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 313,
@@ -120394,7 +120669,7 @@
       "predicted_total": 214.85,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.646855",
+      "created_at": "2026-11-28T16:00:13.683503",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -120718,7 +120993,7 @@
             128
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 310,
@@ -120767,7 +121042,7 @@
       "predicted_total": 235.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-28T15:30:28.709946",
+      "created_at": "2026-11-28T16:00:13.744306",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -121091,7 +121366,7 @@
             128
           ]
         },
-        "generated_at": "2026-11-28T15:30:28"
+        "generated_at": "2026-11-28T16:00:13"
       },
       "matches": {
         "id": 311,
