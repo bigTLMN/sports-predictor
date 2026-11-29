@@ -11797,20 +11797,20 @@
       "home_team_id": 4,
       "away_team_id": 3,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 105,
-      "away_score": 115,
+      "home_score": 112,
+      "away_score": 118,
       "period_scores": {
         "home": [
           21,
           29,
           38,
-          17
+          24
         ],
         "away": [
           39,
           34,
           23,
-          19
+          22
         ]
       },
       "vegas_spread": -6.5,
@@ -11835,14 +11835,14 @@
       "home_team_id": 5,
       "away_team_id": 11,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 14,
-      "away_score": 24,
+      "home_score": 18,
+      "away_score": 28,
       "period_scores": {
         "home": [
-          14
+          18
         ],
         "away": [
-          24
+          28
         ]
       },
       "vegas_spread": 2.5,
@@ -11867,14 +11867,14 @@
       "home_team_id": 16,
       "away_team_id": 18,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 12,
-      "away_score": 18,
+      "home_score": 17,
+      "away_score": 20,
       "period_scores": {
         "home": [
-          12
+          17
         ],
         "away": [
-          18
+          20
         ]
       },
       "vegas_spread": 12.5,
@@ -11903,7 +11903,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -13.5,
-      "vegas_total": 220.5,
+      "vegas_total": 222.5,
       "home_team": {
         "code": "HOU",
         "full_name": "Houston Rockets",
@@ -11977,8 +11977,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": -5.5,
-      "vegas_total": 211.5,
+      "vegas_spread": -4.5,
+      "vegas_total": 213.5,
       "home_team": {
         "code": "SA",
         "full_name": "San Antonio Spurs",
@@ -12002,8 +12002,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 5.5,
+      "vegas_total": 224.5,
       "home_team": {
         "code": "UTAH",
         "full_name": "Utah Jazz",
@@ -116193,20 +116193,20 @@
         "home_team_id": 4,
         "away_team_id": 3,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 105,
-        "away_score": 115,
+        "home_score": 112,
+        "away_score": 118,
         "period_scores": {
           "home": [
             21,
             29,
             38,
-            17
+            24
           ],
           "away": [
             39,
             34,
             23,
-            19
+            22
           ]
         },
         "vegas_spread": -6.5,
@@ -116579,14 +116579,14 @@
         "home_team_id": 5,
         "away_team_id": 11,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 14,
-        "away_score": 24,
+        "home_score": 18,
+        "away_score": 28,
         "period_scores": {
           "home": [
-            14
+            18
           ],
           "away": [
-            24
+            28
           ]
         },
         "vegas_spread": 2.5,
@@ -116963,7 +116963,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -13.5,
-        "vegas_total": 220.5,
+        "vegas_total": 222.5,
         "home_team": {
           "code": "HOU",
           "full_name": "Houston Rockets",
@@ -117332,14 +117332,14 @@
         "home_team_id": 16,
         "away_team_id": 18,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 12,
-        "away_score": 18,
+        "home_score": 17,
+        "away_score": 20,
         "period_scores": {
           "home": [
-            12
+            17
           ],
           "away": [
-            18
+            20
           ]
         },
         "vegas_spread": 12.5,
@@ -121085,8 +121085,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": -5.5,
-        "vegas_total": 211.5,
+        "vegas_spread": -4.5,
+        "vegas_total": 213.5,
         "home_team": {
           "code": "SA",
           "full_name": "San Antonio Spurs",
@@ -121458,8 +121458,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 5.5,
+        "vegas_total": 224.5,
         "home_team": {
           "code": "UTAH",
           "full_name": "Utah Jazz",
@@ -121495,7 +121495,7 @@
       "predicted_total": 222.67,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.609147",
+      "created_at": "2026-11-29T01:30:12.794640",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -121819,7 +121819,7 @@
             27
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:12"
       },
       "matches": {
         "id": 320,
@@ -121868,7 +121868,7 @@
       "predicted_total": 230.09,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.667484",
+      "created_at": "2026-11-29T01:30:12.856951",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -122192,7 +122192,7 @@
             11
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:12"
       },
       "matches": {
         "id": 318,
@@ -122241,7 +122241,7 @@
       "predicted_total": 229.23,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.728200",
+      "created_at": "2026-11-29T01:30:12.922660",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -122565,7 +122565,7 @@
             48
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:12"
       },
       "matches": {
         "id": 322,
@@ -122614,7 +122614,7 @@
       "predicted_total": 219.45,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.790488",
+      "created_at": "2026-11-29T01:30:12.984012",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -122938,7 +122938,7 @@
             128
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:12"
       },
       "matches": {
         "id": 319,
@@ -122987,7 +122987,7 @@
       "predicted_total": 216.04,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.857008",
+      "created_at": "2026-11-29T01:30:13.047230",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-01",
@@ -123311,7 +123311,7 @@
             75
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:13"
       },
       "matches": {
         "id": 321,
@@ -123360,7 +123360,7 @@
       "predicted_total": 223.26,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.918188",
+      "created_at": "2026-11-29T01:30:13.106484",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -123684,7 +123684,7 @@
             45
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:13"
       },
       "matches": {
         "id": 323,
@@ -123733,7 +123733,7 @@
       "predicted_total": 237.61,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-11-29T01:00:12.975880",
+      "created_at": "2026-11-29T01:30:13.165502",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -124057,7 +124057,7 @@
             141
           ]
         },
-        "generated_at": "2026-11-29T01:00:12"
+        "generated_at": "2026-11-29T01:30:13"
       },
       "matches": {
         "id": 324,
