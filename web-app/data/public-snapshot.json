@@ -11835,20 +11835,20 @@
       "home_team_id": 5,
       "away_team_id": 11,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 103,
-      "away_score": 104,
+      "home_score": 108,
+      "away_score": 107,
       "period_scores": {
         "home": [
           21,
           29,
           28,
-          26
+          30
         ],
         "away": [
           32,
           26,
           26,
-          20
+          23
         ]
       },
       "vegas_spread": 2.5,
@@ -11872,21 +11872,21 @@
       "start_time": "2026-11-29T01:00Z",
       "home_team_id": 16,
       "away_team_id": 18,
-      "status": "STATUS_IN_PROGRESS",
-      "home_score": 115,
-      "away_score": 108,
+      "status": "STATUS_FINISHED",
+      "home_score": 119,
+      "away_score": 111,
       "period_scores": {
         "home": [
           27,
           31,
           34,
-          23
+          27
         ],
         "away": [
           26,
           38,
           18,
-          26
+          29
         ]
       },
       "vegas_spread": 12.5,
@@ -11911,18 +11911,20 @@
       "home_team_id": 10,
       "away_team_id": 20,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 93,
+      "home_score": 96,
       "away_score": 75,
       "period_scores": {
         "home": [
           36,
           26,
-          31
+          31,
+          3
         ],
         "away": [
           26,
           24,
-          25
+          25,
+          0
         ]
       },
       "vegas_spread": -13.5,
@@ -116602,20 +116604,20 @@
         "home_team_id": 5,
         "away_team_id": 11,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 103,
-        "away_score": 104,
+        "home_score": 108,
+        "away_score": 107,
         "period_scores": {
           "home": [
             21,
             29,
             28,
-            26
+            30
           ],
           "away": [
             32,
             26,
             26,
-            20
+            23
           ]
         },
         "vegas_spread": 2.5,
@@ -116988,18 +116990,20 @@
         "home_team_id": 10,
         "away_team_id": 20,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 93,
+        "home_score": 96,
         "away_score": 75,
         "period_scores": {
           "home": [
             36,
             26,
-            31
+            31,
+            3
           ],
           "away": [
             26,
             24,
-            25
+            25,
+            0
           ]
         },
         "vegas_spread": -13.5,
@@ -117037,8 +117041,8 @@
       "analysis_content_zh": "## 結論\n本場站 客場的 OKC。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 OKC 贏 9.5 分，勝率 76%。\n信心高（88%）。\n## 本季至今\nOKC 戰績 10-10（主 6-2、客 4-8），場均得 111.8（30 隊中第 21）、失 110.7（30 隊中第 8），淨勝 +1.1（30 隊中第 12），目前 L3。近況：客場負 MIA 113-123、客場負 IND 120-125、主場負 MIN 106-113。\nMIL 戰績 3-18，場均得 109.7（30 隊中第 26）、失 120.8（30 隊中第 29），淨勝 -11.0（30 隊中第 29），目前 L1。近況：客場負 PHI 129-132、客場勝 TOR 116-111、主場負 BKN 97-104。\n對盤口表現：OKC 讓分 7 勝 11 負 (39%)；大分 10 次、小分 8 次；MIL 讓分 10 勝 8 負 (56%)；大分 9 次、小分 9 次。\n近 3 次交手 OKC 2 勝 1 負，平均分差 +2.3（最近一次 2026-02-12：負 93-110）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-05-30）裡，OKC 和 MIL 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失誤**：OKC 失誤 12.3 次，對手 17.0（聯盟平均 13.6；OKC 第 8、MIL 第 30／30 隊）。\n• **罰球命中率**：OKC 罰球 83.7%，對手 74.3%（聯盟平均 77.5%；OKC 第 3、MIL 第 24／30 隊）。\n• **淨勝分**：OKC 場均淨勝 +2.0 分，對手 -7.9（聯盟平均 -4.7；OKC 第 7、MIL 第 22／30 隊）。\n• **板凳得分**：OKC 板凳貢獻 44.9 分，對手 36.6（聯盟平均 35.3；OKC 第 5、MIL 第 14／30 隊）。\nMIL 能反擊的地方：\n• **三分命中率**：MIL 這項較好，39.5% 對 OKC 的 35.9%（聯盟平均 34.9%；OKC 第 9、MIL 第 1／30 隊）。\n穩定度：這段期間 OKC 單場分差的標準差是 ±16.1 分，MIL 是 ±19.7 分；OKC 的表現較穩。\n## 賽程與休息\nOKC 休了 2 天；MIL 休了 2 天。\nMIL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：小分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 221.5 分，防守合計失 231.4 分；近況合計每場出手 82 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 222.7，盤口 225.0，低於盤口 2.3 分。以總分相對盤口 ±18.5 分的分佈換算，小分機率 55%；公布信心 56%。\n## 模型本季戰績\n本季至今，已發佈讓分 125 勝 140 負（47%）；信心 88% 以上的場次 16 勝 23 負；大小分 136 勝 134 負（50%）。\n## 風險\n坦白說：MIL 在三分命中率上的優勢（39.5% 對 35.9%）是翻掉這份判讀最直接的路徑；OKC 單場分差起伏 ±16.1 分，單場優勢並不牢靠；OKC 正吞 3 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": 9.53,
       "predicted_total": 222.72,
-      "spread_outcome": null,
-      "total_outcome": null,
+      "spread_outcome": "LOSS",
+      "total_outcome": "LOSS",
       "created_at": "2026-11-27T23:30:12.787513",
       "analysis_facts": {
         "profile_games": 10,
@@ -117371,21 +117375,21 @@
         "start_time": "2026-11-29T01:00Z",
         "home_team_id": 16,
         "away_team_id": 18,
-        "status": "STATUS_IN_PROGRESS",
-        "home_score": 115,
-        "away_score": 108,
+        "status": "STATUS_FINISHED",
+        "home_score": 119,
+        "away_score": 111,
         "period_scores": {
           "home": [
             27,
             31,
             34,
-            23
+            27
           ],
           "away": [
             26,
             38,
             18,
-            26
+            29
           ]
         },
         "vegas_spread": 12.5,
