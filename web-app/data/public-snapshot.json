@@ -13187,6 +13187,56 @@
       },
       "home_team_nba_id": 1610612742,
       "away_team_nba_id": 1610612759
+    },
+    {
+      "id": 349,
+      "date": "2026-12-05",
+      "start_time": "2026-12-06T00:30Z",
+      "home_team_id": 9,
+      "away_team_id": 2,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": 2.5,
+      "vegas_total": 206.5,
+      "home_team": {
+        "code": "DET",
+        "full_name": "Detroit Pistons",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+      },
+      "away_team": {
+        "code": "BOS",
+        "full_name": "Boston Celtics",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+      },
+      "home_team_nba_id": 1610612765,
+      "away_team_nba_id": 1610612738
+    },
+    {
+      "id": 350,
+      "date": "2026-12-05",
+      "start_time": "2026-12-06T03:00Z",
+      "home_team_id": 22,
+      "away_team_id": 14,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": -5.5,
+      "vegas_total": 224.5,
+      "home_team": {
+        "code": "POR",
+        "full_name": "Portland Trail Blazers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
+      },
+      "away_team": {
+        "code": "MEM",
+        "full_name": "Memphis Grizzlies",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+      },
+      "home_team_nba_id": 1610612757,
+      "away_team_nba_id": 1610612763
     }
   ],
   "picks": [
@@ -127707,7 +127757,7 @@
       "predicted_total": 230.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:41.754510",
+      "created_at": "2026-12-01T16:00:36.584673",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -128031,7 +128081,7 @@
             41
           ]
         },
-        "generated_at": "2026-12-01T15:30:41"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 340,
@@ -128080,7 +128130,7 @@
       "predicted_total": 217.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:41.841386",
+      "created_at": "2026-12-01T16:00:36.653018",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -128404,7 +128454,7 @@
             120
           ]
         },
-        "generated_at": "2026-12-01T15:30:41"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 335,
@@ -128453,7 +128503,7 @@
       "predicted_total": 228.98,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:41.937474",
+      "created_at": "2026-12-01T16:00:36.716998",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -128777,7 +128827,7 @@
             90
           ]
         },
-        "generated_at": "2026-12-01T15:30:41"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 336,
@@ -128826,7 +128876,7 @@
       "predicted_total": 229.72,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.024851",
+      "created_at": "2026-12-01T16:00:36.780766",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -129150,7 +129200,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 333,
@@ -129199,7 +129249,7 @@
       "predicted_total": 224.69,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.108951",
+      "created_at": "2026-12-01T16:00:36.842199",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -129523,7 +129573,7 @@
             60
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 343,
@@ -129572,7 +129622,7 @@
       "predicted_total": 216.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.190716",
+      "created_at": "2026-12-01T16:00:36.908384",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -129896,7 +129946,7 @@
             18
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 337,
@@ -129945,7 +129995,7 @@
       "predicted_total": 222.67,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.267027",
+      "created_at": "2026-12-01T16:00:36.972645",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -130269,7 +130319,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:36"
       },
       "matches": {
         "id": 339,
@@ -130318,7 +130368,7 @@
       "predicted_total": 223.57,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.343116",
+      "created_at": "2026-12-01T16:00:37.038345",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -130642,7 +130692,7 @@
             108
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:37"
       },
       "matches": {
         "id": 334,
@@ -130691,7 +130741,7 @@
       "predicted_total": 227.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.420199",
+      "created_at": "2026-12-01T16:00:37.106155",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -131015,7 +131065,7 @@
             60
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:37"
       },
       "matches": {
         "id": 342,
@@ -131064,7 +131114,7 @@
       "predicted_total": 227.84,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.497409",
+      "created_at": "2026-12-01T16:00:37.170803",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -131388,7 +131438,7 @@
             157
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:37"
       },
       "matches": {
         "id": 338,
@@ -131437,7 +131487,7 @@
       "predicted_total": 216.1,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-01T15:30:42.568831",
+      "created_at": "2026-12-01T16:00:37.234254",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -131761,7 +131811,7 @@
             65
           ]
         },
-        "generated_at": "2026-12-01T15:30:42"
+        "generated_at": "2026-12-01T16:00:37"
       },
       "matches": {
         "id": 341,
