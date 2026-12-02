@@ -12671,18 +12671,18 @@
       "home_team_id": 15,
       "away_team_id": 1,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 79,
-      "away_score": 74,
+      "home_score": 80,
+      "away_score": 76,
       "period_scores": {
         "home": [
           31,
           24,
-          24
+          25
         ],
         "away": [
           21,
           34,
-          19
+          21
         ]
       },
       "vegas_spread": -3.5,
@@ -12707,16 +12707,18 @@
       "home_team_id": 5,
       "away_team_id": 28,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 62,
-      "away_score": 68,
+      "home_score": 65,
+      "away_score": 72,
       "period_scores": {
         "home": [
           36,
-          26
+          26,
+          3
         ],
         "away": [
           31,
-          37
+          37,
+          4
         ]
       },
       "vegas_spread": 8.5,
@@ -12741,16 +12743,16 @@
       "home_team_id": 10,
       "away_team_id": 24,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 46,
-      "away_score": 47,
+      "home_score": 50,
+      "away_score": 57,
       "period_scores": {
         "home": [
           32,
-          14
+          18
         ],
         "away": [
           33,
-          14
+          24
         ]
       },
       "vegas_spread": -5.5,
@@ -12775,11 +12777,11 @@
       "home_team_id": 21,
       "away_team_id": 12,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 20,
+      "home_score": 21,
       "away_score": 24,
       "period_scores": {
         "home": [
-          20
+          21
         ],
         "away": [
           24
@@ -12835,8 +12837,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": -2.5,
-      "vegas_total": 217.5,
+      "vegas_spread": -3.5,
+      "vegas_total": 219.5,
       "home_team": {
         "code": "POR",
         "full_name": "Portland Trail Blazers",
@@ -12911,7 +12913,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -13.5,
-      "vegas_total": 204.5,
+      "vegas_total": 205.5,
       "home_team": {
         "code": "BOS",
         "full_name": "Boston Celtics",
@@ -125168,16 +125170,18 @@
         "home_team_id": 5,
         "away_team_id": 28,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 62,
-        "away_score": 68,
+        "home_score": 65,
+        "away_score": 72,
         "period_scores": {
           "home": [
             36,
-            26
+            26,
+            3
           ],
           "away": [
             31,
-            37
+            37,
+            4
           ]
         },
         "vegas_spread": 8.5,
@@ -125936,16 +125940,16 @@
         "home_team_id": 10,
         "away_team_id": 24,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 46,
-        "away_score": 47,
+        "home_score": 50,
+        "away_score": 57,
         "period_scores": {
           "home": [
             32,
-            14
+            18
           ],
           "away": [
             33,
-            14
+            24
           ]
         },
         "vegas_spread": -5.5,
@@ -126318,18 +126322,18 @@
         "home_team_id": 15,
         "away_team_id": 1,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 79,
-        "away_score": 74,
+        "home_score": 80,
+        "away_score": 76,
         "period_scores": {
           "home": [
             31,
             24,
-            24
+            25
           ],
           "away": [
             21,
             34,
-            19
+            21
           ]
         },
         "vegas_spread": -3.5,
@@ -127088,11 +127092,11 @@
         "home_team_id": 21,
         "away_team_id": 12,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 20,
+        "home_score": 21,
         "away_score": 24,
         "period_scores": {
           "home": [
-            20
+            21
           ],
           "away": [
             24
@@ -127471,8 +127475,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": -2.5,
-        "vegas_total": 217.5,
+        "vegas_spread": -3.5,
+        "vegas_total": 219.5,
         "home_team": {
           "code": "POR",
           "full_name": "Portland Trail Blazers",
@@ -128591,7 +128595,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -13.5,
-        "vegas_total": 204.5,
+        "vegas_total": 205.5,
         "home_team": {
           "code": "BOS",
           "full_name": "Boston Celtics",
@@ -131978,13 +131982,13 @@
       "ou_pick": "OVER",
       "ou_line": 225.0,
       "ou_confidence": 75.0,
-      "analysis_content": "## The Call\nWe land on CLE on the road.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has CLE by 4.1, a 62% win probability.\nConfidence is moderate at 66%.\n## Season So Far\nCLE is 9-11 (7-4 home, 2-7 away), scoring 117.5 (5th of 30) and allowing 117.3 (24th of 30) for a +0.1 margin (15th of 30), currently on a L3 run. Last out: L 108-122 at CHI, L 102-121 at NY, L 119-124 vs MIA.\nCHI is 9-12, scoring 117.2 (6th of 30) and allowing 120.6 (30th of 30) for a -3.4 margin (21st of 30), on a W3 run. Last out: W 122-108 vs CLE, W 107-105 at CHA, W 108-107 vs IND.\nAgainst the number: CLE 7-13 against the spread (35%); 12 over / 8 under; CHI 12-6 against the spread (67%); 7 over / 11 under.\nHead to head, CLE is 1-2 in the last 3 meetings with an average margin of -7.3 (most recent 2026-03-19: W 115-110).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-05-25) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — CLE gives up 111.6 to 126.8 (league avg 115.8; CLE 11th vs CHI 26th of 30).\n• **Net margin** — CLE outscores opponents by -5.7 per game against -10.6 (league avg -4.7; CLE 16th vs CHI 25th of 30).\n• **Points off turnovers** — CLE turns mistakes into 18.5 points to 15.5 (league avg 17.5; CLE 10th vs CHI 23rd of 30).\n• **3P%** — CLE hits 31.5% from three against 29.7% (league avg 34.9%; CLE 27th vs CHI 30th of 30).\nWhere CHI pushes back:\n• **Bench points** — CHI holds the better number, 43.7 to CLE's 24.4 (league avg 35.3; CLE 26th vs CHI 6th of 30).\n• **Fast-break points** — CHI holds the better number, 19.8 to CLE's 8.0 (league avg 14.2; CLE 30th vs CHI 5th of 30).\n• **Paint points** — CHI holds the better number, 59.2 to CLE's 42.6 (league avg 47.4; CLE 23rd vs CHI 3rd of 30).\nConsistency check: CLE's game margins over this stretch vary by ±18.0 points (one standard deviation) against ±18.9 for CHI; the steadier side is CLE.\n## Schedule & Rest\nCLE comes in with 3 days of rest; CHI comes in with 4 days of rest.\nThe rest edge belongs to CHI.\nCHI has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 234.6 points and the two defences concede 238.0; on record they attempt 76 threes between them (league pair average 73) with 28 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 233.4 total points against a line of 225.0, 8.4 points above the number. With totals spreading ±18.3 points around the line, that is a 68% probability of the over; published confidence is 75%.\n## Model Track Record\nThis season, published spread picks are 140-158 (47%); at 66%+ confidence they are 69-95; totals are 148-155 (49%).\n## What Could Go Wrong\nHonest caveats: CHI's edge in Bench points (43.7 vs 24.4) is the cleanest path to an upset of this read; CLE's results swing ±18.0 points game to game, so any single-game edge is fragile; CLE is on a L3 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n結論落在客場作戰的 CLE。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 CLE 贏 4.1 分，勝率 62%。\n信心中等（66%）。\n## 本季至今\nCLE 戰績 9-11（主 7-4、客 2-7），場均得 117.5（30 隊中第 5）、失 117.3（30 隊中第 24），淨勝 +0.1（30 隊中第 15），目前 L3。近況：客場負 CHI 108-122、客場負 NY 102-121、主場負 MIA 119-124。\nCHI 戰績 9-12，場均得 117.2（30 隊中第 6）、失 120.6（30 隊中第 30），淨勝 -3.4（30 隊中第 21），目前 W3。近況：主場勝 CLE 122-108、客場勝 CHA 107-105、主場勝 IND 108-107。\n對盤口表現：CLE 讓分 7 勝 13 負 (35%)；大分 12 次、小分 8 次；CHI 讓分 12 勝 6 負 (67%)；大分 7 次、小分 11 次。\n近 3 次交手 CLE 1 勝 2 負，平均分差 -7.3（最近一次 2026-03-19：勝 115-110）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-25），CLE 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：CLE 場均失 111.6 分，對手 126.8（聯盟平均 115.8；CLE 第 11、CHI 第 26／30 隊）。\n• **淨勝分**：CLE 場均淨勝 -5.7 分，對手 -10.6（聯盟平均 -4.7；CLE 第 16、CHI 第 25／30 隊）。\n• **失誤轉換得分**：CLE 失誤轉換得 18.5 分，對手 15.5（聯盟平均 17.5；CLE 第 10、CHI 第 23／30 隊）。\n• **三分命中率**：CLE 三分命中 31.5%，對手 29.7%（聯盟平均 34.9%；CLE 第 27、CHI 第 30／30 隊）。\nCHI 能反擊的地方：\n• **板凳得分**：CHI 這項較好，43.7 對 CLE 的 24.4（聯盟平均 35.3；CLE 第 26、CHI 第 6／30 隊）。\n• **快攻得分**：CHI 這項較好，19.8 對 CLE 的 8.0（聯盟平均 14.2；CLE 第 30、CHI 第 5／30 隊）。\n• **禁區得分**：CHI 這項較好，59.2 對 CLE 的 42.6（聯盟平均 47.4；CLE 第 23、CHI 第 3／30 隊）。\n穩定度：這段期間 CLE 單場分差的標準差是 ±18.0 分，CHI 是 ±18.9 分；CLE 的表現較穩。\n## 賽程與休息\nCLE 休了 3 天；CHI 休了 4 天。\n體能上 CHI 較佔便宜。\nCHI 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 234.6 分，防守合計失 238.0 分；近況合計每場出手 76 記三分（聯盟兩隊平均 73）、快攻 28 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 233.4，盤口 225.0，高於盤口 8.4 分。以總分相對盤口 ±18.3 分的分佈換算，大分機率 68%；公布信心 75%。\n## 模型本季戰績\n本季至今，已發佈讓分 140 勝 158 負（47%）；信心 66% 以上的場次 69 勝 95 負；大小分 148 勝 155 負（49%）。\n## 風險\n坦白說：CHI 在板凳得分上的優勢（43.7 對 24.4）是翻掉這份判讀最直接的路徑；CLE 單場分差起伏 ±18.0 分，單場優勢並不牢靠；CLE 正吞 3 連敗，模型看不到更衣室氣氛。",
+      "analysis_content": "## The Call\nWe land on CLE on the road.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has CLE by 4.1, a 62% win probability.\nConfidence is moderate at 66%.\n## Season So Far\nCLE is 9-12 (7-5 home, 2-7 away), scoring 117.0 (6th of 30) and allowing 117.7 (24th of 30) for a -0.7 margin (17th of 30), currently on a L4 run. Last out: L 102-121 at NY, L 119-124 vs MIA, L 107-124 vs IND.\nCHI is 9-12, scoring 117.2 (5th of 30) and allowing 120.6 (30th of 30) for a -3.4 margin (22nd of 30), on a W3 run. Last out: W 122-108 vs CLE, W 107-105 at CHA, W 108-107 vs IND.\nAgainst the number: CLE 7-14 against the spread (33%); 12 over / 9 under; CHI 12-6 against the spread (67%); 7 over / 11 under.\nHead to head, CLE is 1-2 in the last 3 meetings with an average margin of -7.3 (most recent 2026-03-19: W 115-110).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-05-25) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — CLE gives up 111.6 to 126.8 (league avg 115.8; CLE 11th vs CHI 26th of 30).\n• **Net margin** — CLE outscores opponents by -5.7 per game against -10.6 (league avg -4.7; CLE 16th vs CHI 25th of 30).\n• **Points off turnovers** — CLE turns mistakes into 18.5 points to 15.5 (league avg 17.5; CLE 10th vs CHI 23rd of 30).\n• **3P%** — CLE hits 31.5% from three against 29.7% (league avg 34.9%; CLE 27th vs CHI 30th of 30).\nWhere CHI pushes back:\n• **Bench points** — CHI holds the better number, 43.7 to CLE's 24.4 (league avg 35.3; CLE 26th vs CHI 6th of 30).\n• **Fast-break points** — CHI holds the better number, 19.8 to CLE's 8.0 (league avg 14.2; CLE 30th vs CHI 5th of 30).\n• **Paint points** — CHI holds the better number, 59.2 to CLE's 42.6 (league avg 47.4; CLE 23rd vs CHI 3rd of 30).\nConsistency check: CLE's game margins over this stretch vary by ±18.0 points (one standard deviation) against ±18.9 for CHI; the steadier side is CLE.\n## Schedule & Rest\nCLE has one day off; CHI comes in with 4 days of rest.\nThe rest edge belongs to CHI.\nCHI has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 234.1 points and the two defences concede 238.3; on record they attempt 76 threes between them (league pair average 73) with 28 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 233.4 total points against a line of 225.0, 8.4 points above the number. With totals spreading ±18.3 points around the line, that is a 68% probability of the over; published confidence is 75%.\n## Model Track Record\nThis season, published spread picks are 141-159 (47%); at 66%+ confidence they are 70-96; totals are 148-157 (49%).\n## What Could Go Wrong\nHonest caveats: CHI's edge in Bench points (43.7 vs 24.4) is the cleanest path to an upset of this read; CLE's results swing ±18.0 points game to game, so any single-game edge is fragile; CLE is on a L4 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n結論落在客場作戰的 CLE。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 CLE 贏 4.1 分，勝率 62%。\n信心中等（66%）。\n## 本季至今\nCLE 戰績 9-12（主 7-5、客 2-7），場均得 117.0（30 隊中第 6）、失 117.7（30 隊中第 24），淨勝 -0.7（30 隊中第 17），目前 L4。近況：客場負 NY 102-121、主場負 MIA 119-124、主場負 IND 107-124。\nCHI 戰績 9-12，場均得 117.2（30 隊中第 5）、失 120.6（30 隊中第 30），淨勝 -3.4（30 隊中第 22），目前 W3。近況：主場勝 CLE 122-108、客場勝 CHA 107-105、主場勝 IND 108-107。\n對盤口表現：CLE 讓分 7 勝 14 負 (33%)；大分 12 次、小分 9 次；CHI 讓分 12 勝 6 負 (67%)；大分 7 次、小分 11 次。\n近 3 次交手 CLE 1 勝 2 負，平均分差 -7.3（最近一次 2026-03-19：勝 115-110）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-25），CLE 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：CLE 場均失 111.6 分，對手 126.8（聯盟平均 115.8；CLE 第 11、CHI 第 26／30 隊）。\n• **淨勝分**：CLE 場均淨勝 -5.7 分，對手 -10.6（聯盟平均 -4.7；CLE 第 16、CHI 第 25／30 隊）。\n• **失誤轉換得分**：CLE 失誤轉換得 18.5 分，對手 15.5（聯盟平均 17.5；CLE 第 10、CHI 第 23／30 隊）。\n• **三分命中率**：CLE 三分命中 31.5%，對手 29.7%（聯盟平均 34.9%；CLE 第 27、CHI 第 30／30 隊）。\nCHI 能反擊的地方：\n• **板凳得分**：CHI 這項較好，43.7 對 CLE 的 24.4（聯盟平均 35.3；CLE 第 26、CHI 第 6／30 隊）。\n• **快攻得分**：CHI 這項較好，19.8 對 CLE 的 8.0（聯盟平均 14.2；CLE 第 30、CHI 第 5／30 隊）。\n• **禁區得分**：CHI 這項較好，59.2 對 CLE 的 42.6（聯盟平均 47.4；CLE 第 23、CHI 第 3／30 隊）。\n穩定度：這段期間 CLE 單場分差的標準差是 ±18.0 分，CHI 是 ±18.9 分；CLE 的表現較穩。\n## 賽程與休息\nCLE 休一天；CHI 休了 4 天。\n體能上 CHI 較佔便宜。\nCHI 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 234.1 分，防守合計失 238.3 分；近況合計每場出手 76 記三分（聯盟兩隊平均 73）、快攻 28 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 233.4，盤口 225.0，高於盤口 8.4 分。以總分相對盤口 ±18.3 分的分佈換算，大分機率 68%；公布信心 75%。\n## 模型本季戰績\n本季至今，已發佈讓分 141 勝 159 負（47%）；信心 66% 以上的場次 70 勝 96 負；大小分 148 勝 157 負（49%）。\n## 風險\n坦白說：CHI 在板凳得分上的優勢（43.7 對 24.4）是翻掉這份判讀最直接的路徑；CLE 單場分差起伏 ±18.0 分，單場優勢並不牢靠；CLE 正吞 4 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": 4.06,
       "predicted_total": 233.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T02:00:13.197717",
+      "created_at": "2026-12-02T02:30:14.405736",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -132174,37 +132178,37 @@
         ],
         "form": {
           "rec": {
-            "games": 20,
+            "games": 21,
             "wins": 9,
-            "losses": 11,
+            "losses": 12,
             "home": [
               7,
-              4
+              5
             ],
             "away": [
               2,
               7
             ],
-            "ppg": 117.5,
-            "papg": 117.3,
-            "margin": 0.1,
+            "ppg": 117.0,
+            "papg": 117.7,
+            "margin": -0.7,
             "rank": {
-              "ppg": 5,
+              "ppg": 6,
               "papg": 24,
-              "margin": 15
+              "margin": 17
             },
-            "streak": "L3",
+            "streak": "L4",
             "ats": [
               7,
-              13,
+              14,
               0
             ],
             "ou": [
               12,
-              8,
+              9,
               0
             ],
-            "rest": 4
+            "rest": 2
           },
           "opp": {
             "games": 21,
@@ -132222,9 +132226,9 @@
             "papg": 120.6,
             "margin": -3.4,
             "rank": {
-              "ppg": 6,
+              "ppg": 5,
               "papg": 30,
-              "margin": 21
+              "margin": 22
             },
             "streak": "W3",
             "ats": [
@@ -132296,19 +132300,19 @@
         },
         "record": {
           "spread": [
-            140,
-            158
+            141,
+            159
           ],
           "total": [
             148,
-            155
+            157
           ],
           "spread_at_conf": [
-            69,
-            95
+            70,
+            96
           ]
         },
-        "generated_at": "2026-12-02T02:00:13"
+        "generated_at": "2026-12-02T02:30:14"
       },
       "matches": {
         "id": 345,
@@ -132351,13 +132355,13 @@
       "ou_pick": "OVER",
       "ou_line": 225.0,
       "ou_confidence": 90.0,
-      "analysis_content": "## The Call\nMIA at home is the side.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has MIA by 15.6, a 87% win probability.\nConfidence is high at 95%.\n## Season So Far\nMIA is 13-8 (7-3 home, 6-5 away), scoring 120.3 (1st of 30) and allowing 119.5 (26th of 30) for a +0.8 margin (14th of 30), currently on a W2 run. Last out: L 104-111 at PHI, W 108-105 at NY, W 124-119 at CLE.\nWSH is 7-15, scoring 109.2 (27th of 30) and allowing 115.7 (22nd of 30) for a -6.5 margin (25th of 30), on a L3 run. Last out: L 116-131 vs BOS, L 91-116 vs ORL, L 103-115 at CHA.\nAgainst the number: MIA 8-10 against the spread (44%); 10 over / 8 under; WSH 8-12 against the spread (40%); 7 over / 13 under.\nHead to head, MIA is 3-0 in the last 3 meetings with an average margin of +20.0 (most recent 2026-04-10: W 140-117).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-14) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Net margin** — MIA outscores opponents by -2.2 per game against -18.1 (league avg -4.7; MIA 13th vs WSH 29th of 30).\n• **Points** — MIA scores 126.4 a night to 113.7 (league avg 111.1; MIA 1st vs WSH 10th of 30).\n• **Assists** — MIA records 31.1 assists to 25.1 (league avg 25.0; MIA 3rd vs WSH 13th of 30).\n• **Fast-break points** — MIA runs for 21.2 fast-break points to 13.2 (league avg 14.2; MIA 2nd vs WSH 17th of 30).\nWhere WSH pushes back:\n• **Points off turnovers** — WSH holds the better number, 17.2 to MIA's 14.4 (league avg 17.5; MIA 28th vs WSH 16th of 30).\nConsistency check: MIA's game margins over this stretch vary by ±18.5 points (one standard deviation) against ±9.4 for WSH; the more volatile side is MIA.\n## Schedule & Rest\nMIA comes in with 3 days of rest; WSH comes in with 2 days of rest.\nThe rest edge belongs to MIA.\nMIA has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 229.5 points and the two defences concede 235.3; on record they attempt 76 threes between them (league pair average 73) with 34 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 246.5 total points against a line of 225.0, 21.5 points above the number. With totals spreading ±18.3 points around the line, that is a 88% probability of the over; published confidence is 90%.\n## Model Track Record\nThis season, published spread picks are 140-158 (47%); at 95%+ confidence they are 10-12; totals are 148-155 (49%).\n## What Could Go Wrong\nHonest caveats: WSH's edge in Points off turnovers (17.2 vs 14.4) is the cleanest path to an upset of this read; MIA's results swing ±18.5 points game to game, so any single-game edge is fragile.",
-      "analysis_content_zh": "## 結論\n結論落在主場作戰的 MIA。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 MIA 贏 15.6 分，勝率 87%。\n信心高（95%）。\n## 本季至今\nMIA 戰績 13-8（主 7-3、客 6-5），場均得 120.3（30 隊中第 1）、失 119.5（30 隊中第 26），淨勝 +0.8（30 隊中第 14），目前 W2。近況：客場負 PHI 104-111、客場勝 NY 108-105、客場勝 CLE 124-119。\nWSH 戰績 7-15，場均得 109.2（30 隊中第 27）、失 115.7（30 隊中第 22），淨勝 -6.5（30 隊中第 25），目前 L3。近況：主場負 BOS 116-131、主場負 ORL 91-116、客場負 CHA 103-115。\n對盤口表現：MIA 讓分 8 勝 10 負 (44%)；大分 10 次、小分 8 次；WSH 讓分 8 勝 12 負 (40%)；大分 7 次、小分 13 次。\n近 3 次交手 MIA 3 勝 0 負，平均分差 +20.0（最近一次 2026-04-10：勝 140-117）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-14），MIA 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **淨勝分**：MIA 場均淨勝 -2.2 分，對手 -18.1（聯盟平均 -4.7；MIA 第 13、WSH 第 29／30 隊）。\n• **得分**：MIA 場均得 126.4 分，對手 113.7（聯盟平均 111.1；MIA 第 1、WSH 第 10／30 隊）。\n• **助攻**：MIA 助攻 31.1 次，對手 25.1（聯盟平均 25.0；MIA 第 3、WSH 第 13／30 隊）。\n• **快攻得分**：MIA 快攻 21.2 分，對手 13.2（聯盟平均 14.2；MIA 第 2、WSH 第 17／30 隊）。\nWSH 能反擊的地方：\n• **失誤轉換得分**：WSH 這項較好，17.2 對 MIA 的 14.4（聯盟平均 17.5；MIA 第 28、WSH 第 16／30 隊）。\n穩定度：這段期間 MIA 單場分差的標準差是 ±18.5 分，WSH 是 ±9.4 分；MIA 的表現起伏較大。\n## 賽程與休息\nMIA 休了 3 天；WSH 休了 2 天。\n體能上 MIA 較佔便宜。\nMIA 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 229.5 分，防守合計失 235.3 分；近況合計每場出手 76 記三分（聯盟兩隊平均 73）、快攻 34 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 246.5，盤口 225.0，高於盤口 21.5 分。以總分相對盤口 ±18.3 分的分佈換算，大分機率 88%；公布信心 90%。\n## 模型本季戰績\n本季至今，已發佈讓分 140 勝 158 負（47%）；信心 95% 以上的場次 10 勝 12 負；大小分 148 勝 155 負（49%）。\n## 風險\n坦白說：WSH 在失誤轉換得分上的優勢（17.2 對 14.4）是翻掉這份判讀最直接的路徑；MIA 單場分差起伏 ±18.5 分，單場優勢並不牢靠。",
+      "analysis_content": "## The Call\nMIA at home is the side.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has MIA by 15.6, a 87% win probability.\nConfidence is high at 95%.\n## Season So Far\nMIA is 13-8 (7-3 home, 6-5 away), scoring 120.3 (1st of 30) and allowing 119.5 (26th of 30) for a +0.8 margin (14th of 30), currently on a W2 run. Last out: L 104-111 at PHI, W 108-105 at NY, W 124-119 at CLE.\nWSH is 7-15, scoring 109.2 (27th of 30) and allowing 115.7 (22nd of 30) for a -6.5 margin (25th of 30), on a L3 run. Last out: L 116-131 vs BOS, L 91-116 vs ORL, L 103-115 at CHA.\nAgainst the number: MIA 8-10 against the spread (44%); 10 over / 8 under; WSH 8-12 against the spread (40%); 7 over / 13 under.\nHead to head, MIA is 3-0 in the last 3 meetings with an average margin of +20.0 (most recent 2026-04-10: W 140-117).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-14) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Net margin** — MIA outscores opponents by -2.2 per game against -18.1 (league avg -4.7; MIA 13th vs WSH 29th of 30).\n• **Points** — MIA scores 126.4 a night to 113.7 (league avg 111.1; MIA 1st vs WSH 10th of 30).\n• **Assists** — MIA records 31.1 assists to 25.1 (league avg 25.0; MIA 3rd vs WSH 13th of 30).\n• **Fast-break points** — MIA runs for 21.2 fast-break points to 13.2 (league avg 14.2; MIA 2nd vs WSH 17th of 30).\nWhere WSH pushes back:\n• **Points off turnovers** — WSH holds the better number, 17.2 to MIA's 14.4 (league avg 17.5; MIA 28th vs WSH 16th of 30).\nConsistency check: MIA's game margins over this stretch vary by ±18.5 points (one standard deviation) against ±9.4 for WSH; the more volatile side is MIA.\n## Schedule & Rest\nMIA comes in with 3 days of rest; WSH comes in with 2 days of rest.\nThe rest edge belongs to MIA.\nMIA has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 229.5 points and the two defences concede 235.3; on record they attempt 76 threes between them (league pair average 73) with 34 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 246.5 total points against a line of 225.0, 21.5 points above the number. With totals spreading ±18.3 points around the line, that is a 88% probability of the over; published confidence is 90%.\n## Model Track Record\nThis season, published spread picks are 141-159 (47%); at 95%+ confidence they are 11-12; totals are 148-157 (49%).\n## What Could Go Wrong\nHonest caveats: WSH's edge in Points off turnovers (17.2 vs 14.4) is the cleanest path to an upset of this read; MIA's results swing ±18.5 points game to game, so any single-game edge is fragile.",
+      "analysis_content_zh": "## 結論\n結論落在主場作戰的 MIA。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 MIA 贏 15.6 分，勝率 87%。\n信心高（95%）。\n## 本季至今\nMIA 戰績 13-8（主 7-3、客 6-5），場均得 120.3（30 隊中第 1）、失 119.5（30 隊中第 26），淨勝 +0.8（30 隊中第 14），目前 W2。近況：客場負 PHI 104-111、客場勝 NY 108-105、客場勝 CLE 124-119。\nWSH 戰績 7-15，場均得 109.2（30 隊中第 27）、失 115.7（30 隊中第 22），淨勝 -6.5（30 隊中第 25），目前 L3。近況：主場負 BOS 116-131、主場負 ORL 91-116、客場負 CHA 103-115。\n對盤口表現：MIA 讓分 8 勝 10 負 (44%)；大分 10 次、小分 8 次；WSH 讓分 8 勝 12 負 (40%)；大分 7 次、小分 13 次。\n近 3 次交手 MIA 3 勝 0 負，平均分差 +20.0（最近一次 2026-04-10：勝 140-117）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-14），MIA 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **淨勝分**：MIA 場均淨勝 -2.2 分，對手 -18.1（聯盟平均 -4.7；MIA 第 13、WSH 第 29／30 隊）。\n• **得分**：MIA 場均得 126.4 分，對手 113.7（聯盟平均 111.1；MIA 第 1、WSH 第 10／30 隊）。\n• **助攻**：MIA 助攻 31.1 次，對手 25.1（聯盟平均 25.0；MIA 第 3、WSH 第 13／30 隊）。\n• **快攻得分**：MIA 快攻 21.2 分，對手 13.2（聯盟平均 14.2；MIA 第 2、WSH 第 17／30 隊）。\nWSH 能反擊的地方：\n• **失誤轉換得分**：WSH 這項較好，17.2 對 MIA 的 14.4（聯盟平均 17.5；MIA 第 28、WSH 第 16／30 隊）。\n穩定度：這段期間 MIA 單場分差的標準差是 ±18.5 分，WSH 是 ±9.4 分；MIA 的表現起伏較大。\n## 賽程與休息\nMIA 休了 3 天；WSH 休了 2 天。\n體能上 MIA 較佔便宜。\nMIA 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 229.5 分，防守合計失 235.3 分；近況合計每場出手 76 記三分（聯盟兩隊平均 73）、快攻 34 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 246.5，盤口 225.0，高於盤口 21.5 分。以總分相對盤口 ±18.3 分的分佈換算，大分機率 88%；公布信心 90%。\n## 模型本季戰績\n本季至今，已發佈讓分 141 勝 159 負（47%）；信心 95% 以上的場次 11 勝 12 負；大小分 148 勝 157 負（49%）。\n## 風險\n坦白說：WSH 在失誤轉換得分上的優勢（17.2 對 14.4）是翻掉這份判讀最直接的路徑；MIA 單場分差起伏 ±18.5 分，單場優勢並不牢靠。",
       "predicted_margin": 15.57,
       "predicted_total": 246.46,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T02:00:13.261635",
+      "created_at": "2026-12-02T02:30:14.482573",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -132669,19 +132673,19 @@
         },
         "record": {
           "spread": [
-            140,
-            158
+            141,
+            159
           ],
           "total": [
             148,
-            155
+            157
           ],
           "spread_at_conf": [
-            10,
+            11,
             12
           ]
         },
-        "generated_at": "2026-12-02T02:00:13"
+        "generated_at": "2026-12-02T02:30:14"
       },
       "matches": {
         "id": 344,
@@ -132724,13 +132728,13 @@
       "ou_pick": "OVER",
       "ou_line": 225.0,
       "ou_confidence": 88.0,
-      "analysis_content": "## The Call\nPOR at home is the side.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has POR by 9.1, a 75% win probability.\nConfidence is high at 86%.\n## Season So Far\nPOR is 14-7 (6-2 home, 8-5 away), scoring 116.6 (8th of 30) and allowing 110.4 (8th of 30) for a +6.2 margin (7th of 30), currently on a W4 run. Last out: W 116-111 vs SA, W 116-94 vs GS, W 112-109 vs NO.\nUTAH is 5-17, scoring 108.5 (28th of 30) and allowing 115.1 (19th of 30) for a -6.6 margin (26th of 30), on a W1 run. Last out: L 94-109 at LAL, L 107-120 vs DEN, W 112-105 vs PHX.\nAgainst the number: POR 11-8 against the spread (58%); 8 over / 11 under; UTAH 8-12 against the spread (40%); 7 over / 13 under.\nHead to head, POR is 3-0 in the last 3 meetings with an average margin of +15.3 (most recent 2026-03-13: W 124-114).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-04-28), here is where POR separates from UTAH. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — POR gives up 112.8 to 132.8 (league avg 115.8; POR 13th vs UTAH 30th of 30).\n• **FT%** — POR converts 75.9% at the line to 67.5% (league avg 77.5%; POR 21st vs UTAH 30th of 30).\n• **Net margin** — POR outscores opponents by -4.3 per game against -14.2 (league avg -4.7; POR 14th vs UTAH 28th of 30).\n• **Turnovers** — POR commits 13.3 turnovers to 14.2 (league avg 13.6; POR 14th vs UTAH 21st of 30).\nWhere UTAH pushes back:\n• **Paint points** — UTAH holds the better number, 64.0 to POR's 43.2 (league avg 47.4; POR 22nd vs UTAH 1st of 30).\n• **Assists** — UTAH holds the better number, 31.9 to POR's 24.0 (league avg 25.0; POR 19th vs UTAH 2nd of 30).\n• **Fast-break points** — UTAH holds the better number, 24.9 to POR's 14.5 (league avg 14.2; POR 13th vs UTAH 1st of 30).\nConsistency check: POR's game margins over this stretch vary by ±12.7 points (one standard deviation) against ±22.0 for UTAH; the steadier side is POR.\n## Schedule & Rest\nPOR comes in with 3 days of rest; UTAH comes in with 3 days of rest.\nPOR has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 225.1 points and the two defences concede 225.5; on record they attempt 73 threes between them (league pair average 73) with 39 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 237.7 total points against a line of 225.0, 12.7 points above the number. With totals spreading ±18.3 points around the line, that is a 76% probability of the over; published confidence is 88%.\n## Model Track Record\nThis season, published spread picks are 140-158 (47%); at 86%+ confidence they are 23-27; totals are 148-155 (49%).\n## What Could Go Wrong\nHonest caveats: UTAH's edge in Paint points (64.0 vs 43.2) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n結論落在主場作戰的 POR。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 POR 贏 9.1 分，勝率 75%。\n信心高（86%）。\n## 本季至今\nPOR 戰績 14-7（主 6-2、客 8-5），場均得 116.6（30 隊中第 8）、失 110.4（30 隊中第 8），淨勝 +6.2（30 隊中第 7），目前 W4。近況：主場勝 SA 116-111、主場勝 GS 116-94、主場勝 NO 112-109。\nUTAH 戰績 5-17，場均得 108.5（30 隊中第 28）、失 115.1（30 隊中第 19），淨勝 -6.6（30 隊中第 26），目前 W1。近況：客場負 LAL 94-109、主場負 DEN 107-120、主場勝 PHX 112-105。\n對盤口表現：POR 讓分 11 勝 8 負 (58%)；大分 8 次、小分 11 次；UTAH 讓分 8 勝 12 負 (40%)；大分 7 次、小分 13 次。\n近 3 次交手 POR 3 勝 0 負，平均分差 +15.3（最近一次 2026-03-13：勝 124-114）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-28）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：POR 場均失 112.8 分，對手 132.8（聯盟平均 115.8；POR 第 13、UTAH 第 30／30 隊）。\n• **罰球命中率**：POR 罰球 75.9%，對手 67.5%（聯盟平均 77.5%；POR 第 21、UTAH 第 30／30 隊）。\n• **淨勝分**：POR 場均淨勝 -4.3 分，對手 -14.2（聯盟平均 -4.7；POR 第 14、UTAH 第 28／30 隊）。\n• **失誤**：POR 失誤 13.3 次，對手 14.2（聯盟平均 13.6；POR 第 14、UTAH 第 21／30 隊）。\nUTAH 能反擊的地方：\n• **禁區得分**：UTAH 這項較好，64.0 對 POR 的 43.2（聯盟平均 47.4；POR 第 22、UTAH 第 1／30 隊）。\n• **助攻**：UTAH 這項較好，31.9 對 POR 的 24.0（聯盟平均 25.0；POR 第 19、UTAH 第 2／30 隊）。\n• **快攻得分**：UTAH 這項較好，24.9 對 POR 的 14.5（聯盟平均 14.2；POR 第 13、UTAH 第 1／30 隊）。\n穩定度：這段期間 POR 單場分差的標準差是 ±12.7 分，UTAH 是 ±22.0 分；POR 的表現較穩。\n## 賽程與休息\nPOR 休了 3 天；UTAH 休了 3 天。\nPOR 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 225.1 分，防守合計失 225.5 分；近況合計每場出手 73 記三分（聯盟兩隊平均 73）、快攻 39 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 237.7，盤口 225.0，高於盤口 12.7 分。以總分相對盤口 ±18.3 分的分佈換算，大分機率 76%；公布信心 88%。\n## 模型本季戰績\n本季至今，已發佈讓分 140 勝 158 負（47%）；信心 86% 以上的場次 23 勝 27 負；大小分 148 勝 155 負（49%）。\n## 風險\n坦白說：UTAH 在禁區得分上的優勢（64.0 對 43.2）是翻掉這份判讀最直接的路徑。",
+      "analysis_content": "## The Call\nPOR at home is the side.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has POR by 9.1, a 75% win probability.\nConfidence is high at 86%.\n## Season So Far\nPOR is 14-7 (6-2 home, 8-5 away), scoring 116.6 (8th of 30) and allowing 110.4 (8th of 30) for a +6.2 margin (7th of 30), currently on a W4 run. Last out: W 116-111 vs SA, W 116-94 vs GS, W 112-109 vs NO.\nUTAH is 5-17, scoring 108.5 (28th of 30) and allowing 115.1 (19th of 30) for a -6.6 margin (26th of 30), on a W1 run. Last out: L 94-109 at LAL, L 107-120 vs DEN, W 112-105 vs PHX.\nAgainst the number: POR 11-8 against the spread (58%); 8 over / 11 under; UTAH 8-12 against the spread (40%); 7 over / 13 under.\nHead to head, POR is 3-0 in the last 3 meetings with an average margin of +15.3 (most recent 2026-03-13: W 124-114).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-04-28), here is where POR separates from UTAH. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — POR gives up 112.8 to 132.8 (league avg 115.8; POR 13th vs UTAH 30th of 30).\n• **FT%** — POR converts 75.9% at the line to 67.5% (league avg 77.5%; POR 21st vs UTAH 30th of 30).\n• **Net margin** — POR outscores opponents by -4.3 per game against -14.2 (league avg -4.7; POR 14th vs UTAH 28th of 30).\n• **Turnovers** — POR commits 13.3 turnovers to 14.2 (league avg 13.6; POR 14th vs UTAH 21st of 30).\nWhere UTAH pushes back:\n• **Paint points** — UTAH holds the better number, 64.0 to POR's 43.2 (league avg 47.4; POR 22nd vs UTAH 1st of 30).\n• **Assists** — UTAH holds the better number, 31.9 to POR's 24.0 (league avg 25.0; POR 19th vs UTAH 2nd of 30).\n• **Fast-break points** — UTAH holds the better number, 24.9 to POR's 14.5 (league avg 14.2; POR 13th vs UTAH 1st of 30).\nConsistency check: POR's game margins over this stretch vary by ±12.7 points (one standard deviation) against ±22.0 for UTAH; the steadier side is POR.\n## Schedule & Rest\nPOR comes in with 3 days of rest; UTAH comes in with 3 days of rest.\nPOR has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 225.1 points and the two defences concede 225.5; on record they attempt 73 threes between them (league pair average 73) with 39 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 237.7 total points against a line of 225.0, 12.7 points above the number. With totals spreading ±18.3 points around the line, that is a 76% probability of the over; published confidence is 88%.\n## Model Track Record\nThis season, published spread picks are 141-159 (47%); at 86%+ confidence they are 24-27; totals are 148-157 (49%).\n## What Could Go Wrong\nHonest caveats: UTAH's edge in Paint points (64.0 vs 43.2) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n結論落在主場作戰的 POR。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 POR 贏 9.1 分，勝率 75%。\n信心高（86%）。\n## 本季至今\nPOR 戰績 14-7（主 6-2、客 8-5），場均得 116.6（30 隊中第 8）、失 110.4（30 隊中第 8），淨勝 +6.2（30 隊中第 7），目前 W4。近況：主場勝 SA 116-111、主場勝 GS 116-94、主場勝 NO 112-109。\nUTAH 戰績 5-17，場均得 108.5（30 隊中第 28）、失 115.1（30 隊中第 19），淨勝 -6.6（30 隊中第 26），目前 W1。近況：客場負 LAL 94-109、主場負 DEN 107-120、主場勝 PHX 112-105。\n對盤口表現：POR 讓分 11 勝 8 負 (58%)；大分 8 次、小分 11 次；UTAH 讓分 8 勝 12 負 (40%)；大分 7 次、小分 13 次。\n近 3 次交手 POR 3 勝 0 負，平均分差 +15.3（最近一次 2026-03-13：勝 124-114）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-28）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：POR 場均失 112.8 分，對手 132.8（聯盟平均 115.8；POR 第 13、UTAH 第 30／30 隊）。\n• **罰球命中率**：POR 罰球 75.9%，對手 67.5%（聯盟平均 77.5%；POR 第 21、UTAH 第 30／30 隊）。\n• **淨勝分**：POR 場均淨勝 -4.3 分，對手 -14.2（聯盟平均 -4.7；POR 第 14、UTAH 第 28／30 隊）。\n• **失誤**：POR 失誤 13.3 次，對手 14.2（聯盟平均 13.6；POR 第 14、UTAH 第 21／30 隊）。\nUTAH 能反擊的地方：\n• **禁區得分**：UTAH 這項較好，64.0 對 POR 的 43.2（聯盟平均 47.4；POR 第 22、UTAH 第 1／30 隊）。\n• **助攻**：UTAH 這項較好，31.9 對 POR 的 24.0（聯盟平均 25.0；POR 第 19、UTAH 第 2／30 隊）。\n• **快攻得分**：UTAH 這項較好，24.9 對 POR 的 14.5（聯盟平均 14.2；POR 第 13、UTAH 第 1／30 隊）。\n穩定度：這段期間 POR 單場分差的標準差是 ±12.7 分，UTAH 是 ±22.0 分；POR 的表現較穩。\n## 賽程與休息\nPOR 休了 3 天；UTAH 休了 3 天。\nPOR 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 225.1 分，防守合計失 225.5 分；近況合計每場出手 73 記三分（聯盟兩隊平均 73）、快攻 39 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 237.7，盤口 225.0，高於盤口 12.7 分。以總分相對盤口 ±18.3 分的分佈換算，大分機率 76%；公布信心 88%。\n## 模型本季戰績\n本季至今，已發佈讓分 141 勝 159 負（47%）；信心 86% 以上的場次 24 勝 27 負；大小分 148 勝 157 負（49%）。\n## 風險\n坦白說：UTAH 在禁區得分上的優勢（64.0 對 43.2）是翻掉這份判讀最直接的路徑。",
       "predicted_margin": 9.1,
       "predicted_total": 237.74,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T02:00:13.324959",
+      "created_at": "2026-12-02T02:30:14.560039",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -133021,8 +133025,8 @@
           "total_is_default": true
         },
         "probability": {
-          "cover": 0.748,
-          "win_model": 0.748,
+          "cover": 0.749,
+          "win_model": 0.749,
           "win_market": null,
           "total": 0.756,
           "sigma_spread": 13.6,
@@ -133042,19 +133046,19 @@
         },
         "record": {
           "spread": [
-            140,
-            158
+            141,
+            159
           ],
           "total": [
             148,
-            155
+            157
           ],
           "spread_at_conf": [
-            23,
+            24,
             27
           ]
         },
-        "generated_at": "2026-12-02T02:00:13"
+        "generated_at": "2026-12-02T02:30:14"
       },
       "matches": {
         "id": 346,
