@@ -12823,20 +12823,20 @@
       "home_team_id": 26,
       "away_team_id": 30,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 98,
-      "away_score": 107,
+      "home_score": 102,
+      "away_score": 111,
       "period_scores": {
         "home": [
           34,
           26,
           14,
-          24
+          28
         ],
         "away": [
           18,
           29,
           27,
-          33
+          37
         ]
       },
       "vegas_spread": -4.5,
@@ -12861,13 +12861,13 @@
       "home_team_id": 22,
       "away_team_id": 17,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 59,
+      "home_score": 61,
       "away_score": 65,
       "period_scores": {
         "home": [
           29,
           30,
-          0
+          2
         ],
         "away": [
           21,
@@ -12925,8 +12925,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 5.5,
+      "vegas_total": 224.5,
       "home_team": {
         "code": "PHI",
         "full_name": "Philadelphia 76ers",
@@ -13026,7 +13026,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 9.5,
-      "vegas_total": 230.5,
+      "vegas_total": 229.5,
       "home_team": {
         "code": "NO",
         "full_name": "New Orleans Pelicans",
@@ -13075,8 +13075,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -6.5,
+      "vegas_total": 230.5,
       "home_team": {
         "code": "ATL",
         "full_name": "Atlanta Hawks",
@@ -127524,13 +127524,13 @@
         "home_team_id": 22,
         "away_team_id": 17,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 59,
+        "home_score": 61,
         "away_score": 65,
         "period_scores": {
           "home": [
             29,
             30,
-            0
+            2
           ],
           "away": [
             21,
@@ -127908,20 +127908,20 @@
         "home_team_id": 26,
         "away_team_id": 30,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 98,
-        "away_score": 107,
+        "home_score": 102,
+        "away_score": 111,
         "period_scores": {
           "home": [
             34,
             26,
             14,
-            24
+            28
           ],
           "away": [
             18,
             29,
             27,
-            33
+            37
           ]
         },
         "vegas_spread": -4.5,
@@ -128297,8 +128297,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -6.5,
+        "vegas_total": 230.5,
         "home_team": {
           "code": "ATL",
           "full_name": "Atlanta Hawks",
@@ -130908,8 +130908,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 5.5,
+        "vegas_total": 224.5,
         "home_team": {
           "code": "PHI",
           "full_name": "Philadelphia 76ers",
@@ -131655,7 +131655,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 9.5,
-        "vegas_total": 230.5,
+        "vegas_total": 229.5,
         "home_team": {
           "code": "NO",
           "full_name": "New Orleans Pelicans",
@@ -132064,7 +132064,7 @@
       "predicted_total": 233.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T05:00:17.016929",
+      "created_at": "2026-12-02T05:30:12.952261",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -132388,7 +132388,7 @@
             97
           ]
         },
-        "generated_at": "2026-12-02T05:00:17"
+        "generated_at": "2026-12-02T05:30:12"
       },
       "matches": {
         "id": 345,
@@ -132437,7 +132437,7 @@
       "predicted_total": 246.46,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T05:00:17.086127",
+      "created_at": "2026-12-02T05:30:13.013495",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -132761,7 +132761,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-02T05:00:17"
+        "generated_at": "2026-12-02T05:30:13"
       },
       "matches": {
         "id": 344,
@@ -132810,7 +132810,7 @@
       "predicted_total": 237.74,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T05:00:17.157469",
+      "created_at": "2026-12-02T05:30:13.074257",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -133134,7 +133134,7 @@
             27
           ]
         },
-        "generated_at": "2026-12-02T05:00:17"
+        "generated_at": "2026-12-02T05:30:13"
       },
       "matches": {
         "id": 346,
