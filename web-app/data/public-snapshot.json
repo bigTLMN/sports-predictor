@@ -12595,16 +12595,18 @@
       "home_team_id": 6,
       "away_team_id": 11,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 63,
-      "away_score": 55,
+      "home_score": 65,
+      "away_score": 64,
       "period_scores": {
         "home": [
           31,
-          32
+          32,
+          2
         ],
         "away": [
           20,
-          35
+          35,
+          9
         ]
       },
       "vegas_spread": -1.5,
@@ -12629,18 +12631,18 @@
       "home_team_id": 20,
       "away_team_id": 14,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 56,
-      "away_score": 63,
+      "home_score": 60,
+      "away_score": 68,
       "period_scores": {
         "home": [
           30,
           22,
-          4
+          8
         ],
         "away": [
           25,
           33,
-          5
+          10
         ]
       },
       "vegas_spread": -3.5,
@@ -12665,16 +12667,16 @@
       "home_team_id": 15,
       "away_team_id": 1,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 40,
-      "away_score": 35,
+      "home_score": 46,
+      "away_score": 40,
       "period_scores": {
         "home": [
           31,
-          9
+          15
         ],
         "away": [
           21,
-          14
+          19
         ]
       },
       "vegas_spread": -3.5,
@@ -12699,14 +12701,14 @@
       "home_team_id": 5,
       "away_team_id": 28,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 13,
-      "away_score": 17,
+      "home_score": 21,
+      "away_score": 20,
       "period_scores": {
         "home": [
-          13
+          21
         ],
         "away": [
-          17
+          20
         ]
       },
       "vegas_spread": 8.5,
@@ -12735,7 +12737,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -5.5,
-      "vegas_total": 215.5,
+      "vegas_total": 214.5,
       "home_team": {
         "code": "HOU",
         "full_name": "Houston Rockets",
@@ -125142,14 +125144,14 @@
         "home_team_id": 5,
         "away_team_id": 28,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 13,
-        "away_score": 17,
+        "home_score": 21,
+        "away_score": 20,
         "period_scores": {
           "home": [
-            13
+            21
           ],
           "away": [
-            17
+            20
           ]
         },
         "vegas_spread": 8.5,
@@ -125522,16 +125524,18 @@
         "home_team_id": 6,
         "away_team_id": 11,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 63,
-        "away_score": 55,
+        "home_score": 65,
+        "away_score": 64,
         "period_scores": {
           "home": [
             31,
-            32
+            32,
+            2
           ],
           "away": [
             20,
-            35
+            35,
+            9
           ]
         },
         "vegas_spread": -1.5,
@@ -125908,7 +125912,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -5.5,
-        "vegas_total": 215.5,
+        "vegas_total": 214.5,
         "home_team": {
           "code": "HOU",
           "full_name": "Houston Rockets",
@@ -126277,16 +126281,16 @@
         "home_team_id": 15,
         "away_team_id": 1,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 40,
-        "away_score": 35,
+        "home_score": 46,
+        "away_score": 40,
         "period_scores": {
           "home": [
             31,
-            9
+            15
           ],
           "away": [
             21,
-            14
+            19
           ]
         },
         "vegas_spread": -3.5,
@@ -126659,18 +126663,18 @@
         "home_team_id": 20,
         "away_team_id": 14,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 56,
-        "away_score": 63,
+        "home_score": 60,
+        "away_score": 68,
         "period_scores": {
           "home": [
             30,
             22,
-            4
+            8
           ],
           "away": [
             25,
             33,
-            5
+            10
           ]
         },
         "vegas_spread": -3.5,
@@ -131932,7 +131936,7 @@
       "predicted_total": 233.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T01:00:15.413137",
+      "created_at": "2026-12-02T01:30:14.049373",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -132256,7 +132260,7 @@
             95
           ]
         },
-        "generated_at": "2026-12-02T01:00:15"
+        "generated_at": "2026-12-02T01:30:14"
       },
       "matches": {
         "id": 345,
@@ -132305,7 +132309,7 @@
       "predicted_total": 246.46,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T01:00:15.476578",
+      "created_at": "2026-12-02T01:30:14.117576",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -132629,7 +132633,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-02T01:00:15"
+        "generated_at": "2026-12-02T01:30:14"
       },
       "matches": {
         "id": 344,
@@ -132678,7 +132682,7 @@
       "predicted_total": 237.74,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-02T01:00:15.543857",
+      "created_at": "2026-12-02T01:30:14.184666",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -133002,7 +133006,7 @@
             27
           ]
         },
-        "generated_at": "2026-12-02T01:00:15"
+        "generated_at": "2026-12-02T01:30:14"
       },
       "matches": {
         "id": 346,
