@@ -12785,20 +12785,20 @@
       "home_team_id": 21,
       "away_team_id": 12,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 86,
-      "away_score": 88,
+      "home_score": 90,
+      "away_score": 92,
       "period_scores": {
         "home": [
           22,
           22,
           28,
-          14
+          18
         ],
         "away": [
           33,
           22,
           28,
-          5
+          9
         ]
       },
       "vegas_spread": -6.5,
@@ -12856,10 +12856,17 @@
       "start_time": "2026-12-02T04:00Z",
       "home_team_id": 22,
       "away_team_id": 17,
-      "status": "STATUS_SCHEDULED",
-      "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "status": "STATUS_IN_PROGRESS",
+      "home_score": 5,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          5
+        ],
+        "away": [
+          2
+        ]
+      },
       "vegas_spread": -4.5,
       "vegas_total": 220.5,
       "home_team": {
@@ -127123,20 +127130,20 @@
         "home_team_id": 21,
         "away_team_id": 12,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 86,
-        "away_score": 88,
+        "home_score": 90,
+        "away_score": 92,
         "period_scores": {
           "home": [
             22,
             22,
             28,
-            14
+            18
           ],
           "away": [
             33,
             22,
             28,
-            5
+            9
           ]
         },
         "vegas_spread": -6.5,
@@ -127508,10 +127515,17 @@
         "start_time": "2026-12-02T04:00Z",
         "home_team_id": 22,
         "away_team_id": 17,
-        "status": "STATUS_SCHEDULED",
-        "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "status": "STATUS_IN_PROGRESS",
+        "home_score": 5,
+        "away_score": 2,
+        "period_scores": {
+          "home": [
+            5
+          ],
+          "away": [
+            2
+          ]
+        },
         "vegas_spread": -4.5,
         "vegas_total": 220.5,
         "home_team": {
