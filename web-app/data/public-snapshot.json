@@ -13583,16 +13583,18 @@
       "home_team_id": 10,
       "away_team_id": 21,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 72,
-      "away_score": 51,
+      "home_score": 75,
+      "away_score": 53,
       "period_scores": {
         "home": [
           31,
-          41
+          41,
+          3
         ],
         "away": [
           25,
-          26
+          26,
+          2
         ]
       },
       "vegas_spread": -9.5,
@@ -13621,7 +13623,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -2.5,
-      "vegas_total": 231.5,
+      "vegas_total": 229.5,
       "home_team": {
         "code": "UTAH",
         "full_name": "Utah Jazz",
@@ -13646,7 +13648,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -1.5,
-      "vegas_total": 221.5,
+      "vegas_total": 222.5,
       "home_team": {
         "code": "CLE",
         "full_name": "Cleveland Cavaliers",
@@ -136143,7 +136145,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -1.5,
-        "vegas_total": 221.5,
+        "vegas_total": 222.5,
         "home_team": {
           "code": "CLE",
           "full_name": "Cleveland Cavaliers",
@@ -136885,16 +136887,18 @@
         "home_team_id": 10,
         "away_team_id": 21,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 72,
-        "away_score": 51,
+        "home_score": 75,
+        "away_score": 53,
         "period_scores": {
           "home": [
             31,
-            41
+            41,
+            3
           ],
           "away": [
             25,
-            26
+            26,
+            2
           ]
         },
         "vegas_spread": -9.5,
@@ -138390,7 +138394,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -2.5,
-        "vegas_total": 231.5,
+        "vegas_total": 229.5,
         "home_team": {
           "code": "UTAH",
           "full_name": "Utah Jazz",
@@ -138426,7 +138430,7 @@
       "predicted_total": 227.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-06T21:30:12.218363",
+      "created_at": "2026-12-06T22:00:12.165966",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -138750,7 +138754,7 @@
             47
           ]
         },
-        "generated_at": "2026-12-06T21:30:12"
+        "generated_at": "2026-12-06T22:00:12"
       },
       "matches": {
         "id": 360,
@@ -138799,7 +138803,7 @@
       "predicted_total": 245.63,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-06T21:30:12.276113",
+      "created_at": "2026-12-06T22:00:12.222516",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -139123,7 +139127,7 @@
             113
           ]
         },
-        "generated_at": "2026-12-06T21:30:12"
+        "generated_at": "2026-12-06T22:00:12"
       },
       "matches": {
         "id": 358,
@@ -139172,7 +139176,7 @@
       "predicted_total": 218.55,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-06T21:30:12.331378",
+      "created_at": "2026-12-06T22:00:12.276625",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -139496,7 +139500,7 @@
             156
           ]
         },
-        "generated_at": "2026-12-06T21:30:12"
+        "generated_at": "2026-12-06T22:00:12"
       },
       "matches": {
         "id": 359,
@@ -139545,7 +139549,7 @@
       "predicted_total": 237.5,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-06T21:30:12.392365",
+      "created_at": "2026-12-06T22:00:12.335264",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -139869,7 +139873,7 @@
             94
           ]
         },
-        "generated_at": "2026-12-06T21:30:12"
+        "generated_at": "2026-12-06T22:00:12"
       },
       "matches": {
         "id": 361,
