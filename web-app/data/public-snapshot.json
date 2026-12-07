@@ -13735,20 +13735,20 @@
       "home_team_id": 17,
       "away_team_id": 12,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 97,
-      "away_score": 99,
+      "home_score": 99,
+      "away_score": 100,
       "period_scores": {
         "home": [
           25,
           25,
           30,
-          17
+          19
         ],
         "away": [
           21,
           23,
           33,
-          22
+          23
         ]
       },
       "vegas_spread": -5.5,
@@ -13772,9 +13772,9 @@
       "start_time": "2026-12-07T00:00Z",
       "home_team_id": 18,
       "away_team_id": 13,
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINISHED",
       "home_score": 113,
-      "away_score": 115,
+      "away_score": 117,
       "period_scores": {
         "home": [
           38,
@@ -13786,7 +13786,7 @@
           34,
           27,
           23,
-          31
+          33
         ]
       },
       "vegas_spread": -1.5,
@@ -13811,14 +13811,14 @@
       "home_team_id": 8,
       "away_team_id": 23,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 13,
-      "away_score": 10,
+      "home_score": 16,
+      "away_score": 13,
       "period_scores": {
         "home": [
-          13
+          16
         ],
         "away": [
-          10
+          13
         ]
       },
       "vegas_spread": -14.5,
@@ -136601,14 +136601,14 @@
         "home_team_id": 8,
         "away_team_id": 23,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 13,
-        "away_score": 10,
+        "home_score": 16,
+        "away_score": 13,
         "period_scores": {
           "home": [
-            13
+            16
           ],
           "away": [
-            10
+            13
           ]
         },
         "vegas_spread": -14.5,
@@ -137367,20 +137367,20 @@
         "home_team_id": 17,
         "away_team_id": 12,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 97,
-        "away_score": 99,
+        "home_score": 99,
+        "away_score": 100,
         "period_scores": {
           "home": [
             25,
             25,
             30,
-            17
+            19
           ],
           "away": [
             21,
             23,
             33,
-            22
+            23
           ]
         },
         "vegas_spread": -5.5,
@@ -137418,8 +137418,8 @@
       "analysis_content_zh": "## 結論\n數字指向 OKC（主場）。\n市場開 OKC +2.5，等於預期輸 2.5 分、勝率 43%；模型估 OKC +5.8（勝率 67%），與盤口差 8.3 分，有利於過盤。\n以本季 313 場實際結果量得換算，8.3 分的優勢等於 73% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +7.9；我們固定把它往盤口拉 20%，尊重市場定價。\n信心高（83%）。\n## 本季至今\nOKC 戰績 11-12（主 6-3、客 5-9），場均得 111.6（30 隊中第 20）、失 111.0（30 隊中第 11），淨勝 +0.7（30 隊中第 13），目前 L1。近況：客場負 MIL 111-119、客場勝 BKN 109-101、主場負 BKN 111-119。\nLAL 戰績 17-6，場均得 116.9（30 隊中第 6）、失 112.0（30 隊中第 14），淨勝 +4.8（30 隊中第 8），目前 W1。近況：客場勝 MEM 103-95、客場負 HOU 105-110、客場勝 NO 129-123。\n對盤口表現：OKC 讓分 7 勝 14 負 (33%)；大分 12 次、小分 9 次；LAL 讓分 13 勝 8 負 (62%)；大分 12 次、小分 9 次。\n近 3 次交手 OKC 3 勝 0 負，平均分差 +15.3（最近一次 2026-05-11：勝 115-110）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-05-30）裡，OKC 和 LAL 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：OKC 板凳貢獻 44.9 分，對手 21.6（聯盟平均 35.3；OKC 第 5、LAL 第 28／30 隊）。\n• **失誤**：OKC 失誤 12.3 次，對手 17.0（聯盟平均 13.6；OKC 第 8、LAL 第 29／30 隊）。\n• **得分**：OKC 場均得 113.4 分，對手 102.2（聯盟平均 111.1；OKC 第 11、LAL 第 29／30 隊）。\n• **失誤轉換得分**：OKC 失誤轉換得 20.6 分，對手 14.6（聯盟平均 17.5；OKC 第 4、LAL 第 27／30 隊）。\nLAL 能反擊的地方：\n• **失分**：LAL 這項較好，107.1 對 OKC 的 111.4（聯盟平均 115.8；OKC 第 10、LAL 第 7／30 隊）。\n• **三分命中率**：LAL 這項較好，38.5% 對 OKC 的 35.9%（聯盟平均 34.9%；OKC 第 9、LAL 第 5／30 隊）。\n• **禁區得分**：LAL 這項較好，45.0 對 OKC 的 42.0（聯盟平均 47.4；OKC 第 24、LAL 第 18／30 隊）。\n穩定度：這段期間 OKC 單場分差的標準差是 ±16.1 分，LAL 是 ±13.8 分；OKC 的表現起伏較大。\n## 賽程與休息\nOKC 休了 3 天；LAL 休了 3 天。\nOKC 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 224.5\n節奏觀察：本季兩隊進攻合計 228.5 分，防守合計失 223.0 分；近況合計每場出手 63 記三分（聯盟兩隊平均 73）、快攻 21 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 216.0，盤口 224.5，低於盤口 8.5 分。以總分相對盤口 ±18.3 分的分佈換算，小分機率 68%；公布信心 75%。\n## 模型本季戰績\n本季至今，已發佈讓分 151 勝 171 負（47%）；信心 83% 以上的場次 28 勝 39 負；大小分 161 勝 166 負（49%）。\n## 風險\n坦白說：LAL 在失分上的優勢（107.1 對 111.4）是翻掉這份判讀最直接的路徑；OKC 單場分差起伏 ±16.1 分，單場優勢並不牢靠。",
       "predicted_margin": 5.81,
       "predicted_total": 216.03,
-      "spread_outcome": null,
-      "total_outcome": null,
+      "spread_outcome": "LOSS",
+      "total_outcome": "LOSS",
       "created_at": "2026-12-05T23:30:12.469869",
       "analysis_facts": {
         "profile_games": 10,
@@ -137752,9 +137752,9 @@
         "start_time": "2026-12-07T00:00Z",
         "home_team_id": 18,
         "away_team_id": 13,
-        "status": "STATUS_IN_PROGRESS",
+        "status": "STATUS_FINISHED",
         "home_score": 113,
-        "away_score": 115,
+        "away_score": 117,
         "period_scores": {
           "home": [
             38,
@@ -137766,7 +137766,7 @@
             34,
             27,
             23,
-            31
+            33
           ]
         },
         "vegas_spread": -1.5,
