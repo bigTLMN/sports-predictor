@@ -14081,7 +14081,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 5.5,
-      "vegas_total": 206.5,
+      "vegas_total": 207.5,
       "home_team": {
         "code": "CHA",
         "full_name": "Charlotte Hornets",
@@ -14180,7 +14180,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 1.5,
+      "vegas_spread": -1.5,
       "vegas_total": 231.5,
       "home_team": {
         "code": "BKN",
@@ -14281,7 +14281,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 2.5,
-      "vegas_total": 221.5,
+      "vegas_total": 220.5,
       "home_team": {
         "code": "PHX",
         "full_name": "Phoenix Suns",
@@ -14406,7 +14406,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 2.5,
-      "vegas_total": 210.5,
+      "vegas_total": 212.5,
       "home_team": {
         "code": "BOS",
         "full_name": "Boston Celtics",
@@ -141346,20 +141346,20 @@
       "id": 343,
       "match_id": 368,
       "recommended_team_id": 27,
-      "confidence_score": 63.0,
-      "spread_logic": "AI projects NO to win by 4.8 pts",
-      "spread_logic_zh": "AI 預測 NO 贏 4.8 分",
-      "line_info": "1.5",
+      "confidence_score": 72.0,
+      "spread_logic": "AI projects NO to win by 4.2 pts",
+      "spread_logic_zh": "AI 預測 NO 贏 4.2 分",
+      "line_info": "-1.5",
       "ou_pick": "OVER",
       "ou_line": 231.5,
       "ou_confidence": 51.0,
-      "analysis_content": "## The Call\nNO on the road is the side.\nThe market has NO at -1.5, which implies a 1.5-point win and a 54% win probability. Our projection is +4.8 for NO (64% to win), a gap of 3.3 points in favour of the cover.\nConverted with measured from 328 games this season, a 3.3-point edge is a 60% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was +5.6; we pull it 20% toward the line to respect price discovery.\nConfidence is modest at 63%.\n## Season So Far\nNO is 9-17 (5-10 home, 4-7 away), scoring 113.6 (13th of 30) and allowing 119.3 (26th of 30) for a -5.7 margin (25th of 30), currently on a L2 run. Last out: W 113-105 at SAC, L 123-129 vs LAL, L 119-120 vs GS.\nBKN is 7-16, scoring 111.6 (21st of 30) and allowing 118.1 (25th of 30) for a -6.5 margin (27th of 30), on a W2 run. Last out: L 101-109 vs OKC, W 119-111 at OKC, W 118-91 at CHI.\nAgainst the number: NO 14-9 against the spread (61%); 13 over / 10 under; BKN 13-8 against the spread (62%); 13 over / 8 under.\nHead to head, NO is 1-2 in the last 3 meetings with an average margin of -6.7 (most recent 2026-01-14: W 116-113).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-12), NO's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Paint points** — NO produces 60.6 paint points to 46.4 (league avg 47.4; NO 2nd vs BKN 15th of 30).\n• **Points** — NO scores 115.9 a night to 103.4 (league avg 111.1; NO 7th vs BKN 28th of 30).\n• **Fast-break points** — NO runs for 20.0 fast-break points to 12.5 (league avg 14.2; NO 3rd vs BKN 20th of 30).\n• **Rebounds** — NO pulls 42.6 rebounds to 35.4 (league avg 41.9; NO 16th vs BKN 30th of 30).\nWhere BKN pushes back:\n• **Points allowed** — BKN holds the better number, 117.1 to NO's 126.3 (league avg 115.8; NO 25th vs BKN 18th of 30).\n• **Bench points** — BKN holds the better number, 40.0 to NO's 37.6 (league avg 35.3; NO 13th vs BKN 11th of 30).\nConsistency check: NO's game margins over this stretch vary by ±13.5 points (one standard deviation) against ±18.0 for BKN; the steadier side is NO.\n## Schedule & Rest\nNO comes in with 2 days of rest; BKN comes in with 2 days of rest.\nBKN has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 231.5\nTempo check: this season the two offences combine for 225.2 points and the two defences concede 237.4; on record they attempt 65 threes between them (league pair average 73) with 32 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 232.0 total points against a line of 231.5, 0.5 points above the number. With totals spreading ±18.2 points around the line, that is a 51% probability of the over; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 63%+ confidence they are 89-118; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: BKN's edge in Points allowed (117.1 vs 126.3) is the cleanest path to an upset of this read; NO is on a L2 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n結論落在客場作戰的 NO。\n市場開 NO -1.5，等於預期贏 1.5 分、勝率 54%；模型估 NO +4.8（勝率 64%），與盤口差 3.3 分，有利於過盤。\n以本季 328 場實際結果量得換算，3.3 分的優勢等於 60% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +5.6；我們固定把它往盤口拉 20%，尊重市場定價。\n信心偏低（63%）。\n## 本季至今\nNO 戰績 9-17（主 5-10、客 4-7），場均得 113.6（30 隊中第 13）、失 119.3（30 隊中第 26），淨勝 -5.7（30 隊中第 25），目前 L2。近況：客場勝 SAC 113-105、主場負 LAL 123-129、主場負 GS 119-120。\nBKN 戰績 7-16，場均得 111.6（30 隊中第 21）、失 118.1（30 隊中第 25），淨勝 -6.5（30 隊中第 27），目前 W2。近況：主場負 OKC 101-109、客場勝 OKC 119-111、客場勝 CHI 118-91。\n對盤口表現：NO 讓分 14 勝 9 負 (61%)；大分 13 次、小分 10 次；BKN 讓分 13 勝 8 負 (62%)；大分 13 次、小分 8 次。\n近 3 次交手 NO 1 勝 2 負，平均分差 -6.7（最近一次 2026-01-14：勝 116-113）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-04-12）裡，NO 和 BKN 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **禁區得分**：NO 禁區拿 60.6 分，對手 46.4（聯盟平均 47.4；NO 第 2、BKN 第 15／30 隊）。\n• **得分**：NO 場均得 115.9 分，對手 103.4（聯盟平均 111.1；NO 第 7、BKN 第 28／30 隊）。\n• **快攻得分**：NO 快攻 20.0 分，對手 12.5（聯盟平均 14.2；NO 第 3、BKN 第 20／30 隊）。\n• **籃板**：NO 場均 42.6 籃板，對手 35.4（聯盟平均 41.9；NO 第 16、BKN 第 30／30 隊）。\nBKN 能反擊的地方：\n• **失分**：BKN 這項較好，117.1 對 NO 的 126.3（聯盟平均 115.8；NO 第 25、BKN 第 18／30 隊）。\n• **板凳得分**：BKN 這項較好，40.0 對 NO 的 37.6（聯盟平均 35.3；NO 第 13、BKN 第 11／30 隊）。\n穩定度：這段期間 NO 單場分差的標準差是 ±13.5 分，BKN 是 ±18.0 分；NO 的表現較穩。\n## 賽程與休息\nNO 休了 2 天；BKN 休了 2 天。\nBKN 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 231.5\n節奏觀察：本季兩隊進攻合計 225.2 分，防守合計失 237.4 分；近況合計每場出手 65 記三分（聯盟兩隊平均 73）、快攻 32 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 232.0，盤口 231.5，高於盤口 0.5 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 51%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 63% 以上的場次 89 勝 118 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：BKN 在失分上的優勢（117.1 對 126.3）是翻掉這份判讀最直接的路徑；NO 正吞 2 連敗，模型看不到更衣室氣氛。",
-      "predicted_margin": 4.78,
+      "analysis_content": "## The Call\nNO on the road is the side.\nThe market has NO at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is +4.2 for NO (62% to win), a gap of 5.7 points in favour of the cover.\nConverted with measured from 328 games this season, a 5.7-point edge is a 66% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was +5.6; we pull it 20% toward the line to respect price discovery.\nConfidence is moderate at 72%.\n## Season So Far\nNO is 9-17 (5-10 home, 4-7 away), scoring 113.6 (13th of 30) and allowing 119.3 (26th of 30) for a -5.7 margin (25th of 30), currently on a L2 run. Last out: W 113-105 at SAC, L 123-129 vs LAL, L 119-120 vs GS.\nBKN is 7-16, scoring 111.6 (21st of 30) and allowing 118.1 (25th of 30) for a -6.5 margin (27th of 30), on a W2 run. Last out: L 101-109 vs OKC, W 119-111 at OKC, W 118-91 at CHI.\nAgainst the number: NO 14-9 against the spread (61%); 13 over / 10 under; BKN 13-8 against the spread (62%); 13 over / 8 under.\nHead to head, NO is 1-2 in the last 3 meetings with an average margin of -6.7 (most recent 2026-01-14: W 116-113).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-12), NO's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Paint points** — NO produces 60.6 paint points to 46.4 (league avg 47.4; NO 2nd vs BKN 15th of 30).\n• **Points** — NO scores 115.9 a night to 103.4 (league avg 111.1; NO 7th vs BKN 28th of 30).\n• **Fast-break points** — NO runs for 20.0 fast-break points to 12.5 (league avg 14.2; NO 3rd vs BKN 20th of 30).\n• **Rebounds** — NO pulls 42.6 rebounds to 35.4 (league avg 41.9; NO 16th vs BKN 30th of 30).\nWhere BKN pushes back:\n• **Points allowed** — BKN holds the better number, 117.1 to NO's 126.3 (league avg 115.8; NO 25th vs BKN 18th of 30).\n• **Bench points** — BKN holds the better number, 40.0 to NO's 37.6 (league avg 35.3; NO 13th vs BKN 11th of 30).\nConsistency check: NO's game margins over this stretch vary by ±13.5 points (one standard deviation) against ±18.0 for BKN; the steadier side is NO.\n## Schedule & Rest\nNO comes in with 2 days of rest; BKN comes in with 2 days of rest.\nBKN has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 231.5\nTempo check: this season the two offences combine for 225.2 points and the two defences concede 237.4; on record they attempt 65 threes between them (league pair average 73) with 32 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 232.0 total points against a line of 231.5, 0.5 points above the number. With totals spreading ±18.2 points around the line, that is a 51% probability of the over; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 72%+ confidence they are 57-77; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: BKN's edge in Points allowed (117.1 vs 126.3) is the cleanest path to an upset of this read; NO is on a L2 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n結論落在客場作戰的 NO。\n市場開 NO +1.5，等於預期輸 1.5 分、勝率 46%；模型估 NO +4.2（勝率 62%），與盤口差 5.7 分，有利於過盤。\n以本季 328 場實際結果量得換算，5.7 分的優勢等於 66% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +5.6；我們固定把它往盤口拉 20%，尊重市場定價。\n信心中等（72%）。\n## 本季至今\nNO 戰績 9-17（主 5-10、客 4-7），場均得 113.6（30 隊中第 13）、失 119.3（30 隊中第 26），淨勝 -5.7（30 隊中第 25），目前 L2。近況：客場勝 SAC 113-105、主場負 LAL 123-129、主場負 GS 119-120。\nBKN 戰績 7-16，場均得 111.6（30 隊中第 21）、失 118.1（30 隊中第 25），淨勝 -6.5（30 隊中第 27），目前 W2。近況：主場負 OKC 101-109、客場勝 OKC 119-111、客場勝 CHI 118-91。\n對盤口表現：NO 讓分 14 勝 9 負 (61%)；大分 13 次、小分 10 次；BKN 讓分 13 勝 8 負 (62%)；大分 13 次、小分 8 次。\n近 3 次交手 NO 1 勝 2 負，平均分差 -6.7（最近一次 2026-01-14：勝 116-113）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-04-12）裡，NO 和 BKN 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **禁區得分**：NO 禁區拿 60.6 分，對手 46.4（聯盟平均 47.4；NO 第 2、BKN 第 15／30 隊）。\n• **得分**：NO 場均得 115.9 分，對手 103.4（聯盟平均 111.1；NO 第 7、BKN 第 28／30 隊）。\n• **快攻得分**：NO 快攻 20.0 分，對手 12.5（聯盟平均 14.2；NO 第 3、BKN 第 20／30 隊）。\n• **籃板**：NO 場均 42.6 籃板，對手 35.4（聯盟平均 41.9；NO 第 16、BKN 第 30／30 隊）。\nBKN 能反擊的地方：\n• **失分**：BKN 這項較好，117.1 對 NO 的 126.3（聯盟平均 115.8；NO 第 25、BKN 第 18／30 隊）。\n• **板凳得分**：BKN 這項較好，40.0 對 NO 的 37.6（聯盟平均 35.3；NO 第 13、BKN 第 11／30 隊）。\n穩定度：這段期間 NO 單場分差的標準差是 ±13.5 分，BKN 是 ±18.0 分；NO 的表現較穩。\n## 賽程與休息\nNO 休了 2 天；BKN 休了 2 天。\nBKN 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 231.5\n節奏觀察：本季兩隊進攻合計 225.2 分，防守合計失 237.4 分；近況合計每場出手 65 記三分（聯盟兩隊平均 73）、快攻 32 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 232.0，盤口 231.5，高於盤口 0.5 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 51%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 72% 以上的場次 57 勝 77 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：BKN 在失分上的優勢（117.1 對 126.3）是翻掉這份判讀最直接的路徑；NO 正吞 2 連敗，模型看不到更衣室氣氛。",
+      "predicted_margin": 4.18,
       "predicted_total": 231.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.539765",
+      "created_at": "2026-12-09T16:30:13.681465",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -141640,19 +141640,19 @@
           }
         ],
         "projection": {
-          "model_margin": 4.8,
+          "model_margin": 4.2,
           "raw_margin": 5.6,
-          "market_margin": 1.5,
-          "edge": 3.3,
+          "market_margin": -1.5,
+          "edge": 5.7,
           "pred_total": 232.0,
           "total_line": 231.5,
           "total_edge": 0.5,
           "total_is_default": false
         },
         "probability": {
-          "cover": 0.596,
-          "win_model": 0.639,
-          "win_market": 0.544,
+          "cover": 0.664,
+          "win_model": 0.622,
+          "win_market": 0.456,
           "total": 0.51,
           "sigma_spread": 13.4,
           "sigma_total": 18.2,
@@ -141679,11 +141679,11 @@
             175
           ],
           "spread_at_conf": [
-            89,
-            118
+            57,
+            77
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:13"
       },
       "matches": {
         "id": 368,
@@ -141695,7 +141695,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": 1.5,
+        "vegas_spread": -1.5,
         "vegas_total": 231.5,
         "home_team": {
           "code": "BKN",
@@ -141724,15 +141724,15 @@
       "spread_logic_zh": "AI 預測 CHA 輸 1.7 分",
       "line_info": "5.5",
       "ou_pick": "OVER",
-      "ou_line": 206.5,
-      "ou_confidence": 77.0,
-      "analysis_content": "## The Call\nThe number says CHA, at home.\nThe market has CHA at +5.5, which implies a 5.5-point loss and a 34% win probability. Our projection is -1.7 for CHA (45% to win), a gap of 3.8 points in favour of the cover.\nConverted with measured from 328 games this season, a 3.8-point edge is a 61% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was -0.8; we pull it 20% toward the line to respect price discovery.\nConfidence is moderate at 65%.\n## Season So Far\nCHA is 5-18 (4-7 home, 1-11 away), scoring 102.0 (30th of 30) and allowing 111.0 (10th of 30) for a -9.0 margin (28th of 30), currently on a L2 run. Last out: W 115-103 vs WSH, L 99-105 at BOS, L 111-117 at TOR.\nNY is 13-11, scoring 110.0 (24th of 30) and allowing 107.0 (4th of 30) for a +3.0 margin (10th of 30), on a L5 run. Last out: L 117-123 at CHI, L 103-114 at MIL, L 112-115 vs WSH.\nAgainst the number: CHA 7-13 against the spread (35%); 10 over / 10 under; NY 10-12 against the spread (45%); 9 over / 13 under.\nHead to head, CHA is 2-1 in the last 3 meetings with an average margin of +3.3 (most recent 2026-04-12: W 110-96).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-17) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **FT%** — CHA converts 85.5% at the line to 74.9% (league avg 77.5%; CHA 1st vs NY 22nd of 30).\n• **Bench points** — CHA gets 34.7 from the bench to 26.3 (league avg 35.3; CHA 17th vs NY 24th of 30).\n• **Off. rebounds** — CHA grabs 12.6 offensive boards to 11.0 (league avg 11.1; CHA 6th vs NY 15th of 30).\nWhere NY pushes back:\n• **Net margin** — NY holds the better number, +11.9 to CHA's +2.6 (league avg -4.7; CHA 5th vs NY 1st of 30).\n• **Fast-break points** — NY holds the better number, 16.8 to CHA's 11.6 (league avg 14.2; CHA 22nd vs NY 7th of 30).\n• **Points allowed** — NY holds the better number, 102.2 to CHA's 109.7 (league avg 115.8; CHA 8th vs NY 1st of 30).\nConsistency check: CHA's game margins over this stretch vary by ±19.4 points (one standard deviation) against ±12.4 for NY; the more volatile side is CHA.\n## Schedule & Rest\nCHA comes in with 2 days of rest; NY comes in with 3 days of rest.\nThe rest edge belongs to NY.\nCHA has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 206.5\nTempo check: this season the two offences combine for 212.0 points and the two defences concede 218.1; on record they attempt 84 threes between them (league pair average 73) with 28 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 215.6 total points against a line of 206.5, 9.1 points above the number. With totals spreading ±18.2 points around the line, that is a 69% probability of the over; published confidence is 77%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 65%+ confidence they are 81-111; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: NY's edge in Net margin (+11.9 vs +2.6) is the cleanest path to an upset of this read; CHA's results swing ±19.4 points game to game, so any single-game edge is fragile; CHA is on a L2 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n數字指向 CHA（主場）。\n市場開 CHA +5.5，等於預期輸 5.5 分、勝率 34%；模型估 CHA -1.7（勝率 45%），與盤口差 3.8 分，有利於過盤。\n以本季 328 場實際結果量得換算，3.8 分的優勢等於 61% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 -0.8；我們固定把它往盤口拉 20%，尊重市場定價。\n信心中等（65%）。\n## 本季至今\nCHA 戰績 5-18（主 4-7、客 1-11），場均得 102.0（30 隊中第 30）、失 111.0（30 隊中第 10），淨勝 -9.0（30 隊中第 28），目前 L2。近況：主場勝 WSH 115-103、客場負 BOS 99-105、客場負 TOR 111-117。\nNY 戰績 13-11，場均得 110.0（30 隊中第 24）、失 107.0（30 隊中第 4），淨勝 +3.0（30 隊中第 10），目前 L5。近況：客場負 CHI 117-123、客場負 MIL 103-114、主場負 WSH 112-115。\n對盤口表現：CHA 讓分 7 勝 13 負 (35%)；大分 10 次、小分 10 次；NY 讓分 10 勝 12 負 (45%)；大分 9 次、小分 13 次。\n近 3 次交手 CHA 2 勝 1 負，平均分差 +3.3（最近一次 2026-04-12：勝 110-96）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-17），CHA 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **罰球命中率**：CHA 罰球 85.5%，對手 74.9%（聯盟平均 77.5%；CHA 第 1、NY 第 22／30 隊）。\n• **板凳得分**：CHA 板凳貢獻 34.7 分，對手 26.3（聯盟平均 35.3；CHA 第 17、NY 第 24／30 隊）。\n• **進攻籃板**：CHA 進攻籃板 12.6 個，對手 11.0（聯盟平均 11.1；CHA 第 6、NY 第 15／30 隊）。\nNY 能反擊的地方：\n• **淨勝分**：NY 這項較好，+11.9 對 CHA 的 +2.6（聯盟平均 -4.7；CHA 第 5、NY 第 1／30 隊）。\n• **快攻得分**：NY 這項較好，16.8 對 CHA 的 11.6（聯盟平均 14.2；CHA 第 22、NY 第 7／30 隊）。\n• **失分**：NY 這項較好，102.2 對 CHA 的 109.7（聯盟平均 115.8；CHA 第 8、NY 第 1／30 隊）。\n穩定度：這段期間 CHA 單場分差的標準差是 ±19.4 分，NY 是 ±12.4 分；CHA 的表現起伏較大。\n## 賽程與休息\nCHA 休了 2 天；NY 休了 3 天。\n體能上 NY 較佔便宜。\nCHA 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 206.5\n節奏觀察：本季兩隊進攻合計 212.0 分，防守合計失 218.1 分；近況合計每場出手 84 記三分（聯盟兩隊平均 73）、快攻 28 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 215.6，盤口 206.5，高於盤口 9.1 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 69%；公布信心 77%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 65% 以上的場次 81 勝 111 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：NY 在淨勝分上的優勢（+11.9 對 +2.6）是翻掉這份判讀最直接的路徑；CHA 單場分差起伏 ±19.4 分，單場優勢並不牢靠；CHA 正吞 2 連敗，模型看不到更衣室氣氛。",
+      "ou_line": 207.5,
+      "ou_confidence": 74.0,
+      "analysis_content": "## The Call\nThe number says CHA, at home.\nThe market has CHA at +5.5, which implies a 5.5-point loss and a 34% win probability. Our projection is -1.7 for CHA (45% to win), a gap of 3.8 points in favour of the cover.\nConverted with measured from 328 games this season, a 3.8-point edge is a 61% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was -0.8; we pull it 20% toward the line to respect price discovery.\nConfidence is moderate at 65%.\n## Season So Far\nCHA is 5-18 (4-7 home, 1-11 away), scoring 102.0 (30th of 30) and allowing 111.0 (10th of 30) for a -9.0 margin (28th of 30), currently on a L2 run. Last out: W 115-103 vs WSH, L 99-105 at BOS, L 111-117 at TOR.\nNY is 13-11, scoring 110.0 (24th of 30) and allowing 107.0 (4th of 30) for a +3.0 margin (10th of 30), on a L5 run. Last out: L 117-123 at CHI, L 103-114 at MIL, L 112-115 vs WSH.\nAgainst the number: CHA 7-13 against the spread (35%); 10 over / 10 under; NY 10-12 against the spread (45%); 9 over / 13 under.\nHead to head, CHA is 2-1 in the last 3 meetings with an average margin of +3.3 (most recent 2026-04-12: W 110-96).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-17) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **FT%** — CHA converts 85.5% at the line to 74.9% (league avg 77.5%; CHA 1st vs NY 22nd of 30).\n• **Bench points** — CHA gets 34.7 from the bench to 26.3 (league avg 35.3; CHA 17th vs NY 24th of 30).\n• **Off. rebounds** — CHA grabs 12.6 offensive boards to 11.0 (league avg 11.1; CHA 6th vs NY 15th of 30).\nWhere NY pushes back:\n• **Net margin** — NY holds the better number, +11.9 to CHA's +2.6 (league avg -4.7; CHA 5th vs NY 1st of 30).\n• **Fast-break points** — NY holds the better number, 16.8 to CHA's 11.6 (league avg 14.2; CHA 22nd vs NY 7th of 30).\n• **Points allowed** — NY holds the better number, 102.2 to CHA's 109.7 (league avg 115.8; CHA 8th vs NY 1st of 30).\nConsistency check: CHA's game margins over this stretch vary by ±19.4 points (one standard deviation) against ±12.4 for NY; the more volatile side is CHA.\n## Schedule & Rest\nCHA comes in with 2 days of rest; NY comes in with 3 days of rest.\nThe rest edge belongs to NY.\nCHA has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 207.5\nTempo check: this season the two offences combine for 212.0 points and the two defences concede 218.1; on record they attempt 84 threes between them (league pair average 73) with 28 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 215.6 total points against a line of 207.5, 8.1 points above the number. With totals spreading ±18.2 points around the line, that is a 67% probability of the over; published confidence is 74%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 65%+ confidence they are 81-111; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: NY's edge in Net margin (+11.9 vs +2.6) is the cleanest path to an upset of this read; CHA's results swing ±19.4 points game to game, so any single-game edge is fragile; CHA is on a L2 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n數字指向 CHA（主場）。\n市場開 CHA +5.5，等於預期輸 5.5 分、勝率 34%；模型估 CHA -1.7（勝率 45%），與盤口差 3.8 分，有利於過盤。\n以本季 328 場實際結果量得換算，3.8 分的優勢等於 61% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 -0.8；我們固定把它往盤口拉 20%，尊重市場定價。\n信心中等（65%）。\n## 本季至今\nCHA 戰績 5-18（主 4-7、客 1-11），場均得 102.0（30 隊中第 30）、失 111.0（30 隊中第 10），淨勝 -9.0（30 隊中第 28），目前 L2。近況：主場勝 WSH 115-103、客場負 BOS 99-105、客場負 TOR 111-117。\nNY 戰績 13-11，場均得 110.0（30 隊中第 24）、失 107.0（30 隊中第 4），淨勝 +3.0（30 隊中第 10），目前 L5。近況：客場負 CHI 117-123、客場負 MIL 103-114、主場負 WSH 112-115。\n對盤口表現：CHA 讓分 7 勝 13 負 (35%)；大分 10 次、小分 10 次；NY 讓分 10 勝 12 負 (45%)；大分 9 次、小分 13 次。\n近 3 次交手 CHA 2 勝 1 負，平均分差 +3.3（最近一次 2026-04-12：勝 110-96）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-17），CHA 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **罰球命中率**：CHA 罰球 85.5%，對手 74.9%（聯盟平均 77.5%；CHA 第 1、NY 第 22／30 隊）。\n• **板凳得分**：CHA 板凳貢獻 34.7 分，對手 26.3（聯盟平均 35.3；CHA 第 17、NY 第 24／30 隊）。\n• **進攻籃板**：CHA 進攻籃板 12.6 個，對手 11.0（聯盟平均 11.1；CHA 第 6、NY 第 15／30 隊）。\nNY 能反擊的地方：\n• **淨勝分**：NY 這項較好，+11.9 對 CHA 的 +2.6（聯盟平均 -4.7；CHA 第 5、NY 第 1／30 隊）。\n• **快攻得分**：NY 這項較好，16.8 對 CHA 的 11.6（聯盟平均 14.2；CHA 第 22、NY 第 7／30 隊）。\n• **失分**：NY 這項較好，102.2 對 CHA 的 109.7（聯盟平均 115.8；CHA 第 8、NY 第 1／30 隊）。\n穩定度：這段期間 CHA 單場分差的標準差是 ±19.4 分，NY 是 ±12.4 分；CHA 的表現起伏較大。\n## 賽程與休息\nCHA 休了 2 天；NY 休了 3 天。\n體能上 NY 較佔便宜。\nCHA 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 207.5\n節奏觀察：本季兩隊進攻合計 212.0 分，防守合計失 218.1 分；近況合計每場出手 84 記三分（聯盟兩隊平均 73）、快攻 28 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 215.6，盤口 207.5，高於盤口 8.1 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 67%；公布信心 74%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 65% 以上的場次 81 勝 111 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：NY 在淨勝分上的優勢（+11.9 對 +2.6）是翻掉這份判讀最直接的路徑；CHA 單場分差起伏 ±19.4 分，單場優勢並不牢靠；CHA 正吞 2 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": -1.74,
       "predicted_total": 215.64,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.609200",
+      "created_at": "2026-12-09T16:30:13.747290",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -142018,15 +142018,15 @@
           "market_margin": -5.5,
           "edge": 3.8,
           "pred_total": 215.6,
-          "total_line": 206.5,
-          "total_edge": 9.1,
+          "total_line": 207.5,
+          "total_edge": 8.1,
           "total_is_default": false
         },
         "probability": {
           "cover": 0.61,
           "win_model": 0.448,
           "win_market": 0.341,
-          "total": 0.693,
+          "total": 0.673,
           "sigma_spread": 13.4,
           "sigma_total": 18.2,
           "sigma_measured": true
@@ -142056,7 +142056,7 @@
             111
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:13"
       },
       "matches": {
         "id": 364,
@@ -142069,7 +142069,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 5.5,
-        "vegas_total": 206.5,
+        "vegas_total": 207.5,
         "home_team": {
           "code": "CHA",
           "full_name": "Charlotte Hornets",
@@ -142105,7 +142105,7 @@
       "predicted_total": 231.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.676228",
+      "created_at": "2026-12-09T16:30:13.813942",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -142429,7 +142429,7 @@
             96
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:13"
       },
       "matches": {
         "id": 371,
@@ -142478,7 +142478,7 @@
       "predicted_total": 219.68,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.744338",
+      "created_at": "2026-12-09T16:30:13.890436",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -142802,7 +142802,7 @@
             28
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:13"
       },
       "matches": {
         "id": 376,
@@ -142851,7 +142851,7 @@
       "predicted_total": 235.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.834927",
+      "created_at": "2026-12-09T16:30:13.970104",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -143175,7 +143175,7 @@
             28
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:13"
       },
       "matches": {
         "id": 374,
@@ -143224,7 +143224,7 @@
       "predicted_total": 237.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.900456",
+      "created_at": "2026-12-09T16:30:14.047877",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -143548,7 +143548,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 369,
@@ -143597,7 +143597,7 @@
       "predicted_total": 227.0,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:14.963916",
+      "created_at": "2026-12-09T16:30:14.122795",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -143921,7 +143921,7 @@
             98
           ]
         },
-        "generated_at": "2026-12-09T16:00:14"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 370,
@@ -143970,7 +143970,7 @@
       "predicted_total": 229.94,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:15.027308",
+      "created_at": "2026-12-09T16:30:14.199850",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -144294,7 +144294,7 @@
             56
           ]
         },
-        "generated_at": "2026-12-09T16:00:15"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 365,
@@ -144343,7 +144343,7 @@
       "predicted_total": 218.3,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:15.097280",
+      "created_at": "2026-12-09T16:30:14.285862",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -144667,7 +144667,7 @@
             128
           ]
         },
-        "generated_at": "2026-12-09T16:00:15"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 367,
@@ -144708,15 +144708,15 @@
       "spread_logic_zh": "AI 預測 OKC 贏 5.0 分",
       "line_info": "2.5",
       "ou_pick": "UNDER",
-      "ou_line": 221.5,
-      "ou_confidence": 56.0,
-      "analysis_content": "## The Call\nOKC on the road is the side.\nThe market has OKC at -2.5, which implies a 2.5-point win and a 57% win probability. Our projection is +5.0 for OKC (64% to win), a gap of 2.5 points in favour of the cover.\nConverted with measured from 328 games this season, a 2.5-point edge is a 57% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 59%.\n## Season So Far\nOKC is 11-13 (6-4 home, 5-9 away), scoring 111.7 (20th of 30) and allowing 111.2 (11th of 30) for a +0.5 margin (13th of 30), currently on a L2 run. Last out: W 109-101 at BKN, L 111-119 vs BKN, L 113-117 vs LAL.\nPHX is 10-14, scoring 112.0 (18th of 30) and allowing 114.5 (19th of 30) for a -2.5 margin (21st of 30), on a L1 run. Last out: L 94-104 vs LAC, W 116-101 vs SAC, L 110-121 at HOU.\nAgainst the number: OKC 7-15 against the spread (32%); 13 over / 9 under; PHX 8-13 against the spread (38%); 10 over / 11 under.\nHead to head, OKC is 3-0 in the last 3 meetings with an average margin of +11.3 (most recent 2026-04-27: W 131-122).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-05-30) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — OKC gets 44.9 from the bench to 25.6 (league avg 35.3; OKC 5th vs PHX 25th of 30).\n• **Assists** — OKC records 25.6 assists to 21.1 (league avg 25.0; OKC 10th vs PHX 29th of 30).\n• **Net margin** — OKC outscores opponents by +2.0 per game against -6.3 (league avg -4.7; OKC 7th vs PHX 17th of 30).\n• **Points off turnovers** — OKC turns mistakes into 20.6 points to 15.1 (league avg 17.5; OKC 4th vs PHX 25th of 30).\nWhere PHX pushes back:\n• **Off. rebounds** — PHX holds the better number, 11.9 to OKC's 10.7 (league avg 11.1; OKC 19th vs PHX 9th of 30).\nConsistency check: OKC's game margins over this stretch vary by ±16.1 points (one standard deviation) against ±18.7 for PHX; the steadier side is OKC.\n## Schedule & Rest\nOKC comes in with 3 days of rest; PHX comes in with 3 days of rest.\nPHX has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 221.5\nTempo check: this season the two offences combine for 223.7 points and the two defences concede 225.8; on record they attempt 74 threes between them (league pair average 73) with 20 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 219.4 total points against a line of 221.5, 2.1 points below the number. With totals spreading ±18.2 points around the line, that is a 55% probability of the under; published confidence is 56%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 59%+ confidence they are 113-139; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: PHX's edge in Off. rebounds (11.9 vs 10.7) is the cleanest path to an upset of this read; OKC's results swing ±16.1 points game to game, so any single-game edge is fragile; OKC is on a L2 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n本場站 客場的 OKC。\n市場開 OKC -2.5，等於預期贏 2.5 分、勝率 57%；模型估 OKC +5.0（勝率 64%），與盤口差 2.5 分，有利於過盤。\n以本季 328 場實際結果量得換算，2.5 分的優勢等於 57% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（59%）。\n## 本季至今\nOKC 戰績 11-13（主 6-4、客 5-9），場均得 111.7（30 隊中第 20）、失 111.2（30 隊中第 11），淨勝 +0.5（30 隊中第 13），目前 L2。近況：客場勝 BKN 109-101、主場負 BKN 111-119、主場負 LAL 113-117。\nPHX 戰績 10-14，場均得 112.0（30 隊中第 18）、失 114.5（30 隊中第 19），淨勝 -2.5（30 隊中第 21），目前 L1。近況：主場負 LAC 94-104、主場勝 SAC 116-101、客場負 HOU 110-121。\n對盤口表現：OKC 讓分 7 勝 15 負 (32%)；大分 13 次、小分 9 次；PHX 讓分 8 勝 13 負 (38%)；大分 10 次、小分 11 次。\n近 3 次交手 OKC 3 勝 0 負，平均分差 +11.3（最近一次 2026-04-27：勝 131-122）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-30），OKC 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：OKC 板凳貢獻 44.9 分，對手 25.6（聯盟平均 35.3；OKC 第 5、PHX 第 25／30 隊）。\n• **助攻**：OKC 助攻 25.6 次，對手 21.1（聯盟平均 25.0；OKC 第 10、PHX 第 29／30 隊）。\n• **淨勝分**：OKC 場均淨勝 +2.0 分，對手 -6.3（聯盟平均 -4.7；OKC 第 7、PHX 第 17／30 隊）。\n• **失誤轉換得分**：OKC 失誤轉換得 20.6 分，對手 15.1（聯盟平均 17.5；OKC 第 4、PHX 第 25／30 隊）。\nPHX 能反擊的地方：\n• **進攻籃板**：PHX 這項較好，11.9 對 OKC 的 10.7（聯盟平均 11.1；OKC 第 19、PHX 第 9／30 隊）。\n穩定度：這段期間 OKC 單場分差的標準差是 ±16.1 分，PHX 是 ±18.7 分；OKC 的表現較穩。\n## 賽程與休息\nOKC 休了 3 天；PHX 休了 3 天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 221.5\n節奏觀察：本季兩隊進攻合計 223.7 分，防守合計失 225.8 分；近況合計每場出手 74 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 219.4，盤口 221.5，低於盤口 2.1 分。以總分相對盤口 ±18.2 分的分佈換算，小分機率 55%；公布信心 56%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 59% 以上的場次 113 勝 139 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：PHX 在進攻籃板上的優勢（11.9 對 10.7）是翻掉這份判讀最直接的路徑；OKC 單場分差起伏 ±16.1 分，單場優勢並不牢靠；OKC 正吞 2 連敗，模型看不到更衣室氣氛。",
+      "ou_line": 220.5,
+      "ou_confidence": 53.0,
+      "analysis_content": "## The Call\nOKC on the road is the side.\nThe market has OKC at -2.5, which implies a 2.5-point win and a 57% win probability. Our projection is +5.0 for OKC (64% to win), a gap of 2.5 points in favour of the cover.\nConverted with measured from 328 games this season, a 2.5-point edge is a 57% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 59%.\n## Season So Far\nOKC is 11-13 (6-4 home, 5-9 away), scoring 111.7 (20th of 30) and allowing 111.2 (11th of 30) for a +0.5 margin (13th of 30), currently on a L2 run. Last out: W 109-101 at BKN, L 111-119 vs BKN, L 113-117 vs LAL.\nPHX is 10-14, scoring 112.0 (18th of 30) and allowing 114.5 (19th of 30) for a -2.5 margin (21st of 30), on a L1 run. Last out: L 94-104 vs LAC, W 116-101 vs SAC, L 110-121 at HOU.\nAgainst the number: OKC 7-15 against the spread (32%); 13 over / 9 under; PHX 8-13 against the spread (38%); 10 over / 11 under.\nHead to head, OKC is 3-0 in the last 3 meetings with an average margin of +11.3 (most recent 2026-04-27: W 131-122).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-05-30) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — OKC gets 44.9 from the bench to 25.6 (league avg 35.3; OKC 5th vs PHX 25th of 30).\n• **Assists** — OKC records 25.6 assists to 21.1 (league avg 25.0; OKC 10th vs PHX 29th of 30).\n• **Net margin** — OKC outscores opponents by +2.0 per game against -6.3 (league avg -4.7; OKC 7th vs PHX 17th of 30).\n• **Points off turnovers** — OKC turns mistakes into 20.6 points to 15.1 (league avg 17.5; OKC 4th vs PHX 25th of 30).\nWhere PHX pushes back:\n• **Off. rebounds** — PHX holds the better number, 11.9 to OKC's 10.7 (league avg 11.1; OKC 19th vs PHX 9th of 30).\nConsistency check: OKC's game margins over this stretch vary by ±16.1 points (one standard deviation) against ±18.7 for PHX; the steadier side is OKC.\n## Schedule & Rest\nOKC comes in with 3 days of rest; PHX comes in with 3 days of rest.\nPHX has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 220.5\nTempo check: this season the two offences combine for 223.7 points and the two defences concede 225.8; on record they attempt 74 threes between them (league pair average 73) with 20 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 219.4 total points against a line of 220.5, 1.1 points below the number. With totals spreading ±18.2 points around the line, that is a 52% probability of the under; published confidence is 53%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 59%+ confidence they are 113-139; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: PHX's edge in Off. rebounds (11.9 vs 10.7) is the cleanest path to an upset of this read; OKC's results swing ±16.1 points game to game, so any single-game edge is fragile; OKC is on a L2 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n本場站 客場的 OKC。\n市場開 OKC -2.5，等於預期贏 2.5 分、勝率 57%；模型估 OKC +5.0（勝率 64%），與盤口差 2.5 分，有利於過盤。\n以本季 328 場實際結果量得換算，2.5 分的優勢等於 57% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（59%）。\n## 本季至今\nOKC 戰績 11-13（主 6-4、客 5-9），場均得 111.7（30 隊中第 20）、失 111.2（30 隊中第 11），淨勝 +0.5（30 隊中第 13），目前 L2。近況：客場勝 BKN 109-101、主場負 BKN 111-119、主場負 LAL 113-117。\nPHX 戰績 10-14，場均得 112.0（30 隊中第 18）、失 114.5（30 隊中第 19），淨勝 -2.5（30 隊中第 21），目前 L1。近況：主場負 LAC 94-104、主場勝 SAC 116-101、客場負 HOU 110-121。\n對盤口表現：OKC 讓分 7 勝 15 負 (32%)；大分 13 次、小分 9 次；PHX 讓分 8 勝 13 負 (38%)；大分 10 次、小分 11 次。\n近 3 次交手 OKC 3 勝 0 負，平均分差 +11.3（最近一次 2026-04-27：勝 131-122）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-30），OKC 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：OKC 板凳貢獻 44.9 分，對手 25.6（聯盟平均 35.3；OKC 第 5、PHX 第 25／30 隊）。\n• **助攻**：OKC 助攻 25.6 次，對手 21.1（聯盟平均 25.0；OKC 第 10、PHX 第 29／30 隊）。\n• **淨勝分**：OKC 場均淨勝 +2.0 分，對手 -6.3（聯盟平均 -4.7；OKC 第 7、PHX 第 17／30 隊）。\n• **失誤轉換得分**：OKC 失誤轉換得 20.6 分，對手 15.1（聯盟平均 17.5；OKC 第 4、PHX 第 25／30 隊）。\nPHX 能反擊的地方：\n• **進攻籃板**：PHX 這項較好，11.9 對 OKC 的 10.7（聯盟平均 11.1；OKC 第 19、PHX 第 9／30 隊）。\n穩定度：這段期間 OKC 單場分差的標準差是 ±16.1 分，PHX 是 ±18.7 分；OKC 的表現較穩。\n## 賽程與休息\nOKC 休了 3 天；PHX 休了 3 天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 220.5\n節奏觀察：本季兩隊進攻合計 223.7 分，防守合計失 225.8 分；近況合計每場出手 74 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 219.4，盤口 220.5，低於盤口 1.1 分。以總分相對盤口 ±18.2 分的分佈換算，小分機率 52%；公布信心 53%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 59% 以上的場次 113 勝 139 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：PHX 在進攻籃板上的優勢（11.9 對 10.7）是翻掉這份判讀最直接的路徑；OKC 單場分差起伏 ±16.1 分，單場優勢並不牢靠；OKC 正吞 2 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": 4.99,
       "predicted_total": 219.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:15.163102",
+      "created_at": "2026-12-09T16:30:14.366525",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -145002,15 +145002,15 @@
           "market_margin": 2.5,
           "edge": 2.5,
           "pred_total": 219.4,
-          "total_line": 221.5,
-          "total_edge": -2.1,
+          "total_line": 220.5,
+          "total_edge": -1.1,
           "total_is_default": false
         },
         "probability": {
           "cover": 0.574,
           "win_model": 0.645,
           "win_market": 0.574,
-          "total": 0.546,
+          "total": 0.524,
           "sigma_spread": 13.4,
           "sigma_total": 18.2,
           "sigma_measured": true
@@ -145040,7 +145040,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-09T16:00:15"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 372,
@@ -145053,7 +145053,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 2.5,
-        "vegas_total": 221.5,
+        "vegas_total": 220.5,
         "home_team": {
           "code": "PHX",
           "full_name": "Phoenix Suns",
@@ -145089,7 +145089,7 @@
       "predicted_total": 229.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:15.230074",
+      "created_at": "2026-12-09T16:30:14.438818",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-15",
@@ -145413,7 +145413,7 @@
             167
           ]
         },
-        "generated_at": "2026-12-09T16:00:15"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 375,
@@ -145462,7 +145462,7 @@
       "predicted_total": 236.86,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:15.298401",
+      "created_at": "2026-12-09T16:30:14.506077",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -145786,7 +145786,7 @@
             162
           ]
         },
-        "generated_at": "2026-12-09T16:00:15"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 366,
@@ -145835,7 +145835,7 @@
       "predicted_total": 228.7,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T16:00:15.365598",
+      "created_at": "2026-12-09T16:30:14.574800",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -146159,7 +146159,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T16:00:15"
+        "generated_at": "2026-12-09T16:30:14"
       },
       "matches": {
         "id": 373,
