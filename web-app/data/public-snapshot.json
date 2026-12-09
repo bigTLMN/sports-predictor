@@ -14255,8 +14255,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -1.5,
+      "vegas_total": 226.5,
       "home_team": {
         "code": "DAL",
         "full_name": "Dallas Mavericks",
@@ -141359,7 +141359,7 @@
       "predicted_total": 231.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:12.858416",
+      "created_at": "2026-12-09T23:30:13.152270",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -141683,7 +141683,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T23:00:12"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 368,
@@ -141732,7 +141732,7 @@
       "predicted_total": 215.64,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:12.918288",
+      "created_at": "2026-12-09T23:30:13.217322",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -142056,7 +142056,7 @@
             128
           ]
         },
-        "generated_at": "2026-12-09T23:00:12"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 364,
@@ -142092,20 +142092,20 @@
       "id": 345,
       "match_id": 371,
       "recommended_team_id": 22,
-      "confidence_score": 69.0,
-      "spread_logic": "AI projects POR to win by 4.8 pts",
-      "spread_logic_zh": "AI 預測 POR 贏 4.8 分",
-      "line_info": "0.0",
+      "confidence_score": 70.0,
+      "spread_logic": "AI projects POR to win by 3.5 pts",
+      "spread_logic_zh": "AI 預測 POR 贏 3.5 分",
+      "line_info": "-1.5",
       "ou_pick": "OVER",
-      "ou_line": 225.0,
-      "ou_confidence": 68.0,
-      "analysis_content": "## The Call\nThe number says POR, on the road.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has POR by 4.8, a 64% win probability.\nConfidence is moderate at 69%.\n## Season So Far\nPOR is 15-9 (7-4 home, 8-5 away), scoring 114.9 (9th of 30) and allowing 110.1 (9th of 30) for a +4.8 margin (7th of 30), currently on a L1 run. Last out: L 104-113 vs MIN, W 118-109 vs UTAH, L 88-102 vs MEM.\nDAL is 12-12, scoring 111.3 (22nd of 30) and allowing 113.2 (17th of 30) for a -1.9 margin (20th of 30), on a L3 run. Last out: L 101-125 vs BOS, L 96-104 vs ORL, L 122-129 vs SA.\nAgainst the number: POR 11-11 against the spread (50%); 9 over / 13 under; DAL 12-9 against the spread (57%); 8 over / 13 under.\nHead to head, POR is 1-2 in the last 3 meetings with an average margin of -3.0 (most recent 2026-03-27: L 93-100).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-28), POR's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — POR gives up 112.8 to 124.3 (league avg 115.8; POR 13th vs DAL 24th of 30).\n• **Points off turnovers** — POR turns mistakes into 20.3 points to 17.0 (league avg 17.5; POR 5th vs DAL 18th of 30).\n• **Net margin** — POR outscores opponents by -4.3 per game against -7.5 (league avg -4.7; POR 14th vs DAL 19th of 30).\nWhere DAL pushes back:\n• **Bench points** — DAL holds the better number, 51.7 to POR's 29.7 (league avg 35.3; POR 22nd vs DAL 1st of 30).\n• **Points** — DAL holds the better number, 116.8 to POR's 108.5 (league avg 111.1; POR 20th vs DAL 5th of 30).\n• **Turnovers** — DAL holds the better number, 11.1 to POR's 13.3 (league avg 13.6; POR 14th vs DAL 1st of 30).\nConsistency check: POR's game margins over this stretch vary by ±12.7 points (one standard deviation) against ±14.7 for DAL; the steadier side is POR.\n## Schedule & Rest\nPOR comes in with 4 days of rest; DAL comes in with 5 days of rest.\nThe rest edge belongs to DAL.\nDAL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 226.2 points and the two defences concede 223.2; on record they attempt 77 threes between them (league pair average 73) with 31 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 231.0 total points against a line of 225.0, 6.0 points above the number. With totals spreading ±18.2 points around the line, that is a 63% probability of the over; published confidence is 68%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 69%+ confidence they are 65-96; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: DAL's edge in Bench points (51.7 vs 29.7) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n結論落在客場作戰的 POR。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 POR 贏 4.8 分，勝率 64%。\n信心中等（69%）。\n## 本季至今\nPOR 戰績 15-9（主 7-4、客 8-5），場均得 114.9（30 隊中第 9）、失 110.1（30 隊中第 9），淨勝 +4.8（30 隊中第 7），目前 L1。近況：主場負 MIN 104-113、主場勝 UTAH 118-109、主場負 MEM 88-102。\nDAL 戰績 12-12，場均得 111.3（30 隊中第 22）、失 113.2（30 隊中第 17），淨勝 -1.9（30 隊中第 20），目前 L3。近況：主場負 BOS 101-125、主場負 ORL 96-104、主場負 SA 122-129。\n對盤口表現：POR 讓分 11 勝 11 負 (50%)；大分 9 次、小分 13 次；DAL 讓分 12 勝 9 負 (57%)；大分 8 次、小分 13 次。\n近 3 次交手 POR 1 勝 2 負，平均分差 -3.0（最近一次 2026-03-27：負 93-100）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-04-28）裡，POR 和 DAL 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：POR 場均失 112.8 分，對手 124.3（聯盟平均 115.8；POR 第 13、DAL 第 24／30 隊）。\n• **失誤轉換得分**：POR 失誤轉換得 20.3 分，對手 17.0（聯盟平均 17.5；POR 第 5、DAL 第 18／30 隊）。\n• **淨勝分**：POR 場均淨勝 -4.3 分，對手 -7.5（聯盟平均 -4.7；POR 第 14、DAL 第 19／30 隊）。\nDAL 能反擊的地方：\n• **板凳得分**：DAL 這項較好，51.7 對 POR 的 29.7（聯盟平均 35.3；POR 第 22、DAL 第 1／30 隊）。\n• **得分**：DAL 這項較好，116.8 對 POR 的 108.5（聯盟平均 111.1；POR 第 20、DAL 第 5／30 隊）。\n• **失誤**：DAL 這項較好，11.1 對 POR 的 13.3（聯盟平均 13.6；POR 第 14、DAL 第 1／30 隊）。\n穩定度：這段期間 POR 單場分差的標準差是 ±12.7 分，DAL 是 ±14.7 分；POR 的表現較穩。\n## 賽程與休息\nPOR 休了 4 天；DAL 休了 5 天。\n體能上 DAL 較佔便宜。\nDAL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 226.2 分，防守合計失 223.2 分；近況合計每場出手 77 記三分（聯盟兩隊平均 73）、快攻 31 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 231.0，盤口 225.0，高於盤口 6.0 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 63%；公布信心 68%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 69% 以上的場次 65 勝 96 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：DAL 在板凳得分上的優勢（51.7 對 29.7）是翻掉這份判讀最直接的路徑。",
-      "predicted_margin": 4.8,
+      "ou_line": 226.5,
+      "ou_confidence": 63.0,
+      "analysis_content": "## The Call\nThe number says POR, on the road.\nThe market has POR at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is +3.5 for POR (60% to win), a gap of 5.0 points in favour of the cover.\nConverted with measured from 328 games this season, a 5.0-point edge is a 65% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was +4.8; we pull it 20% toward the line to respect price discovery.\nConfidence is moderate at 70%.\n## Season So Far\nPOR is 15-9 (7-4 home, 8-5 away), scoring 114.9 (9th of 30) and allowing 110.1 (9th of 30) for a +4.8 margin (7th of 30), currently on a L1 run. Last out: L 104-113 vs MIN, W 118-109 vs UTAH, L 88-102 vs MEM.\nDAL is 12-12, scoring 111.3 (22nd of 30) and allowing 113.2 (17th of 30) for a -1.9 margin (20th of 30), on a L3 run. Last out: L 101-125 vs BOS, L 96-104 vs ORL, L 122-129 vs SA.\nAgainst the number: POR 11-11 against the spread (50%); 9 over / 13 under; DAL 12-9 against the spread (57%); 8 over / 13 under.\nHead to head, POR is 1-2 in the last 3 meetings with an average margin of -3.0 (most recent 2026-03-27: L 93-100).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-28), POR's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — POR gives up 112.8 to 124.3 (league avg 115.8; POR 13th vs DAL 24th of 30).\n• **Points off turnovers** — POR turns mistakes into 20.3 points to 17.0 (league avg 17.5; POR 5th vs DAL 18th of 30).\n• **Net margin** — POR outscores opponents by -4.3 per game against -7.5 (league avg -4.7; POR 14th vs DAL 19th of 30).\nWhere DAL pushes back:\n• **Bench points** — DAL holds the better number, 51.7 to POR's 29.7 (league avg 35.3; POR 22nd vs DAL 1st of 30).\n• **Points** — DAL holds the better number, 116.8 to POR's 108.5 (league avg 111.1; POR 20th vs DAL 5th of 30).\n• **Turnovers** — DAL holds the better number, 11.1 to POR's 13.3 (league avg 13.6; POR 14th vs DAL 1st of 30).\nConsistency check: POR's game margins over this stretch vary by ±12.7 points (one standard deviation) against ±14.7 for DAL; the steadier side is POR.\n## Schedule & Rest\nPOR comes in with 4 days of rest; DAL comes in with 5 days of rest.\nThe rest edge belongs to DAL.\nDAL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 226.5\nTempo check: this season the two offences combine for 226.2 points and the two defences concede 223.2; on record they attempt 77 threes between them (league pair average 73) with 31 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 231.0 total points against a line of 226.5, 4.5 points above the number. With totals spreading ±18.2 points around the line, that is a 60% probability of the over; published confidence is 63%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 70%+ confidence they are 61-93; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: DAL's edge in Bench points (51.7 vs 29.7) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n結論落在客場作戰的 POR。\n市場開 POR +1.5，等於預期輸 1.5 分、勝率 46%；模型估 POR +3.5（勝率 60%），與盤口差 5.0 分，有利於過盤。\n以本季 328 場實際結果量得換算，5.0 分的優勢等於 65% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +4.8；我們固定把它往盤口拉 20%，尊重市場定價。\n信心中等（70%）。\n## 本季至今\nPOR 戰績 15-9（主 7-4、客 8-5），場均得 114.9（30 隊中第 9）、失 110.1（30 隊中第 9），淨勝 +4.8（30 隊中第 7），目前 L1。近況：主場負 MIN 104-113、主場勝 UTAH 118-109、主場負 MEM 88-102。\nDAL 戰績 12-12，場均得 111.3（30 隊中第 22）、失 113.2（30 隊中第 17），淨勝 -1.9（30 隊中第 20），目前 L3。近況：主場負 BOS 101-125、主場負 ORL 96-104、主場負 SA 122-129。\n對盤口表現：POR 讓分 11 勝 11 負 (50%)；大分 9 次、小分 13 次；DAL 讓分 12 勝 9 負 (57%)；大分 8 次、小分 13 次。\n近 3 次交手 POR 1 勝 2 負，平均分差 -3.0（最近一次 2026-03-27：負 93-100）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-04-28）裡，POR 和 DAL 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：POR 場均失 112.8 分，對手 124.3（聯盟平均 115.8；POR 第 13、DAL 第 24／30 隊）。\n• **失誤轉換得分**：POR 失誤轉換得 20.3 分，對手 17.0（聯盟平均 17.5；POR 第 5、DAL 第 18／30 隊）。\n• **淨勝分**：POR 場均淨勝 -4.3 分，對手 -7.5（聯盟平均 -4.7；POR 第 14、DAL 第 19／30 隊）。\nDAL 能反擊的地方：\n• **板凳得分**：DAL 這項較好，51.7 對 POR 的 29.7（聯盟平均 35.3；POR 第 22、DAL 第 1／30 隊）。\n• **得分**：DAL 這項較好，116.8 對 POR 的 108.5（聯盟平均 111.1；POR 第 20、DAL 第 5／30 隊）。\n• **失誤**：DAL 這項較好，11.1 對 POR 的 13.3（聯盟平均 13.6；POR 第 14、DAL 第 1／30 隊）。\n穩定度：這段期間 POR 單場分差的標準差是 ±12.7 分，DAL 是 ±14.7 分；POR 的表現較穩。\n## 賽程與休息\nPOR 休了 4 天；DAL 休了 5 天。\n體能上 DAL 較佔便宜。\nDAL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 226.5\n節奏觀察：本季兩隊進攻合計 226.2 分，防守合計失 223.2 分；近況合計每場出手 77 記三分（聯盟兩隊平均 73）、快攻 31 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 231.0，盤口 226.5，高於盤口 4.5 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 60%；公布信心 63%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 70% 以上的場次 61 勝 93 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：DAL 在板凳得分上的優勢（51.7 對 29.7）是翻掉這份判讀最直接的路徑。",
+      "predicted_margin": 3.54,
       "predicted_total": 231.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:12.977269",
+      "created_at": "2026-12-09T23:30:13.282579",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -142386,20 +142386,20 @@
           }
         ],
         "projection": {
-          "model_margin": 4.8,
+          "model_margin": 3.5,
           "raw_margin": 4.8,
-          "market_margin": 0.0,
-          "edge": 4.8,
+          "market_margin": -1.5,
+          "edge": 5.0,
           "pred_total": 231.0,
-          "total_line": 225.0,
-          "total_edge": 6.0,
-          "total_is_default": true
+          "total_line": 226.5,
+          "total_edge": 4.5,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.64,
-          "win_model": 0.64,
-          "win_market": null,
-          "total": 0.63,
+          "cover": 0.646,
+          "win_model": 0.604,
+          "win_market": 0.456,
+          "total": 0.598,
           "sigma_spread": 13.4,
           "sigma_total": 18.2,
           "sigma_measured": true
@@ -142425,11 +142425,11 @@
             175
           ],
           "spread_at_conf": [
-            65,
-            96
+            61,
+            93
           ]
         },
-        "generated_at": "2026-12-09T23:00:12"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 371,
@@ -142441,8 +142441,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -1.5,
+        "vegas_total": 226.5,
         "home_team": {
           "code": "DAL",
           "full_name": "Dallas Mavericks",
@@ -142478,7 +142478,7 @@
       "predicted_total": 219.68,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.037724",
+      "created_at": "2026-12-09T23:30:13.356110",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -142802,7 +142802,7 @@
             28
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 376,
@@ -142851,7 +142851,7 @@
       "predicted_total": 235.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.099636",
+      "created_at": "2026-12-09T23:30:13.423643",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -143175,7 +143175,7 @@
             28
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 374,
@@ -143224,7 +143224,7 @@
       "predicted_total": 237.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.158781",
+      "created_at": "2026-12-09T23:30:13.486646",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -143548,7 +143548,7 @@
             118
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 369,
@@ -143597,7 +143597,7 @@
       "predicted_total": 227.0,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.217632",
+      "created_at": "2026-12-09T23:30:13.548817",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -143921,7 +143921,7 @@
             158
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 370,
@@ -143970,7 +143970,7 @@
       "predicted_total": 229.94,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.277285",
+      "created_at": "2026-12-09T23:30:13.612891",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -144294,7 +144294,7 @@
             182
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 365,
@@ -144343,7 +144343,7 @@
       "predicted_total": 218.3,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.342018",
+      "created_at": "2026-12-09T23:30:13.682165",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -144667,7 +144667,7 @@
             69
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 367,
@@ -144716,7 +144716,7 @@
       "predicted_total": 219.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.403371",
+      "created_at": "2026-12-09T23:30:13.747859",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -145040,7 +145040,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 372,
@@ -145089,7 +145089,7 @@
       "predicted_total": 229.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.463738",
+      "created_at": "2026-12-09T23:30:13.812488",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-15",
@@ -145413,7 +145413,7 @@
             167
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 375,
@@ -145462,7 +145462,7 @@
       "predicted_total": 236.86,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.525674",
+      "created_at": "2026-12-09T23:30:13.879270",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -145786,7 +145786,7 @@
             162
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 366,
@@ -145835,7 +145835,7 @@
       "predicted_total": 228.7,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T23:00:13.593586",
+      "created_at": "2026-12-09T23:30:13.946027",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -146159,7 +146159,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T23:00:13"
+        "generated_at": "2026-12-09T23:30:13"
       },
       "matches": {
         "id": 373,
