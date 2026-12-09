@@ -14105,8 +14105,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -8.5,
+      "vegas_total": 221.5,
       "home_team": {
         "code": "ORL",
         "full_name": "Orlando Magic",
@@ -14230,8 +14230,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 6.5,
+      "vegas_total": 224.5,
       "home_team": {
         "code": "MIL",
         "full_name": "Milwaukee Bucks",
@@ -141359,7 +141359,7 @@
       "predicted_total": 231.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.024333",
+      "created_at": "2026-12-09T18:30:13.335975",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -141683,7 +141683,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 368,
@@ -141732,7 +141732,7 @@
       "predicted_total": 215.64,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.092053",
+      "created_at": "2026-12-09T18:30:13.408775",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -142056,7 +142056,7 @@
             111
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 364,
@@ -142105,7 +142105,7 @@
       "predicted_total": 231.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.158318",
+      "created_at": "2026-12-09T18:30:13.479233",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -142429,7 +142429,7 @@
             96
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 371,
@@ -142478,7 +142478,7 @@
       "predicted_total": 219.68,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.226198",
+      "created_at": "2026-12-09T18:30:13.550380",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -142802,7 +142802,7 @@
             28
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 376,
@@ -142851,7 +142851,7 @@
       "predicted_total": 235.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.296582",
+      "created_at": "2026-12-09T18:30:13.623703",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -143175,7 +143175,7 @@
             28
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 374,
@@ -143224,7 +143224,7 @@
       "predicted_total": 237.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.363338",
+      "created_at": "2026-12-09T18:30:13.694466",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -143548,7 +143548,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 369,
@@ -143583,24 +143583,24 @@
     {
       "id": 349,
       "match_id": 370,
-      "recommended_team_id": 24,
-      "confidence_score": 68.0,
-      "spread_logic": "AI projects TOR to win by 4.6 pts",
-      "spread_logic_zh": "AI 預測 TOR 贏 4.6 分",
-      "line_info": "0.0",
+      "recommended_team_id": 16,
+      "confidence_score": 56.0,
+      "spread_logic": "AI projects MIL to lose by 5.0 pts",
+      "spread_logic_zh": "AI 預測 MIL 輸 5.0 分",
+      "line_info": "6.5",
       "ou_pick": "OVER",
-      "ou_line": 225.0,
-      "ou_confidence": 55.0,
-      "analysis_content": "## The Call\nThe number says TOR, on the road.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has TOR by 4.6, a 63% win probability.\nConfidence is moderate at 68%.\n## Season So Far\nTOR is 9-15 (5-7 home, 4-8 away), scoring 113.5 (14th of 30) and allowing 112.7 (16th of 30) for a +0.8 margin (12th of 30), currently on a W1 run. Last out: L 114-119 at HOU, L 109-120 at SA, W 117-111 vs CHA.\nMIL is 6-20, scoring 110.6 (23rd of 30) and allowing 120.2 (29th of 30) for a -9.5 margin (29th of 30), on a L1 run. Last out: W 132-125 vs SA, W 114-103 vs NY, L 109-136 at UTAH.\nAgainst the number: TOR 10-11 against the spread (48%); 12 over / 9 under; MIL 13-10 against the spread (57%); 12 over / 11 under.\nHead to head, TOR is 3-0 in the last 3 meetings with an average margin of +20.7 (most recent 2026-02-22: W 122-94).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-05-03), here is where TOR separates from MIL. League averages and ranks across 30 teams are given for scale.\n• **Paint points** — TOR produces 51.6 paint points to 38.2 (league avg 47.4; TOR 7th vs MIL 29th of 30).\n• **Turnovers** — TOR commits 13.5 turnovers to 17.0 (league avg 13.6; TOR 16th vs MIL 30th of 30).\n• **Net margin** — TOR outscores opponents by +2.0 per game against -7.9 (league avg -4.7; TOR 8th vs MIL 22nd of 30).\n• **Fast-break points** — TOR runs for 16.3 fast-break points to 10.0 (league avg 14.2; TOR 8th vs MIL 26th of 30).\nConsistency check: TOR's game margins over this stretch vary by ±16.2 points (one standard deviation) against ±19.7 for MIL; the steadier side is TOR.\n## Schedule & Rest\nTOR comes in with 2 days of rest; MIL comes in with 3 days of rest.\nThe rest edge belongs to MIL.\nMIL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 224.1 points and the two defences concede 232.8; on record they attempt 74 threes between them (league pair average 73) with 26 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 227.0 total points against a line of 225.0, 2.0 points above the number. With totals spreading ±18.2 points around the line, that is a 54% probability of the over; published confidence is 55%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 68%+ confidence they are 67-98; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: TOR's results swing ±16.2 points game to game, so any single-game edge is fragile.",
-      "analysis_content_zh": "## 結論\n數字指向 TOR（客場）。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 TOR 贏 4.6 分，勝率 63%。\n信心中等（68%）。\n## 本季至今\nTOR 戰績 9-15（主 5-7、客 4-8），場均得 113.5（30 隊中第 14）、失 112.7（30 隊中第 16），淨勝 +0.8（30 隊中第 12），目前 W1。近況：客場負 HOU 114-119、客場負 SA 109-120、主場勝 CHA 117-111。\nMIL 戰績 6-20，場均得 110.6（30 隊中第 23）、失 120.2（30 隊中第 29），淨勝 -9.5（30 隊中第 29），目前 L1。近況：主場勝 SA 132-125、主場勝 NY 114-103、客場負 UTAH 109-136。\n對盤口表現：TOR 讓分 10 勝 11 負 (48%)；大分 12 次、小分 9 次；MIL 讓分 13 勝 10 負 (57%)；大分 12 次、小分 11 次。\n近 3 次交手 TOR 3 勝 0 負，平均分差 +20.7（最近一次 2026-02-22：勝 122-94）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-05-03）裡，TOR 和 MIL 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **禁區得分**：TOR 禁區拿 51.6 分，對手 38.2（聯盟平均 47.4；TOR 第 7、MIL 第 29／30 隊）。\n• **失誤**：TOR 失誤 13.5 次，對手 17.0（聯盟平均 13.6；TOR 第 16、MIL 第 30／30 隊）。\n• **淨勝分**：TOR 場均淨勝 +2.0 分，對手 -7.9（聯盟平均 -4.7；TOR 第 8、MIL 第 22／30 隊）。\n• **快攻得分**：TOR 快攻 16.3 分，對手 10.0（聯盟平均 14.2；TOR 第 8、MIL 第 26／30 隊）。\n穩定度：這段期間 TOR 單場分差的標準差是 ±16.2 分，MIL 是 ±19.7 分；TOR 的表現較穩。\n## 賽程與休息\nTOR 休了 2 天；MIL 休了 3 天。\n體能上 MIL 較佔便宜。\nMIL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 224.1 分，防守合計失 232.8 分；近況合計每場出手 74 記三分（聯盟兩隊平均 73）、快攻 26 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 227.0，盤口 225.0，高於盤口 2.0 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 54%；公布信心 55%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 68% 以上的場次 67 勝 98 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：TOR 單場分差起伏 ±16.2 分，單場優勢並不牢靠。",
-      "predicted_margin": 4.62,
+      "ou_line": 224.5,
+      "ou_confidence": 57.0,
+      "analysis_content": "## The Call\nThe number says MIL, at home.\nThe market has MIL at +6.5, which implies a 6.5-point loss and a 31% win probability. Our projection is -5.0 for MIL (35% to win), a gap of 1.5 points in favour of the cover.\nConverted with measured from 328 games this season, a 1.5-point edge is a 54% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 56%.\n## Season So Far\nMIL is 6-20 (4-10 home, 2-10 away), scoring 110.6 (23rd of 30) and allowing 120.2 (29th of 30) for a -9.5 margin (29th of 30), currently on a L1 run. Last out: W 132-125 vs SA, W 114-103 vs NY, L 109-136 at UTAH.\nTOR is 9-15, scoring 113.5 (14th of 30) and allowing 112.7 (16th of 30) for a +0.8 margin (12th of 30), on a W1 run. Last out: L 114-119 at HOU, L 109-120 at SA, W 117-111 vs CHA.\nAgainst the number: MIL 13-10 against the spread (57%); 12 over / 11 under; TOR 10-11 against the spread (48%); 12 over / 9 under.\nHead to head, MIL is 0-3 in the last 3 meetings with an average margin of -20.7 (most recent 2026-02-22: L 94-122).\n## Statistical Profile\nThe last 10 games on record (box scores on record through 2026-04-12) show no category where MIL clearly separates from TOR; the projection is being driven by the broader rolling windows and the matchup context rather than one headline stat.\nWhere TOR pushes back:\n• **Paint points** — TOR holds the better number, 51.6 to MIL's 38.2 (league avg 47.4; MIL 29th vs TOR 7th of 30).\n• **Turnovers** — TOR holds the better number, 13.5 to MIL's 17.0 (league avg 13.6; MIL 30th vs TOR 16th of 30).\n• **Net margin** — TOR holds the better number, +2.0 to MIL's -7.9 (league avg -4.7; MIL 22nd vs TOR 8th of 30).\nConsistency check: MIL's game margins over this stretch vary by ±19.7 points (one standard deviation) against ±16.2 for TOR; the more volatile side is MIL.\n## Schedule & Rest\nMIL comes in with 3 days of rest; TOR comes in with 2 days of rest.\nThe rest edge belongs to MIL.\nMIL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 224.5\nTempo check: this season the two offences combine for 224.1 points and the two defences concede 232.8; on record they attempt 74 threes between them (league pair average 73) with 26 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 227.0 total points against a line of 224.5, 2.5 points above the number. With totals spreading ±18.2 points around the line, that is a 55% probability of the over; published confidence is 57%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 56%+ confidence they are 122-158; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: TOR's edge in Paint points (51.6 vs 38.2) is the cleanest path to an upset of this read; MIL's results swing ±19.7 points game to game, so any single-game edge is fragile.",
+      "analysis_content_zh": "## 結論\n數字指向 MIL（主場）。\n市場開 MIL +6.5，等於預期輸 6.5 分、勝率 31%；模型估 MIL -5.0（勝率 35%），與盤口差 1.5 分，有利於過盤。\n以本季 328 場實際結果量得換算，1.5 分的優勢等於 54% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（56%）。\n## 本季至今\nMIL 戰績 6-20（主 4-10、客 2-10），場均得 110.6（30 隊中第 23）、失 120.2（30 隊中第 29），淨勝 -9.5（30 隊中第 29），目前 L1。近況：主場勝 SA 132-125、主場勝 NY 114-103、客場負 UTAH 109-136。\nTOR 戰績 9-15，場均得 113.5（30 隊中第 14）、失 112.7（30 隊中第 16），淨勝 +0.8（30 隊中第 12），目前 W1。近況：客場負 HOU 114-119、客場負 SA 109-120、主場勝 CHA 117-111。\n對盤口表現：MIL 讓分 13 勝 10 負 (57%)；大分 12 次、小分 11 次；TOR 讓分 10 勝 11 負 (48%)；大分 12 次、小分 9 次。\n近 3 次交手 MIL 0 勝 3 負，平均分差 -20.7（最近一次 2026-02-22：負 94-122）。\n## 數據體質\n近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-12）裡，MIL 沒有哪一項明顯壓過 TOR；預測主要來自更長的滾動窗口與對戰情境，不是單一亮眼數據。\nTOR 能反擊的地方：\n• **禁區得分**：TOR 這項較好，51.6 對 MIL 的 38.2（聯盟平均 47.4；MIL 第 29、TOR 第 7／30 隊）。\n• **失誤**：TOR 這項較好，13.5 對 MIL 的 17.0（聯盟平均 13.6；MIL 第 30、TOR 第 16／30 隊）。\n• **淨勝分**：TOR 這項較好，+2.0 對 MIL 的 -7.9（聯盟平均 -4.7；MIL 第 22、TOR 第 8／30 隊）。\n穩定度：這段期間 MIL 單場分差的標準差是 ±19.7 分，TOR 是 ±16.2 分；MIL 的表現起伏較大。\n## 賽程與休息\nMIL 休了 3 天；TOR 休了 2 天。\n體能上 MIL 較佔便宜。\nMIL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 224.5\n節奏觀察：本季兩隊進攻合計 224.1 分，防守合計失 232.8 分；近況合計每場出手 74 記三分（聯盟兩隊平均 73）、快攻 26 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 227.0，盤口 224.5，高於盤口 2.5 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 55%；公布信心 57%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 56% 以上的場次 122 勝 158 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：TOR 在禁區得分上的優勢（51.6 對 38.2）是翻掉這份判讀最直接的路徑；MIL 單場分差起伏 ±19.7 分，單場優勢並不牢靠。",
+      "predicted_margin": -5.0,
       "predicted_total": 227.0,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.432981",
+      "created_at": "2026-12-09T18:30:13.764764",
       "analysis_facts": {
         "profile_games": 10,
-        "profile_through": "2026-05-03",
+        "profile_through": "2026-04-12",
         "league_teams": 30,
         "season_teams": 30,
         "rows": [
@@ -143608,11 +143608,11 @@
             "key": "ppg",
             "en": "Points",
             "zh": "得分",
-            "rec": 113.0,
-            "opp": 110.8,
+            "rec": 110.8,
+            "opp": 113.0,
             "avg": 111.1,
-            "rec_rank": 12,
-            "opp_rank": 16,
+            "rec_rank": 16,
+            "opp_rank": 12,
             "unit": "",
             "better": "high"
           },
@@ -143620,11 +143620,11 @@
             "key": "papg",
             "en": "Points allowed",
             "zh": "失分",
-            "rec": 111.0,
-            "opp": 118.7,
+            "rec": 118.7,
+            "opp": 111.0,
             "avg": 115.8,
-            "rec_rank": 9,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 9,
             "unit": "",
             "better": "low"
           },
@@ -143632,11 +143632,11 @@
             "key": "net",
             "en": "Net margin",
             "zh": "淨勝分",
-            "rec": 2.0,
-            "opp": -7.9,
+            "rec": -7.9,
+            "opp": 2.0,
             "avg": -4.7,
-            "rec_rank": 8,
-            "opp_rank": 22,
+            "rec_rank": 22,
+            "opp_rank": 8,
             "unit": "",
             "better": "high"
           },
@@ -143644,11 +143644,11 @@
             "key": "fg",
             "en": "FG%",
             "zh": "命中率",
-            "rec": 49.2,
-            "opp": 47.4,
+            "rec": 47.4,
+            "opp": 49.2,
             "avg": 45.8,
-            "rec_rank": 2,
-            "opp_rank": 8,
+            "rec_rank": 8,
+            "opp_rank": 2,
             "unit": "%",
             "better": "high"
           },
@@ -143656,11 +143656,11 @@
             "key": "tp",
             "en": "3P%",
             "zh": "三分命中率",
-            "rec": 38.1,
-            "opp": 39.5,
+            "rec": 39.5,
+            "opp": 38.1,
             "avg": 34.9,
-            "rec_rank": 7,
-            "opp_rank": 1,
+            "rec_rank": 1,
+            "opp_rank": 7,
             "unit": "%",
             "better": "high"
           },
@@ -143668,11 +143668,11 @@
             "key": "tpa",
             "en": "3PA",
             "zh": "三分出手",
-            "rec": 29.0,
-            "opp": 45.3,
+            "rec": 45.3,
+            "opp": 29.0,
             "avg": 36.4,
-            "rec_rank": 29,
-            "opp_rank": 3,
+            "rec_rank": 3,
+            "opp_rank": 29,
             "unit": "",
             "better": null
           },
@@ -143680,11 +143680,11 @@
             "key": "ft",
             "en": "FT%",
             "zh": "罰球命中率",
-            "rec": 72.9,
-            "opp": 74.3,
+            "rec": 74.3,
+            "opp": 72.9,
             "avg": 77.5,
-            "rec_rank": 28,
-            "opp_rank": 24,
+            "rec_rank": 24,
+            "opp_rank": 28,
             "unit": "%",
             "better": "high"
           },
@@ -143692,11 +143692,11 @@
             "key": "reb",
             "en": "Rebounds",
             "zh": "籃板",
-            "rec": 39.7,
-            "opp": 40.7,
+            "rec": 40.7,
+            "opp": 39.7,
             "avg": 41.9,
-            "rec_rank": 23,
-            "opp_rank": 19,
+            "rec_rank": 19,
+            "opp_rank": 23,
             "unit": "",
             "better": "high"
           },
@@ -143704,11 +143704,11 @@
             "key": "oreb",
             "en": "Off. rebounds",
             "zh": "進攻籃板",
-            "rec": 10.0,
-            "opp": 10.1,
+            "rec": 10.1,
+            "opp": 10.0,
             "avg": 11.1,
-            "rec_rank": 24,
-            "opp_rank": 23,
+            "rec_rank": 23,
+            "opp_rank": 24,
             "unit": "",
             "better": "high"
           },
@@ -143716,11 +143716,11 @@
             "key": "ast",
             "en": "Assists",
             "zh": "助攻",
-            "rec": 26.8,
-            "opp": 26.1,
+            "rec": 26.1,
+            "opp": 26.8,
             "avg": 25.0,
-            "rec_rank": 6,
-            "opp_rank": 8,
+            "rec_rank": 8,
+            "opp_rank": 6,
             "unit": "",
             "better": "high"
           },
@@ -143728,11 +143728,11 @@
             "key": "tov",
             "en": "Turnovers",
             "zh": "失誤",
-            "rec": 13.5,
-            "opp": 17.0,
+            "rec": 17.0,
+            "opp": 13.5,
             "avg": 13.6,
-            "rec_rank": 16,
-            "opp_rank": 30,
+            "rec_rank": 30,
+            "opp_rank": 16,
             "unit": "",
             "better": "low"
           },
@@ -143740,11 +143740,11 @@
             "key": "paint",
             "en": "Paint points",
             "zh": "禁區得分",
-            "rec": 51.6,
-            "opp": 38.2,
+            "rec": 38.2,
+            "opp": 51.6,
             "avg": 47.4,
-            "rec_rank": 7,
-            "opp_rank": 29,
+            "rec_rank": 29,
+            "opp_rank": 7,
             "unit": "",
             "better": "high"
           },
@@ -143752,11 +143752,11 @@
             "key": "fb",
             "en": "Fast-break points",
             "zh": "快攻得分",
-            "rec": 16.3,
-            "opp": 10.0,
+            "rec": 10.0,
+            "opp": 16.3,
             "avg": 14.2,
-            "rec_rank": 8,
-            "opp_rank": 26,
+            "rec_rank": 26,
+            "opp_rank": 8,
             "unit": "",
             "better": "high"
           },
@@ -143764,11 +143764,11 @@
             "key": "pot",
             "en": "Points off turnovers",
             "zh": "失誤轉換得分",
-            "rec": 21.3,
-            "opp": 15.3,
+            "rec": 15.3,
+            "opp": 21.3,
             "avg": 17.5,
-            "rec_rank": 2,
-            "opp_rank": 24,
+            "rec_rank": 24,
+            "opp_rank": 2,
             "unit": "",
             "better": "high"
           },
@@ -143776,50 +143776,17 @@
             "key": "bench",
             "en": "Bench points",
             "zh": "板凳得分",
-            "rec": 35.6,
-            "opp": 36.6,
+            "rec": 36.6,
+            "opp": 35.6,
             "avg": 35.3,
-            "rec_rank": 15,
-            "opp_rank": 14,
+            "rec_rank": 14,
+            "opp_rank": 15,
             "unit": "",
             "better": "high"
           }
         ],
         "form": {
           "rec": {
-            "games": 24,
-            "wins": 9,
-            "losses": 15,
-            "home": [
-              5,
-              7
-            ],
-            "away": [
-              4,
-              8
-            ],
-            "ppg": 113.5,
-            "papg": 112.7,
-            "margin": 0.8,
-            "rank": {
-              "ppg": 14,
-              "papg": 16,
-              "margin": 12
-            },
-            "streak": "W1",
-            "ats": [
-              10,
-              11,
-              0
-            ],
-            "ou": [
-              12,
-              9,
-              0
-            ],
-            "rest": 3
-          },
-          "opp": {
             "games": 26,
             "wins": 6,
             "losses": 20,
@@ -143851,47 +143818,80 @@
               0
             ],
             "rest": 4
+          },
+          "opp": {
+            "games": 24,
+            "wins": 9,
+            "losses": 15,
+            "home": [
+              5,
+              7
+            ],
+            "away": [
+              4,
+              8
+            ],
+            "ppg": 113.5,
+            "papg": 112.7,
+            "margin": 0.8,
+            "rank": {
+              "ppg": 14,
+              "papg": 16,
+              "margin": 12
+            },
+            "streak": "W1",
+            "ats": [
+              10,
+              11,
+              0
+            ],
+            "ou": [
+              12,
+              9,
+              0
+            ],
+            "rest": 3
           }
         },
         "volatility": {
-          "rec": 16.2,
-          "opp": 19.7
+          "rec": 19.7,
+          "opp": 16.2
         },
         "h2h": [
           {
             "date": "2025-11-04",
-            "won": true,
-            "for": 128,
-            "against": 100
+            "won": false,
+            "for": 100,
+            "against": 128
           },
           {
             "date": "2025-12-18",
-            "won": true,
-            "for": 111,
-            "against": 105
+            "won": false,
+            "for": 105,
+            "against": 111
           },
           {
             "date": "2026-02-22",
-            "won": true,
-            "for": 122,
-            "against": 94
+            "won": false,
+            "for": 94,
+            "against": 122
           }
         ],
         "projection": {
-          "model_margin": 4.6,
-          "raw_margin": 4.6,
-          "market_margin": 0.0,
-          "edge": 4.6,
+          "model_margin": -5.0,
+          "raw_margin": -4.6,
+          "market_margin": -6.5,
+          "edge": 1.5,
           "pred_total": 227.0,
-          "total_line": 225.0,
-          "total_edge": 2.0,
-          "total_is_default": true
+          "total_line": 224.5,
+          "total_edge": 2.5,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.635,
-          "win_model": 0.635,
-          "win_market": null,
-          "total": 0.544,
+          "cover": 0.545,
+          "win_model": 0.355,
+          "win_market": 0.314,
+          "total": 0.555,
           "sigma_spread": 13.4,
           "sigma_total": 18.2,
           "sigma_measured": true
@@ -143917,11 +143917,11 @@
             175
           ],
           "spread_at_conf": [
-            67,
-            98
+            122,
+            158
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 370,
@@ -143933,8 +143933,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 6.5,
+        "vegas_total": 224.5,
         "home_team": {
           "code": "MIL",
           "full_name": "Milwaukee Bucks",
@@ -143949,31 +143949,31 @@
         "away_team_nba_id": 1610612761
       },
       "recommended_team": {
-        "code": "TOR",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+        "code": "MIL",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
       }
     },
     {
       "id": 350,
       "match_id": 365,
-      "recommended_team_id": 19,
-      "confidence_score": 79.0,
-      "spread_logic": "AI projects ORL to win by 7.4 pts",
-      "spread_logic_zh": "AI 預測 ORL 贏 7.4 分",
-      "line_info": "0.0",
+      "recommended_team_id": 5,
+      "confidence_score": 53.0,
+      "spread_logic": "AI projects CHI to lose by 7.6 pts",
+      "spread_logic_zh": "AI 預測 CHI 輸 7.6 分",
+      "line_info": "-8.5",
       "ou_pick": "OVER",
-      "ou_line": 225.0,
-      "ou_confidence": 64.0,
-      "analysis_content": "## The Call\nThe number says ORL, at home.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has ORL by 7.4, a 71% win probability.\nConfidence is high at 79%.\n## Season So Far\nORL is 12-10 (2-6 home, 10-4 away), scoring 109.5 (28th of 30) and allowing 109.9 (8th of 30) for a -0.5 margin (17th of 30), currently on a W4 run. Last out: W 108-101 at DET, W 104-96 at DAL, W 118-105 at CLE.\nCHI is 10-14, scoring 115.8 (6th of 30) and allowing 120.2 (30th of 30) for a -4.4 margin (22nd of 30), on a L2 run. Last out: W 123-117 vs NY, L 104-116 vs CLE, L 91-118 vs BKN.\nAgainst the number: ORL 10-10 against the spread (50%); 8 over / 12 under; CHI 13-8 against the spread (62%); 8 over / 13 under.\nHead to head, ORL is 2-1 in the last 3 meetings with an average margin of +7.3 (most recent 2026-04-10: W 127-103).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-05-03) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — ORL gives up 102.9 to 126.8 (league avg 115.8; ORL 2nd vs CHI 26th of 30).\n• **Net margin** — ORL outscores opponents by -1.9 per game against -10.6 (league avg -4.7; ORL 12th vs CHI 25th of 30).\n• **Turnovers** — ORL commits 13.9 turnovers to 16.0 (league avg 13.6; ORL 20th vs CHI 28th of 30).\n• **Points off turnovers** — ORL turns mistakes into 17.7 points to 15.5 (league avg 17.5; ORL 13th vs CHI 23rd of 30).\nWhere CHI pushes back:\n• **Bench points** — CHI holds the better number, 43.7 to ORL's 23.0 (league avg 35.3; ORL 27th vs CHI 6th of 30).\n• **Paint points** — CHI holds the better number, 59.2 to ORL's 39.6 (league avg 47.4; ORL 26th vs CHI 3rd of 30).\n• **Points** — CHI holds the better number, 116.2 to ORL's 101.0 (league avg 111.1; ORL 30th vs CHI 6th of 30).\nConsistency check: ORL's game margins over this stretch vary by ±15.1 points (one standard deviation) against ±18.9 for CHI; the steadier side is ORL.\n## Schedule & Rest\nORL comes in with 3 days of rest; CHI comes in with 2 days of rest.\nThe rest edge belongs to ORL.\nORL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 225.2 points and the two defences concede 230.1; on record they attempt 72 threes between them (league pair average 73) with 37 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 229.9 total points against a line of 225.0, 4.9 points above the number. With totals spreading ±18.2 points around the line, that is a 61% probability of the over; published confidence is 64%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 79%+ confidence they are 34-56; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: CHI's edge in Bench points (43.7 vs 23.0) is the cleanest path to an upset of this read; ORL's results swing ±15.1 points game to game, so any single-game edge is fragile.",
-      "analysis_content_zh": "## 結論\n結論落在主場作戰的 ORL。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 ORL 贏 7.4 分，勝率 71%。\n信心高（79%）。\n## 本季至今\nORL 戰績 12-10（主 2-6、客 10-4），場均得 109.5（30 隊中第 28）、失 109.9（30 隊中第 8），淨勝 -0.5（30 隊中第 17），目前 W4。近況：客場勝 DET 108-101、客場勝 DAL 104-96、客場勝 CLE 118-105。\nCHI 戰績 10-14，場均得 115.8（30 隊中第 6）、失 120.2（30 隊中第 30），淨勝 -4.4（30 隊中第 22），目前 L2。近況：主場勝 NY 123-117、主場負 CLE 104-116、主場負 BKN 91-118。\n對盤口表現：ORL 讓分 10 勝 10 負 (50%)；大分 8 次、小分 12 次；CHI 讓分 13 勝 8 負 (62%)；大分 8 次、小分 13 次。\n近 3 次交手 ORL 2 勝 1 負，平均分差 +7.3（最近一次 2026-04-10：勝 127-103）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-03），ORL 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：ORL 場均失 102.9 分，對手 126.8（聯盟平均 115.8；ORL 第 2、CHI 第 26／30 隊）。\n• **淨勝分**：ORL 場均淨勝 -1.9 分，對手 -10.6（聯盟平均 -4.7；ORL 第 12、CHI 第 25／30 隊）。\n• **失誤**：ORL 失誤 13.9 次，對手 16.0（聯盟平均 13.6；ORL 第 20、CHI 第 28／30 隊）。\n• **失誤轉換得分**：ORL 失誤轉換得 17.7 分，對手 15.5（聯盟平均 17.5；ORL 第 13、CHI 第 23／30 隊）。\nCHI 能反擊的地方：\n• **板凳得分**：CHI 這項較好，43.7 對 ORL 的 23.0（聯盟平均 35.3；ORL 第 27、CHI 第 6／30 隊）。\n• **禁區得分**：CHI 這項較好，59.2 對 ORL 的 39.6（聯盟平均 47.4；ORL 第 26、CHI 第 3／30 隊）。\n• **得分**：CHI 這項較好，116.2 對 ORL 的 101.0（聯盟平均 111.1；ORL 第 30、CHI 第 6／30 隊）。\n穩定度：這段期間 ORL 單場分差的標準差是 ±15.1 分，CHI 是 ±18.9 分；ORL 的表現較穩。\n## 賽程與休息\nORL 休了 3 天；CHI 休了 2 天。\n體能上 ORL 較佔便宜。\nORL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 225.2 分，防守合計失 230.1 分；近況合計每場出手 72 記三分（聯盟兩隊平均 73）、快攻 37 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 229.9，盤口 225.0，高於盤口 4.9 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 61%；公布信心 64%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 79% 以上的場次 34 勝 56 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：CHI 在板凳得分上的優勢（43.7 對 23.0）是翻掉這份判讀最直接的路徑；ORL 單場分差起伏 ±15.1 分，單場優勢並不牢靠。",
-      "predicted_margin": 7.4,
+      "ou_line": 221.5,
+      "ou_confidence": 75.0,
+      "analysis_content": "## The Call\nCHI on the road is the side.\nThe market has CHI at +8.5, which implies an 8.5-point loss and a 26% win probability. Our projection is -7.6 for CHI (29% to win), a gap of 0.9 points in favour of the cover.\nConverted with measured from 328 games this season, a 0.9-point edge is a 53% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 53%.\n## Season So Far\nCHI is 10-14 (5-8 home, 5-6 away), scoring 115.8 (6th of 30) and allowing 120.2 (30th of 30) for a -4.4 margin (22nd of 30), currently on a L2 run. Last out: W 123-117 vs NY, L 104-116 vs CLE, L 91-118 vs BKN.\nORL is 12-10, scoring 109.5 (28th of 30) and allowing 109.9 (8th of 30) for a -0.5 margin (17th of 30), on a W4 run. Last out: W 108-101 at DET, W 104-96 at DAL, W 118-105 at CLE.\nAgainst the number: CHI 13-8 against the spread (62%); 8 over / 13 under; ORL 10-10 against the spread (50%); 8 over / 12 under.\nHead to head, CHI is 1-2 in the last 3 meetings with an average margin of -7.3 (most recent 2026-04-10: L 103-127).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-04-12), here is where CHI separates from ORL. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — CHI gets 43.7 from the bench to 23.0 (league avg 35.3; CHI 6th vs ORL 27th of 30).\n• **Paint points** — CHI produces 59.2 paint points to 39.6 (league avg 47.4; CHI 3rd vs ORL 26th of 30).\n• **Points** — CHI scores 116.2 a night to 101.0 (league avg 111.1; CHI 6th vs ORL 30th of 30).\n• **Assists** — CHI records 26.5 assists to 20.7 (league avg 25.0; CHI 7th vs ORL 30th of 30).\nWhere ORL pushes back:\n• **Points allowed** — ORL holds the better number, 102.9 to CHI's 126.8 (league avg 115.8; CHI 26th vs ORL 2nd of 30).\n• **Net margin** — ORL holds the better number, -1.9 to CHI's -10.6 (league avg -4.7; CHI 25th vs ORL 12th of 30).\n• **Turnovers** — ORL holds the better number, 13.9 to CHI's 16.0 (league avg 13.6; CHI 28th vs ORL 20th of 30).\nConsistency check: CHI's game margins over this stretch vary by ±18.9 points (one standard deviation) against ±15.1 for ORL; the more volatile side is CHI.\n## Schedule & Rest\nCHI comes in with 2 days of rest; ORL comes in with 3 days of rest.\nThe rest edge belongs to ORL.\nORL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 221.5\nTempo check: this season the two offences combine for 225.2 points and the two defences concede 230.1; on record they attempt 72 threes between them (league pair average 73) with 37 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 229.9 total points against a line of 221.5, 8.4 points above the number. With totals spreading ±18.2 points around the line, that is a 68% probability of the over; published confidence is 75%.\n## Model Track Record\nThis season, published spread picks are 154-182 (46%); at 53%+ confidence they are 137-172; totals are 167-175 (49%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.9 points (53% cover probability), inside normal line noise; taking +8.5 relies on CHI staying within reach late; ORL's edge in Points allowed (102.9 vs 126.8) is the cleanest path to an upset of this read; CHI's results swing ±18.9 points game to game, so any single-game edge is fragile; CHI is on a L2 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n結論落在客場作戰的 CHI。\n市場開 CHI +8.5，等於預期輸 8.5 分、勝率 26%；模型估 CHI -7.6（勝率 29%），與盤口差 0.9 分，有利於過盤。\n以本季 328 場實際結果量得換算，0.9 分的優勢等於 53% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（53%）。\n## 本季至今\nCHI 戰績 10-14（主 5-8、客 5-6），場均得 115.8（30 隊中第 6）、失 120.2（30 隊中第 30），淨勝 -4.4（30 隊中第 22），目前 L2。近況：主場勝 NY 123-117、主場負 CLE 104-116、主場負 BKN 91-118。\nORL 戰績 12-10，場均得 109.5（30 隊中第 28）、失 109.9（30 隊中第 8），淨勝 -0.5（30 隊中第 17），目前 W4。近況：客場勝 DET 108-101、客場勝 DAL 104-96、客場勝 CLE 118-105。\n對盤口表現：CHI 讓分 13 勝 8 負 (62%)；大分 8 次、小分 13 次；ORL 讓分 10 勝 10 負 (50%)；大分 8 次、小分 12 次。\n近 3 次交手 CHI 1 勝 2 負，平均分差 -7.3（最近一次 2026-04-10：負 103-127）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-12）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：CHI 板凳貢獻 43.7 分，對手 23.0（聯盟平均 35.3；CHI 第 6、ORL 第 27／30 隊）。\n• **禁區得分**：CHI 禁區拿 59.2 分，對手 39.6（聯盟平均 47.4；CHI 第 3、ORL 第 26／30 隊）。\n• **得分**：CHI 場均得 116.2 分，對手 101.0（聯盟平均 111.1；CHI 第 6、ORL 第 30／30 隊）。\n• **助攻**：CHI 助攻 26.5 次，對手 20.7（聯盟平均 25.0；CHI 第 7、ORL 第 30／30 隊）。\nORL 能反擊的地方：\n• **失分**：ORL 這項較好，102.9 對 CHI 的 126.8（聯盟平均 115.8；CHI 第 26、ORL 第 2／30 隊）。\n• **淨勝分**：ORL 這項較好，-1.9 對 CHI 的 -10.6（聯盟平均 -4.7；CHI 第 25、ORL 第 12／30 隊）。\n• **失誤**：ORL 這項較好，13.9 對 CHI 的 16.0（聯盟平均 13.6；CHI 第 28、ORL 第 20／30 隊）。\n穩定度：這段期間 CHI 單場分差的標準差是 ±18.9 分，ORL 是 ±15.1 分；CHI 的表現起伏較大。\n## 賽程與休息\nCHI 休了 2 天；ORL 休了 3 天。\n體能上 ORL 較佔便宜。\nORL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 221.5\n節奏觀察：本季兩隊進攻合計 225.2 分，防守合計失 230.1 分；近況合計每場出手 72 記三分（聯盟兩隊平均 73）、快攻 37 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 229.9，盤口 221.5，高於盤口 8.4 分。以總分相對盤口 ±18.2 分的分佈換算，大分機率 68%；公布信心 75%。\n## 模型本季戰績\n本季至今，已發佈讓分 154 勝 182 負（46%）；信心 53% 以上的場次 137 勝 172 負；大小分 167 勝 175 負（49%）。\n## 風險\n坦白說：優勢只有 0.9 分（過盤機率 53%），落在盤口正常波動範圍內；收 +8.5 的前提是 CHI 末段還咬得住；ORL 在失分上的優勢（102.9 對 126.8）是翻掉這份判讀最直接的路徑；CHI 單場分差起伏 ±18.9 分，單場優勢並不牢靠；CHI 正吞 2 連敗，模型看不到更衣室氣氛。",
+      "predicted_margin": -7.62,
       "predicted_total": 229.94,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.504448",
+      "created_at": "2026-12-09T18:30:13.833872",
       "analysis_facts": {
         "profile_games": 10,
-        "profile_through": "2026-05-03",
+        "profile_through": "2026-04-12",
         "league_teams": 30,
         "season_teams": 30,
         "rows": [
@@ -143981,11 +143981,11 @@
             "key": "ppg",
             "en": "Points",
             "zh": "得分",
-            "rec": 101.0,
-            "opp": 116.2,
+            "rec": 116.2,
+            "opp": 101.0,
             "avg": 111.1,
-            "rec_rank": 30,
-            "opp_rank": 6,
+            "rec_rank": 6,
+            "opp_rank": 30,
             "unit": "",
             "better": "high"
           },
@@ -143993,11 +143993,11 @@
             "key": "papg",
             "en": "Points allowed",
             "zh": "失分",
-            "rec": 102.9,
-            "opp": 126.8,
+            "rec": 126.8,
+            "opp": 102.9,
             "avg": 115.8,
-            "rec_rank": 2,
-            "opp_rank": 26,
+            "rec_rank": 26,
+            "opp_rank": 2,
             "unit": "",
             "better": "low"
           },
@@ -144005,11 +144005,11 @@
             "key": "net",
             "en": "Net margin",
             "zh": "淨勝分",
-            "rec": -1.9,
-            "opp": -10.6,
+            "rec": -10.6,
+            "opp": -1.9,
             "avg": -4.7,
-            "rec_rank": 12,
-            "opp_rank": 25,
+            "rec_rank": 25,
+            "opp_rank": 12,
             "unit": "",
             "better": "high"
           },
@@ -144017,11 +144017,11 @@
             "key": "fg",
             "en": "FG%",
             "zh": "命中率",
-            "rec": 40.8,
-            "opp": 46.3,
+            "rec": 46.3,
+            "opp": 40.8,
             "avg": 45.8,
-            "rec_rank": 30,
-            "opp_rank": 14,
+            "rec_rank": 14,
+            "opp_rank": 30,
             "unit": "%",
             "better": "high"
           },
@@ -144029,11 +144029,11 @@
             "key": "tp",
             "en": "3P%",
             "zh": "三分命中率",
-            "rec": 31.2,
-            "opp": 29.7,
+            "rec": 29.7,
+            "opp": 31.2,
             "avg": 34.9,
-            "rec_rank": 28,
-            "opp_rank": 30,
+            "rec_rank": 30,
+            "opp_rank": 28,
             "unit": "%",
             "better": "high"
           },
@@ -144041,11 +144041,11 @@
             "key": "tpa",
             "en": "3PA",
             "zh": "三分出手",
-            "rec": 33.5,
-            "opp": 38.9,
+            "rec": 38.9,
+            "opp": 33.5,
             "avg": 36.4,
-            "rec_rank": 23,
-            "opp_rank": 8,
+            "rec_rank": 8,
+            "opp_rank": 23,
             "unit": "",
             "better": null
           },
@@ -144053,11 +144053,11 @@
             "key": "ft",
             "en": "FT%",
             "zh": "罰球命中率",
-            "rec": 73.6,
-            "opp": 74.8,
+            "rec": 74.8,
+            "opp": 73.6,
             "avg": 77.5,
-            "rec_rank": 25,
-            "opp_rank": 23,
+            "rec_rank": 23,
+            "opp_rank": 25,
             "unit": "%",
             "better": "high"
           },
@@ -144065,11 +144065,11 @@
             "key": "reb",
             "en": "Rebounds",
             "zh": "籃板",
-            "rec": 43.1,
-            "opp": 45.0,
+            "rec": 45.0,
+            "opp": 43.1,
             "avg": 41.9,
-            "rec_rank": 13,
-            "opp_rank": 5,
+            "rec_rank": 5,
+            "opp_rank": 13,
             "unit": "",
             "better": "high"
           },
@@ -144077,11 +144077,11 @@
             "key": "oreb",
             "en": "Off. rebounds",
             "zh": "進攻籃板",
-            "rec": 11.3,
-            "opp": 10.9,
+            "rec": 10.9,
+            "opp": 11.3,
             "avg": 11.1,
-            "rec_rank": 13,
-            "opp_rank": 16,
+            "rec_rank": 16,
+            "opp_rank": 13,
             "unit": "",
             "better": "high"
           },
@@ -144089,11 +144089,11 @@
             "key": "ast",
             "en": "Assists",
             "zh": "助攻",
-            "rec": 20.7,
-            "opp": 26.5,
+            "rec": 26.5,
+            "opp": 20.7,
             "avg": 25.0,
-            "rec_rank": 30,
-            "opp_rank": 7,
+            "rec_rank": 7,
+            "opp_rank": 30,
             "unit": "",
             "better": "high"
           },
@@ -144101,11 +144101,11 @@
             "key": "tov",
             "en": "Turnovers",
             "zh": "失誤",
-            "rec": 13.9,
-            "opp": 16.0,
+            "rec": 16.0,
+            "opp": 13.9,
             "avg": 13.6,
-            "rec_rank": 20,
-            "opp_rank": 28,
+            "rec_rank": 28,
+            "opp_rank": 20,
             "unit": "",
             "better": "low"
           },
@@ -144113,11 +144113,11 @@
             "key": "paint",
             "en": "Paint points",
             "zh": "禁區得分",
-            "rec": 39.6,
-            "opp": 59.2,
+            "rec": 59.2,
+            "opp": 39.6,
             "avg": 47.4,
-            "rec_rank": 26,
-            "opp_rank": 3,
+            "rec_rank": 3,
+            "opp_rank": 26,
             "unit": "",
             "better": "high"
           },
@@ -144125,11 +144125,11 @@
             "key": "fb",
             "en": "Fast-break points",
             "zh": "快攻得分",
-            "rec": 17.2,
-            "opp": 19.8,
+            "rec": 19.8,
+            "opp": 17.2,
             "avg": 14.2,
-            "rec_rank": 6,
-            "opp_rank": 5,
+            "rec_rank": 5,
+            "opp_rank": 6,
             "unit": "",
             "better": "high"
           },
@@ -144137,11 +144137,11 @@
             "key": "pot",
             "en": "Points off turnovers",
             "zh": "失誤轉換得分",
-            "rec": 17.7,
-            "opp": 15.5,
+            "rec": 15.5,
+            "opp": 17.7,
             "avg": 17.5,
-            "rec_rank": 13,
-            "opp_rank": 23,
+            "rec_rank": 23,
+            "opp_rank": 13,
             "unit": "",
             "better": "high"
           },
@@ -144149,50 +144149,17 @@
             "key": "bench",
             "en": "Bench points",
             "zh": "板凳得分",
-            "rec": 23.0,
-            "opp": 43.7,
+            "rec": 43.7,
+            "opp": 23.0,
             "avg": 35.3,
-            "rec_rank": 27,
-            "opp_rank": 6,
+            "rec_rank": 6,
+            "opp_rank": 27,
             "unit": "",
             "better": "high"
           }
         ],
         "form": {
           "rec": {
-            "games": 22,
-            "wins": 12,
-            "losses": 10,
-            "home": [
-              2,
-              6
-            ],
-            "away": [
-              10,
-              4
-            ],
-            "ppg": 109.5,
-            "papg": 109.9,
-            "margin": -0.5,
-            "rank": {
-              "ppg": 28,
-              "papg": 8,
-              "margin": 17
-            },
-            "streak": "W4",
-            "ats": [
-              10,
-              10,
-              0
-            ],
-            "ou": [
-              8,
-              12,
-              0
-            ],
-            "rest": 4
-          },
-          "opp": {
             "games": 24,
             "wins": 10,
             "losses": 14,
@@ -144224,47 +144191,80 @@
               0
             ],
             "rest": 3
+          },
+          "opp": {
+            "games": 22,
+            "wins": 12,
+            "losses": 10,
+            "home": [
+              2,
+              6
+            ],
+            "away": [
+              10,
+              4
+            ],
+            "ppg": 109.5,
+            "papg": 109.9,
+            "margin": -0.5,
+            "rank": {
+              "ppg": 28,
+              "papg": 8,
+              "margin": 17
+            },
+            "streak": "W4",
+            "ats": [
+              10,
+              10,
+              0
+            ],
+            "ou": [
+              8,
+              12,
+              0
+            ],
+            "rest": 4
           }
         },
         "volatility": {
-          "rec": 15.1,
-          "opp": 18.9
+          "rec": 18.9,
+          "opp": 15.1
         },
         "h2h": [
           {
             "date": "2025-12-01",
-            "won": true,
-            "for": 125,
-            "against": 120
+            "won": false,
+            "for": 120,
+            "against": 125
           },
           {
             "date": "2026-01-02",
-            "won": false,
-            "for": 114,
-            "against": 121
+            "won": true,
+            "for": 121,
+            "against": 114
           },
           {
             "date": "2026-04-10",
-            "won": true,
-            "for": 127,
-            "against": 103
+            "won": false,
+            "for": 103,
+            "against": 127
           }
         ],
         "projection": {
-          "model_margin": 7.4,
-          "raw_margin": 7.4,
-          "market_margin": 0.0,
-          "edge": 7.4,
+          "model_margin": -7.6,
+          "raw_margin": -7.4,
+          "market_margin": -8.5,
+          "edge": 0.9,
           "pred_total": 229.9,
-          "total_line": 225.0,
-          "total_edge": 4.9,
-          "total_is_default": true
+          "total_line": 221.5,
+          "total_edge": 8.4,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.709,
-          "win_model": 0.709,
-          "win_market": null,
-          "total": 0.607,
+          "cover": 0.526,
+          "win_model": 0.285,
+          "win_market": 0.263,
+          "total": 0.679,
           "sigma_spread": 13.4,
           "sigma_total": 18.2,
           "sigma_measured": true
@@ -144290,11 +144290,11 @@
             175
           ],
           "spread_at_conf": [
-            34,
-            56
+            137,
+            172
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 365,
@@ -144306,8 +144306,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -8.5,
+        "vegas_total": 221.5,
         "home_team": {
           "code": "ORL",
           "full_name": "Orlando Magic",
@@ -144322,8 +144322,8 @@
         "away_team_nba_id": 1610612741
       },
       "recommended_team": {
-        "code": "ORL",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+        "code": "CHI",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
       }
     },
     {
@@ -144343,7 +144343,7 @@
       "predicted_total": 218.3,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.582599",
+      "created_at": "2026-12-09T18:30:13.908539",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -144667,7 +144667,7 @@
             128
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 367,
@@ -144716,7 +144716,7 @@
       "predicted_total": 219.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.654017",
+      "created_at": "2026-12-09T18:30:13.984472",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -145040,7 +145040,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:13"
       },
       "matches": {
         "id": 372,
@@ -145089,7 +145089,7 @@
       "predicted_total": 229.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.722137",
+      "created_at": "2026-12-09T18:30:14.057713",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-15",
@@ -145413,7 +145413,7 @@
             167
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:14"
       },
       "matches": {
         "id": 375,
@@ -145462,7 +145462,7 @@
       "predicted_total": 236.86,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.790185",
+      "created_at": "2026-12-09T18:30:14.130092",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -145786,7 +145786,7 @@
             174
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:14"
       },
       "matches": {
         "id": 366,
@@ -145835,7 +145835,7 @@
       "predicted_total": 228.7,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-09T18:00:13.860822",
+      "created_at": "2026-12-09T18:30:14.225410",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -146159,7 +146159,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-09T18:00:13"
+        "generated_at": "2026-12-09T18:30:14"
       },
       "matches": {
         "id": 373,
