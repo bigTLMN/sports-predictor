@@ -14106,7 +14106,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -8.5,
-      "vegas_total": 221.5,
+      "vegas_total": 222.5,
       "home_team": {
         "code": "ORL",
         "full_name": "Orlando Magic",
@@ -14256,7 +14256,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -1.5,
-      "vegas_total": 226.5,
+      "vegas_total": 225.5,
       "home_team": {
         "code": "DAL",
         "full_name": "Dallas Mavericks",
@@ -14305,8 +14305,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": -1.5,
-      "vegas_total": 231.5,
+      "vegas_spread": 1.5,
+      "vegas_total": 232.5,
       "home_team": {
         "code": "GS",
         "full_name": "Golden State Warriors",
@@ -14768,6 +14768,281 @@
         "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
       },
       "home_team_nba_id": 1610612758,
+      "away_team_nba_id": 1610612740
+    },
+    {
+      "id": 392,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T00:00Z",
+      "home_team_id": 4,
+      "away_team_id": 24,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "CHA",
+        "full_name": "Charlotte Hornets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+      },
+      "away_team": {
+        "code": "TOR",
+        "full_name": "Toronto Raptors",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+      },
+      "home_team_nba_id": 1610612766,
+      "away_team_nba_id": 1610612761
+    },
+    {
+      "id": 393,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T00:00Z",
+      "home_team_id": 9,
+      "away_team_id": 3,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "DET",
+        "full_name": "Detroit Pistons",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+      },
+      "away_team": {
+        "code": "BKN",
+        "full_name": "Brooklyn Nets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+      },
+      "home_team_nba_id": 1610612765,
+      "away_team_nba_id": 1610612751
+    },
+    {
+      "id": 394,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T00:00Z",
+      "home_team_id": 19,
+      "away_team_id": 20,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "ORL",
+        "full_name": "Orlando Magic",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+      },
+      "away_team": {
+        "code": "PHI",
+        "full_name": "Philadelphia 76ers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
+      },
+      "home_team_nba_id": 1610612753,
+      "away_team_nba_id": 1610612755
+    },
+    {
+      "id": 395,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T00:30Z",
+      "home_team_id": 2,
+      "away_team_id": 25,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "BOS",
+        "full_name": "Boston Celtics",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+      },
+      "away_team": {
+        "code": "WSH",
+        "full_name": "Washington Wizards",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
+      },
+      "home_team_nba_id": 1610612738,
+      "away_team_nba_id": 1610612764
+    },
+    {
+      "id": 396,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T01:00Z",
+      "home_team_id": 5,
+      "away_team_id": 15,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "CHI",
+        "full_name": "Chicago Bulls",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+      },
+      "away_team": {
+        "code": "MIA",
+        "full_name": "Miami Heat",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+      },
+      "home_team_nba_id": 1610612741,
+      "away_team_nba_id": 1610612748
+    },
+    {
+      "id": 397,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T01:00Z",
+      "home_team_id": 7,
+      "away_team_id": 16,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "DAL",
+        "full_name": "Dallas Mavericks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+      },
+      "away_team": {
+        "code": "MIL",
+        "full_name": "Milwaukee Bucks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
+      },
+      "home_team_nba_id": 1610612742,
+      "away_team_nba_id": 1610612749
+    },
+    {
+      "id": 398,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T01:00Z",
+      "home_team_id": 14,
+      "away_team_id": 26,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "MEM",
+        "full_name": "Memphis Grizzlies",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+      },
+      "away_team": {
+        "code": "GS",
+        "full_name": "Golden State Warriors",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
+      },
+      "home_team_nba_id": 1610612763,
+      "away_team_nba_id": 1610612744
+    },
+    {
+      "id": 399,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T01:30Z",
+      "home_team_id": 10,
+      "away_team_id": 28,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "HOU",
+        "full_name": "Houston Rockets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
+      },
+      "away_team": {
+        "code": "NY",
+        "full_name": "New York Knicks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+      },
+      "home_team_nba_id": 1610612745,
+      "away_team_nba_id": 1610612752
+    },
+    {
+      "id": 400,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T02:00Z",
+      "home_team_id": 21,
+      "away_team_id": 1,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "PHX",
+        "full_name": "Phoenix Suns",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
+      },
+      "away_team": {
+        "code": "ATL",
+        "full_name": "Atlanta Hawks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
+      },
+      "home_team_nba_id": 1610612756,
+      "away_team_nba_id": 1610612737
+    },
+    {
+      "id": 401,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T02:00Z",
+      "home_team_id": 30,
+      "away_team_id": 17,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "UTAH",
+        "full_name": "Utah Jazz",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
+      },
+      "away_team": {
+        "code": "MIN",
+        "full_name": "Minnesota Timberwolves",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+      },
+      "home_team_nba_id": 1610612762,
+      "away_team_nba_id": 1610612750
+    },
+    {
+      "id": 402,
+      "date": "2026-12-14",
+      "start_time": "2026-12-15T03:00Z",
+      "home_team_id": 13,
+      "away_team_id": 27,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "LAL",
+        "full_name": "Los Angeles Lakers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+      },
+      "away_team": {
+        "code": "NO",
+        "full_name": "New Orleans Pelicans",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+      },
+      "home_team_nba_id": 1610612747,
       "away_team_nba_id": 1610612740
     }
   ],
@@ -142442,7 +142717,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -1.5,
-        "vegas_total": 226.5,
+        "vegas_total": 225.5,
         "home_team": {
           "code": "DAL",
           "full_name": "Dallas Mavericks",
@@ -144307,7 +144582,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -8.5,
-        "vegas_total": 221.5,
+        "vegas_total": 222.5,
         "home_team": {
           "code": "ORL",
           "full_name": "Orlando Magic",
@@ -146171,8 +146446,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": -1.5,
-        "vegas_total": 231.5,
+        "vegas_spread": 1.5,
+        "vegas_total": 232.5,
         "home_team": {
           "code": "GS",
           "full_name": "Golden State Warriors",
@@ -146208,7 +146483,7 @@
       "predicted_total": 214.85,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-10T15:30:13.112280",
+      "created_at": "2026-12-10T16:00:13.588898",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -146532,7 +146807,7 @@
             98
           ]
         },
-        "generated_at": "2026-12-10T15:30:13"
+        "generated_at": "2026-12-10T16:00:13"
       },
       "matches": {
         "id": 385,
