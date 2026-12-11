@@ -14576,7 +14576,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 2.5,
+      "vegas_spread": 1.5,
       "vegas_total": 213.5,
       "home_team": {
         "code": "BOS",
@@ -14626,8 +14626,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -1.5,
+      "vegas_total": 215.5,
       "home_team": {
         "code": "WSH",
         "full_name": "Washington Wizards",
@@ -14726,8 +14726,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 2.5,
+      "vegas_total": 220.5,
       "home_team": {
         "code": "PHX",
         "full_name": "Phoenix Suns",
@@ -147211,7 +147211,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": 2.5,
+        "vegas_spread": 1.5,
         "vegas_total": 213.5,
         "home_team": {
           "code": "BOS",
@@ -147248,7 +147248,7 @@
       "predicted_total": 225.71,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.305365",
+      "created_at": "2026-12-11T19:30:13.325826",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -147572,7 +147572,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 380,
@@ -147621,7 +147621,7 @@
       "predicted_total": 231.34,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.366011",
+      "created_at": "2026-12-11T19:30:13.397580",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -147945,7 +147945,7 @@
             30
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 377,
@@ -147994,7 +147994,7 @@
       "predicted_total": 231.47,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.435185",
+      "created_at": "2026-12-11T19:30:13.472205",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -148318,7 +148318,7 @@
             103
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 381,
@@ -148367,7 +148367,7 @@
       "predicted_total": 218.69,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.502941",
+      "created_at": "2026-12-11T19:30:13.547236",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -148691,7 +148691,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 379,
@@ -148727,20 +148727,20 @@
       "id": 361,
       "match_id": 382,
       "recommended_team_id": 21,
-      "confidence_score": 65.0,
-      "spread_logic": "AI projects PHX to win by 3.9 pts",
-      "spread_logic_zh": "AI 預測 PHX 贏 3.9 分",
-      "line_info": "0.0",
-      "ou_pick": "UNDER",
-      "ou_line": 225.0,
+      "confidence_score": 70.0,
+      "spread_logic": "AI projects PHX to win by 2.6 pts",
+      "spread_logic_zh": "AI 預測 PHX 贏 2.6 分",
+      "line_info": "2.5",
+      "ou_pick": "OVER",
+      "ou_line": 220.5,
       "ou_confidence": 56.0,
-      "analysis_content": "## The Call\nWe land on PHX at home.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has PHX by 3.9, a 61% win probability.\nConfidence is moderate at 65%.\n## Season So Far\nPHX is 10-15 (6-8 home, 4-7 away), scoring 111.7 (22nd of 30) and allowing 114.9 (18th of 30) for a -3.2 margin (21st of 30), currently on a L2 run. Last out: W 116-101 vs SAC, L 110-121 at HOU, L 104-123 vs OKC.\nMIN is 18-9, scoring 114.9 (8th of 30) and allowing 108.2 (6th of 30) for a +6.7 margin (5th of 30), on a L1 run. Last out: W 124-122 at LAC, W 105-104 vs LAC, L 106-109 at SAC.\nAgainst the number: PHX 8-14 against the spread (36%); 11 over / 11 under; MIN 16-8 against the spread (67%); 9 over / 15 under.\nHead to head, PHX is 2-1 in the last 3 meetings with an average margin of -2.7 (most recent 2026-03-17: L 104-116).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-27) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **FG%** — PHX shoots 45.3% from the floor to 43.2% (league avg 45.8%; PHX 18th vs MIN 27th of 30).\nWhere MIN pushes back:\n• **Bench points** — MIN holds the better number, 40.9 to PHX's 25.6 (league avg 35.3; PHX 25th vs MIN 9th of 30).\n• **Paint points** — MIN holds the better number, 50.2 to PHX's 39.4 (league avg 47.4; PHX 27th vs MIN 9th of 30).\n• **Rebounds** — MIN holds the better number, 45.4 to PHX's 41.6 (league avg 41.9; PHX 18th vs MIN 4th of 30).\nConsistency check: PHX's game margins over this stretch vary by ±18.7 points (one standard deviation) against ±19.2 for MIN; the steadier side is PHX.\n## Schedule & Rest\nPHX has one day off; MIN has one day off.\nPHX has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: UNDER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 226.6 points and the two defences concede 223.1; on record they attempt 68 threes between them (league pair average 73) with 20 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 222.7 total points against a line of 225.0, 2.3 points below the number. With totals spreading ±18.1 points around the line, that is a 55% probability of the under; published confidence is 56%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 65%+ confidence they are 82-116; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: MIN's edge in Bench points (40.9 vs 25.6) is the cleanest path to an upset of this read; PHX's results swing ±18.7 points game to game, so any single-game edge is fragile; PHX is on a L2 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 PHX。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 PHX 贏 3.9 分，勝率 61%。\n信心中等（65%）。\n## 本季至今\nPHX 戰績 10-15（主 6-8、客 4-7），場均得 111.7（30 隊中第 22）、失 114.9（30 隊中第 18），淨勝 -3.2（30 隊中第 21），目前 L2。近況：主場勝 SAC 116-101、客場負 HOU 110-121、主場負 OKC 104-123。\nMIN 戰績 18-9，場均得 114.9（30 隊中第 8）、失 108.2（30 隊中第 6），淨勝 +6.7（30 隊中第 5），目前 L1。近況：客場勝 LAC 124-122、主場勝 LAC 105-104、客場負 SAC 106-109。\n對盤口表現：PHX 讓分 8 勝 14 負 (36%)；大分 11 次、小分 11 次；MIN 讓分 16 勝 8 負 (67%)；大分 9 次、小分 15 次。\n近 3 次交手 PHX 2 勝 1 負，平均分差 -2.7（最近一次 2026-03-17：負 104-116）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-27）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **命中率**：PHX 命中率 45.3%，對手 43.2%（聯盟平均 45.8%；PHX 第 18、MIN 第 27／30 隊）。\nMIN 能反擊的地方：\n• **板凳得分**：MIN 這項較好，40.9 對 PHX 的 25.6（聯盟平均 35.3；PHX 第 25、MIN 第 9／30 隊）。\n• **禁區得分**：MIN 這項較好，50.2 對 PHX 的 39.4（聯盟平均 47.4；PHX 第 27、MIN 第 9／30 隊）。\n• **籃板**：MIN 這項較好，45.4 對 PHX 的 41.6（聯盟平均 41.9；PHX 第 18、MIN 第 4／30 隊）。\n穩定度：這段期間 PHX 單場分差的標準差是 ±18.7 分，MIN 是 ±19.2 分；PHX 的表現較穩。\n## 賽程與休息\nPHX 休一天；MIN 休一天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：小分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 226.6 分，防守合計失 223.1 分；近況合計每場出手 68 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 222.7，盤口 225.0，低於盤口 2.3 分。以總分相對盤口 ±18.1 分的分佈換算，小分機率 55%；公布信心 56%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 65% 以上的場次 82 勝 116 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：MIN 在板凳得分上的優勢（40.9 對 25.6）是翻掉這份判讀最直接的路徑；PHX 單場分差起伏 ±18.7 分，單場優勢並不牢靠；PHX 正吞 2 連敗，模型看不到更衣室氣氛。",
-      "predicted_margin": 3.92,
+      "analysis_content": "## The Call\nWe land on PHX at home.\nThe market has PHX at +2.5, which implies a 2.5-point loss and a 43% win probability. Our projection is +2.6 for PHX (58% to win), a gap of 5.1 points in favour of the cover.\nConverted with measured from 341 games this season, a 5.1-point edge is a 65% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was +3.9; we pull it 20% toward the line to respect price discovery.\nConfidence is moderate at 70%.\n## Season So Far\nPHX is 10-15 (6-8 home, 4-7 away), scoring 111.7 (22nd of 30) and allowing 114.9 (18th of 30) for a -3.2 margin (21st of 30), currently on a L2 run. Last out: W 116-101 vs SAC, L 110-121 at HOU, L 104-123 vs OKC.\nMIN is 18-9, scoring 114.9 (8th of 30) and allowing 108.2 (6th of 30) for a +6.7 margin (5th of 30), on a L1 run. Last out: W 124-122 at LAC, W 105-104 vs LAC, L 106-109 at SAC.\nAgainst the number: PHX 8-14 against the spread (36%); 11 over / 11 under; MIN 16-8 against the spread (67%); 9 over / 15 under.\nHead to head, PHX is 2-1 in the last 3 meetings with an average margin of -2.7 (most recent 2026-03-17: L 104-116).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-27) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **FG%** — PHX shoots 45.3% from the floor to 43.2% (league avg 45.8%; PHX 18th vs MIN 27th of 30).\nWhere MIN pushes back:\n• **Bench points** — MIN holds the better number, 40.9 to PHX's 25.6 (league avg 35.3; PHX 25th vs MIN 9th of 30).\n• **Paint points** — MIN holds the better number, 50.2 to PHX's 39.4 (league avg 47.4; PHX 27th vs MIN 9th of 30).\n• **Rebounds** — MIN holds the better number, 45.4 to PHX's 41.6 (league avg 41.9; PHX 18th vs MIN 4th of 30).\nConsistency check: PHX's game margins over this stretch vary by ±18.7 points (one standard deviation) against ±19.2 for MIN; the steadier side is PHX.\n## Schedule & Rest\nPHX has one day off; MIN has one day off.\nPHX has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 220.5\nTempo check: this season the two offences combine for 226.6 points and the two defences concede 223.1; on record they attempt 68 threes between them (league pair average 73) with 20 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 222.7 total points against a line of 220.5, 2.2 points above the number. With totals spreading ±18.1 points around the line, that is a 55% probability of the over; published confidence is 56%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 70%+ confidence they are 62-98; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: MIN's edge in Bench points (40.9 vs 25.6) is the cleanest path to an upset of this read; PHX's results swing ±18.7 points game to game, so any single-game edge is fragile; PHX is on a L2 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 PHX。\n市場開 PHX +2.5，等於預期輸 2.5 分、勝率 43%；模型估 PHX +2.6（勝率 58%），與盤口差 5.1 分，有利於過盤。\n以本季 341 場實際結果量得換算，5.1 分的優勢等於 65% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +3.9；我們固定把它往盤口拉 20%，尊重市場定價。\n信心中等（70%）。\n## 本季至今\nPHX 戰績 10-15（主 6-8、客 4-7），場均得 111.7（30 隊中第 22）、失 114.9（30 隊中第 18），淨勝 -3.2（30 隊中第 21），目前 L2。近況：主場勝 SAC 116-101、客場負 HOU 110-121、主場負 OKC 104-123。\nMIN 戰績 18-9，場均得 114.9（30 隊中第 8）、失 108.2（30 隊中第 6），淨勝 +6.7（30 隊中第 5），目前 L1。近況：客場勝 LAC 124-122、主場勝 LAC 105-104、客場負 SAC 106-109。\n對盤口表現：PHX 讓分 8 勝 14 負 (36%)；大分 11 次、小分 11 次；MIN 讓分 16 勝 8 負 (67%)；大分 9 次、小分 15 次。\n近 3 次交手 PHX 2 勝 1 負，平均分差 -2.7（最近一次 2026-03-17：負 104-116）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-27）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **命中率**：PHX 命中率 45.3%，對手 43.2%（聯盟平均 45.8%；PHX 第 18、MIN 第 27／30 隊）。\nMIN 能反擊的地方：\n• **板凳得分**：MIN 這項較好，40.9 對 PHX 的 25.6（聯盟平均 35.3；PHX 第 25、MIN 第 9／30 隊）。\n• **禁區得分**：MIN 這項較好，50.2 對 PHX 的 39.4（聯盟平均 47.4；PHX 第 27、MIN 第 9／30 隊）。\n• **籃板**：MIN 這項較好，45.4 對 PHX 的 41.6（聯盟平均 41.9；PHX 第 18、MIN 第 4／30 隊）。\n穩定度：這段期間 PHX 單場分差的標準差是 ±18.7 分，MIN 是 ±19.2 分；PHX 的表現較穩。\n## 賽程與休息\nPHX 休一天；MIN 休一天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 220.5\n節奏觀察：本季兩隊進攻合計 226.6 分，防守合計失 223.1 分；近況合計每場出手 68 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 222.7，盤口 220.5，高於盤口 2.2 分。以總分相對盤口 ±18.1 分的分佈換算，大分機率 55%；公布信心 56%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 70% 以上的場次 62 勝 98 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：MIN 在板凳得分上的優勢（40.9 對 25.6）是翻掉這份判讀最直接的路徑；PHX 單場分差起伏 ±18.7 分，單場優勢並不牢靠；PHX 正吞 2 連敗，模型看不到更衣室氣氛。",
+      "predicted_margin": 2.63,
       "predicted_total": 222.75,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.564885",
+      "created_at": "2026-12-11T19:30:13.616596",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -149021,19 +149021,19 @@
           }
         ],
         "projection": {
-          "model_margin": 3.9,
+          "model_margin": 2.6,
           "raw_margin": 3.9,
-          "market_margin": 0.0,
-          "edge": 3.9,
+          "market_margin": -2.5,
+          "edge": 5.1,
           "pred_total": 222.7,
-          "total_line": 225.0,
-          "total_edge": -2.3,
-          "total_is_default": true
+          "total_line": 220.5,
+          "total_edge": 2.2,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.612,
-          "win_model": 0.612,
-          "win_market": null,
+          "cover": 0.645,
+          "win_model": 0.576,
+          "win_market": 0.428,
           "total": 0.55,
           "sigma_spread": 13.8,
           "sigma_total": 18.1,
@@ -149060,11 +149060,11 @@
             182
           ],
           "spread_at_conf": [
-            82,
-            116
+            62,
+            98
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 382,
@@ -149076,8 +149076,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 2.5,
+        "vegas_total": 220.5,
         "home_team": {
           "code": "PHX",
           "full_name": "Phoenix Suns",
@@ -149113,7 +149113,7 @@
       "predicted_total": 220.86,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.643523",
+      "created_at": "2026-12-11T19:30:13.689177",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -149437,7 +149437,7 @@
             180
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 384,
@@ -149473,20 +149473,20 @@
       "id": 363,
       "match_id": 378,
       "recommended_team_id": 4,
-      "confidence_score": 95.0,
-      "spread_logic": "AI projects CHA to win by 11.3 pts",
-      "spread_logic_zh": "AI 預測 CHA 贏 11.3 分",
-      "line_info": "0.0",
+      "confidence_score": 90.0,
+      "spread_logic": "AI projects CHA to win by 8.7 pts",
+      "spread_logic_zh": "AI 預測 CHA 贏 8.7 分",
+      "line_info": "-1.5",
       "ou_pick": "OVER",
-      "ou_line": 225.0,
-      "ou_confidence": 65.0,
-      "analysis_content": "## The Call\nCHA on the road is the side.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has CHA by 11.3, a 79% win probability.\nConfidence is high at 95%.\n## Season So Far\nCHA is 5-19 (4-8 home, 1-11 away), scoring 102.1 (30th of 30) and allowing 111.2 (11th of 30) for a -9.1 margin (28th of 30), currently on a L3 run. Last out: L 99-105 at BOS, L 111-117 at TOR, L 103-114 vs NY.\nWSH is 9-16, scoring 109.8 (27th of 30) and allowing 115.5 (22nd of 30) for a -5.8 margin (26th of 30), on a W2 run. Last out: L 121-125 at MIA, W 115-112 at NY, W 106-105 vs IND.\nAgainst the number: CHA 7-14 against the spread (33%); 11 over / 10 under; WSH 11-12 against the spread (48%); 9 over / 14 under.\nHead to head, CHA is 3-0 in the last 3 meetings with an average margin of +12.7 (most recent 2026-02-22: W 129-112).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-17), CHA's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — CHA gives up 109.7 to 131.8 (league avg 115.8; CHA 8th vs WSH 28th of 30).\n• **Net margin** — CHA outscores opponents by +2.6 per game against -18.1 (league avg -4.7; CHA 5th vs WSH 29th of 30).\n• **FT%** — CHA converts 85.5% at the line to 77.4% (league avg 77.5%; CHA 1st vs WSH 16th of 30).\n• **Rebounds** — CHA pulls 44.0 rebounds to 38.2 (league avg 41.9; CHA 10th vs WSH 27th of 30).\nWhere WSH pushes back:\n• **Bench points** — WSH holds the better number, 45.7 to CHA's 34.7 (league avg 35.3; CHA 17th vs WSH 4th of 30).\n• **Paint points** — WSH holds the better number, 51.4 to CHA's 43.4 (league avg 47.4; CHA 21st vs WSH 8th of 30).\n• **FG%** — WSH holds the better number, 46.8% to CHA's 44.4% (league avg 45.8%; CHA 23rd vs WSH 12th of 30).\nConsistency check: CHA's game margins over this stretch vary by ±19.4 points (one standard deviation) against ±9.4 for WSH; the more volatile side is CHA.\n## Schedule & Rest\nCHA has one day off; WSH has one day off.\nWSH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 211.8 points and the two defences concede 226.7; on record they attempt 83 threes between them (league pair average 73) with 25 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 230.1 total points against a line of 225.0, 5.1 points above the number. With totals spreading ±18.1 points around the line, that is a 61% probability of the over; published confidence is 65%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 95%+ confidence they are 12-14; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: WSH's edge in Bench points (45.7 vs 34.7) is the cleanest path to an upset of this read; CHA's results swing ±19.4 points game to game, so any single-game edge is fragile; CHA is on a L3 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n結論落在客場作戰的 CHA。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 CHA 贏 11.3 分，勝率 79%。\n信心高（95%）。\n## 本季至今\nCHA 戰績 5-19（主 4-8、客 1-11），場均得 102.1（30 隊中第 30）、失 111.2（30 隊中第 11），淨勝 -9.1（30 隊中第 28），目前 L3。近況：客場負 BOS 99-105、客場負 TOR 111-117、主場負 NY 103-114。\nWSH 戰績 9-16，場均得 109.8（30 隊中第 27）、失 115.5（30 隊中第 22），淨勝 -5.8（30 隊中第 26），目前 W2。近況：客場負 MIA 121-125、客場勝 NY 115-112、主場勝 IND 106-105。\n對盤口表現：CHA 讓分 7 勝 14 負 (33%)；大分 11 次、小分 10 次；WSH 讓分 11 勝 12 負 (48%)；大分 9 次、小分 14 次。\n近 3 次交手 CHA 3 勝 0 負，平均分差 +12.7（最近一次 2026-02-22：勝 129-112）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-17）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：CHA 場均失 109.7 分，對手 131.8（聯盟平均 115.8；CHA 第 8、WSH 第 28／30 隊）。\n• **淨勝分**：CHA 場均淨勝 +2.6 分，對手 -18.1（聯盟平均 -4.7；CHA 第 5、WSH 第 29／30 隊）。\n• **罰球命中率**：CHA 罰球 85.5%，對手 77.4%（聯盟平均 77.5%；CHA 第 1、WSH 第 16／30 隊）。\n• **籃板**：CHA 場均 44.0 籃板，對手 38.2（聯盟平均 41.9；CHA 第 10、WSH 第 27／30 隊）。\nWSH 能反擊的地方：\n• **板凳得分**：WSH 這項較好，45.7 對 CHA 的 34.7（聯盟平均 35.3；CHA 第 17、WSH 第 4／30 隊）。\n• **禁區得分**：WSH 這項較好，51.4 對 CHA 的 43.4（聯盟平均 47.4；CHA 第 21、WSH 第 8／30 隊）。\n• **命中率**：WSH 這項較好，46.8% 對 CHA 的 44.4%（聯盟平均 45.8%；CHA 第 23、WSH 第 12／30 隊）。\n穩定度：這段期間 CHA 單場分差的標準差是 ±19.4 分，WSH 是 ±9.4 分；CHA 的表現起伏較大。\n## 賽程與休息\nCHA 休一天；WSH 休一天。\nWSH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 211.8 分，防守合計失 226.7 分；近況合計每場出手 83 記三分（聯盟兩隊平均 73）、快攻 25 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 230.1，盤口 225.0，高於盤口 5.1 分。以總分相對盤口 ±18.1 分的分佈換算，大分機率 61%；公布信心 65%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 95% 以上的場次 12 勝 14 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：WSH 在板凳得分上的優勢（45.7 對 34.7）是翻掉這份判讀最直接的路徑；CHA 單場分差起伏 ±19.4 分，單場優勢並不牢靠；CHA 正吞 3 連敗，模型看不到更衣室氣氛。",
-      "predicted_margin": 11.28,
+      "ou_line": 215.5,
+      "ou_confidence": 90.0,
+      "analysis_content": "## The Call\nCHA on the road is the side.\nThe market has CHA at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is +8.7 for CHA (74% to win), a gap of 10.2 points in favour of the cover.\nConverted with measured from 341 games this season, a 10.2-point edge is a 77% chance of covering; break-even at standard -110 pricing is 52.4%.\nBefore blending toward the market the raw model number was +11.3; we pull it 20% toward the line to respect price discovery.\nConfidence is high at 90%.\n## Season So Far\nCHA is 5-19 (4-8 home, 1-11 away), scoring 102.1 (30th of 30) and allowing 111.2 (11th of 30) for a -9.1 margin (28th of 30), currently on a L3 run. Last out: L 99-105 at BOS, L 111-117 at TOR, L 103-114 vs NY.\nWSH is 9-16, scoring 109.8 (27th of 30) and allowing 115.5 (22nd of 30) for a -5.8 margin (26th of 30), on a W2 run. Last out: L 121-125 at MIA, W 115-112 at NY, W 106-105 vs IND.\nAgainst the number: CHA 7-14 against the spread (33%); 11 over / 10 under; WSH 11-12 against the spread (48%); 9 over / 14 under.\nHead to head, CHA is 3-0 in the last 3 meetings with an average margin of +12.7 (most recent 2026-02-22: W 129-112).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-17), CHA's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — CHA gives up 109.7 to 131.8 (league avg 115.8; CHA 8th vs WSH 28th of 30).\n• **Net margin** — CHA outscores opponents by +2.6 per game against -18.1 (league avg -4.7; CHA 5th vs WSH 29th of 30).\n• **FT%** — CHA converts 85.5% at the line to 77.4% (league avg 77.5%; CHA 1st vs WSH 16th of 30).\n• **Rebounds** — CHA pulls 44.0 rebounds to 38.2 (league avg 41.9; CHA 10th vs WSH 27th of 30).\nWhere WSH pushes back:\n• **Bench points** — WSH holds the better number, 45.7 to CHA's 34.7 (league avg 35.3; CHA 17th vs WSH 4th of 30).\n• **Paint points** — WSH holds the better number, 51.4 to CHA's 43.4 (league avg 47.4; CHA 21st vs WSH 8th of 30).\n• **FG%** — WSH holds the better number, 46.8% to CHA's 44.4% (league avg 45.8%; CHA 23rd vs WSH 12th of 30).\nConsistency check: CHA's game margins over this stretch vary by ±19.4 points (one standard deviation) against ±9.4 for WSH; the more volatile side is CHA.\n## Schedule & Rest\nCHA has one day off; WSH has one day off.\nWSH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 215.5\nTempo check: this season the two offences combine for 211.8 points and the two defences concede 226.7; on record they attempt 83 threes between them (league pair average 73) with 25 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 230.1 total points against a line of 215.5, 14.6 points above the number. With totals spreading ±18.1 points around the line, that is a 79% probability of the over; published confidence is 90%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 90%+ confidence they are 16-23; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: WSH's edge in Bench points (45.7 vs 34.7) is the cleanest path to an upset of this read; CHA's results swing ±19.4 points game to game, so any single-game edge is fragile; CHA is on a L3 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n結論落在客場作戰的 CHA。\n市場開 CHA +1.5，等於預期輸 1.5 分、勝率 46%；模型估 CHA +8.7（勝率 74%），與盤口差 10.2 分，有利於過盤。\n以本季 341 場實際結果量得換算，10.2 分的優勢等於 77% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +11.3；我們固定把它往盤口拉 20%，尊重市場定價。\n信心高（90%）。\n## 本季至今\nCHA 戰績 5-19（主 4-8、客 1-11），場均得 102.1（30 隊中第 30）、失 111.2（30 隊中第 11），淨勝 -9.1（30 隊中第 28），目前 L3。近況：客場負 BOS 99-105、客場負 TOR 111-117、主場負 NY 103-114。\nWSH 戰績 9-16，場均得 109.8（30 隊中第 27）、失 115.5（30 隊中第 22），淨勝 -5.8（30 隊中第 26），目前 W2。近況：客場負 MIA 121-125、客場勝 NY 115-112、主場勝 IND 106-105。\n對盤口表現：CHA 讓分 7 勝 14 負 (33%)；大分 11 次、小分 10 次；WSH 讓分 11 勝 12 負 (48%)；大分 9 次、小分 14 次。\n近 3 次交手 CHA 3 勝 0 負，平均分差 +12.7（最近一次 2026-02-22：勝 129-112）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-17）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：CHA 場均失 109.7 分，對手 131.8（聯盟平均 115.8；CHA 第 8、WSH 第 28／30 隊）。\n• **淨勝分**：CHA 場均淨勝 +2.6 分，對手 -18.1（聯盟平均 -4.7；CHA 第 5、WSH 第 29／30 隊）。\n• **罰球命中率**：CHA 罰球 85.5%，對手 77.4%（聯盟平均 77.5%；CHA 第 1、WSH 第 16／30 隊）。\n• **籃板**：CHA 場均 44.0 籃板，對手 38.2（聯盟平均 41.9；CHA 第 10、WSH 第 27／30 隊）。\nWSH 能反擊的地方：\n• **板凳得分**：WSH 這項較好，45.7 對 CHA 的 34.7（聯盟平均 35.3；CHA 第 17、WSH 第 4／30 隊）。\n• **禁區得分**：WSH 這項較好，51.4 對 CHA 的 43.4（聯盟平均 47.4；CHA 第 21、WSH 第 8／30 隊）。\n• **命中率**：WSH 這項較好，46.8% 對 CHA 的 44.4%（聯盟平均 45.8%；CHA 第 23、WSH 第 12／30 隊）。\n穩定度：這段期間 CHA 單場分差的標準差是 ±19.4 分，WSH 是 ±9.4 分；CHA 的表現起伏較大。\n## 賽程與休息\nCHA 休一天；WSH 休一天。\nWSH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 215.5\n節奏觀察：本季兩隊進攻合計 211.8 分，防守合計失 226.7 分；近況合計每場出手 83 記三分（聯盟兩隊平均 73）、快攻 25 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 230.1，盤口 215.5，高於盤口 14.6 分。以總分相對盤口 ±18.1 分的分佈換算，大分機率 79%；公布信心 90%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 90% 以上的場次 16 勝 23 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：WSH 在板凳得分上的優勢（45.7 對 34.7）是翻掉這份判讀最直接的路徑；CHA 單場分差起伏 ±19.4 分，單場優勢並不牢靠；CHA 正吞 3 連敗，模型看不到更衣室氣氛。",
+      "predicted_margin": 8.73,
       "predicted_total": 230.09,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.721132",
+      "created_at": "2026-12-11T19:30:13.757333",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -149767,20 +149767,20 @@
           }
         ],
         "projection": {
-          "model_margin": 11.3,
+          "model_margin": 8.7,
           "raw_margin": 11.3,
-          "market_margin": 0.0,
-          "edge": 11.3,
+          "market_margin": -1.5,
+          "edge": 10.2,
           "pred_total": 230.1,
-          "total_line": 225.0,
-          "total_edge": 5.1,
-          "total_is_default": true
+          "total_line": 215.5,
+          "total_edge": 14.6,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.794,
-          "win_model": 0.794,
-          "win_market": null,
-          "total": 0.611,
+          "cover": 0.771,
+          "win_model": 0.737,
+          "win_market": 0.457,
+          "total": 0.79,
           "sigma_spread": 13.8,
           "sigma_total": 18.1,
           "sigma_measured": true
@@ -149806,11 +149806,11 @@
             182
           ],
           "spread_at_conf": [
-            12,
-            14
+            16,
+            23
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 378,
@@ -149822,8 +149822,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -1.5,
+        "vegas_total": 215.5,
         "home_team": {
           "code": "WSH",
           "full_name": "Washington Wizards",
@@ -149859,7 +149859,7 @@
       "predicted_total": 244.73,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:00:15.905679",
+      "created_at": "2026-12-11T19:30:13.828118",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -150183,7 +150183,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-11T19:00:15"
+        "generated_at": "2026-12-11T19:30:13"
       },
       "matches": {
         "id": 383,
