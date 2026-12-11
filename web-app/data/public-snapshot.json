@@ -14751,8 +14751,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 6.5,
+      "vegas_total": 231.5,
       "home_team": {
         "code": "UTAH",
         "full_name": "Utah Jazz",
@@ -14776,8 +14776,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -1.5,
+      "vegas_total": 225.5,
       "home_team": {
         "code": "POR",
         "full_name": "Portland Trail Blazers",
@@ -147248,7 +147248,7 @@
       "predicted_total": 225.71,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.325826",
+      "created_at": "2026-12-11T20:00:13.981941",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -147572,7 +147572,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:13"
       },
       "matches": {
         "id": 380,
@@ -147621,7 +147621,7 @@
       "predicted_total": 231.34,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.397580",
+      "created_at": "2026-12-11T20:00:14.043191",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -147945,7 +147945,7 @@
             30
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 377,
@@ -147994,7 +147994,7 @@
       "predicted_total": 231.47,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.472205",
+      "created_at": "2026-12-11T20:00:14.108330",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -148318,7 +148318,7 @@
             103
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 381,
@@ -148367,7 +148367,7 @@
       "predicted_total": 218.69,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.547236",
+      "created_at": "2026-12-11T20:00:14.173293",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -148691,7 +148691,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 379,
@@ -148740,7 +148740,7 @@
       "predicted_total": 222.75,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.616596",
+      "created_at": "2026-12-11T20:00:14.239705",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -149064,7 +149064,7 @@
             98
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 382,
@@ -149099,24 +149099,24 @@
     {
       "id": 362,
       "match_id": 384,
-      "recommended_team_id": 22,
-      "confidence_score": 53.0,
-      "spread_logic": "AI projects POR to win by 0.8 pts",
-      "spread_logic_zh": "AI 預測 POR 贏 0.8 分",
-      "line_info": "0.0",
+      "recommended_team_id": 1,
+      "confidence_score": 52.0,
+      "spread_logic": "AI projects ATL to lose by 1.0 pts",
+      "spread_logic_zh": "AI 預測 ATL 輸 1.0 分",
+      "line_info": "-1.5",
       "ou_pick": "UNDER",
-      "ou_line": 225.0,
-      "ou_confidence": 62.0,
-      "analysis_content": "## The Call\nWe land on POR at home.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has POR by 0.8, a 52% win probability.\nConfidence is modest at 53%.\n## Season So Far\nPOR is 15-10 (7-4 home, 8-6 away), scoring 114.1 (12th of 30) and allowing 110.8 (9th of 30) for a +3.3 margin (10th of 30), currently on a L2 run. Last out: W 118-109 vs UTAH, L 88-102 vs MEM, L 95-129 at DAL.\nATL is 15-9, scoring 115.0 (7th of 30) and allowing 111.5 (12th of 30) for a +3.5 margin (8th of 30), on a L1 run. Last out: L 119-127 vs IND, W 107-98 vs PHI, L 97-111 vs BOS.\nAgainst the number: POR 11-12 against the spread (48%); 9 over / 14 under; ATL 9-13 against the spread (41%); 9 over / 13 under.\nHead to head, POR is 2-1 in the last 3 meetings with an average margin of -1.3 (most recent 2026-03-01: L 101-135).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-28), POR's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Points off turnovers** — POR turns mistakes into 20.3 points to 14.8 (league avg 17.5; POR 5th vs ATL 26th of 30).\n• **Net margin** — POR outscores opponents by -4.3 per game against -11.8 (league avg -4.7; POR 14th vs ATL 26th of 30).\n• **FT%** — POR converts 75.9% at the line to 71.0% (league avg 77.5%; POR 21st vs ATL 29th of 30).\n• **Points allowed** — POR gives up 112.8 to 118.2 (league avg 115.8; POR 13th vs ATL 20th of 30).\nWhere ATL pushes back:\n• **FG%** — ATL holds the better number, 44.5% to POR's 43.1% (league avg 45.8%; POR 28th vs ATL 21st of 30).\nConsistency check: POR's game margins over this stretch vary by ±12.7 points (one standard deviation) against ±19.1 for ATL; the steadier side is POR.\n## Schedule & Rest\nPOR has one day off; ATL comes in with 3 days of rest.\nThe rest edge belongs to ATL.\nPOR has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: UNDER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 229.2 points and the two defences concede 222.4; on record they attempt 80 threes between them (league pair average 73) with 26 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 220.9 total points against a line of 225.0, 4.1 points below the number. With totals spreading ±18.1 points around the line, that is a 59% probability of the under; published confidence is 62%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 53%+ confidence they are 141-180; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: ATL's edge in FG% (44.5% vs 43.1%) is the cleanest path to an upset of this read; POR is on a L2 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n數字指向 POR（主場）。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 POR 贏 0.8 分，勝率 52%。\n信心偏低（53%）。\n## 本季至今\nPOR 戰績 15-10（主 7-4、客 8-6），場均得 114.1（30 隊中第 12）、失 110.8（30 隊中第 9），淨勝 +3.3（30 隊中第 10），目前 L2。近況：主場勝 UTAH 118-109、主場負 MEM 88-102、客場負 DAL 95-129。\nATL 戰績 15-9，場均得 115.0（30 隊中第 7）、失 111.5（30 隊中第 12），淨勝 +3.5（30 隊中第 8），目前 L1。近況：主場負 IND 119-127、主場勝 PHI 107-98、主場負 BOS 97-111。\n對盤口表現：POR 讓分 11 勝 12 負 (48%)；大分 9 次、小分 14 次；ATL 讓分 9 勝 13 負 (41%)；大分 9 次、小分 13 次。\n近 3 次交手 POR 2 勝 1 負，平均分差 -1.3（最近一次 2026-03-01：負 101-135）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-28），POR 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失誤轉換得分**：POR 失誤轉換得 20.3 分，對手 14.8（聯盟平均 17.5；POR 第 5、ATL 第 26／30 隊）。\n• **淨勝分**：POR 場均淨勝 -4.3 分，對手 -11.8（聯盟平均 -4.7；POR 第 14、ATL 第 26／30 隊）。\n• **罰球命中率**：POR 罰球 75.9%，對手 71.0%（聯盟平均 77.5%；POR 第 21、ATL 第 29／30 隊）。\n• **失分**：POR 場均失 112.8 分，對手 118.2（聯盟平均 115.8；POR 第 13、ATL 第 20／30 隊）。\nATL 能反擊的地方：\n• **命中率**：ATL 這項較好，44.5% 對 POR 的 43.1%（聯盟平均 45.8%；POR 第 28、ATL 第 21／30 隊）。\n穩定度：這段期間 POR 單場分差的標準差是 ±12.7 分，ATL 是 ±19.1 分；POR 的表現較穩。\n## 賽程與休息\nPOR 休一天；ATL 休了 3 天。\n體能上 ATL 較佔便宜。\nPOR 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：小分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 229.2 分，防守合計失 222.4 分；近況合計每場出手 80 記三分（聯盟兩隊平均 73）、快攻 26 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 220.9，盤口 225.0，低於盤口 4.1 分。以總分相對盤口 ±18.1 分的分佈換算，小分機率 59%；公布信心 62%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 53% 以上的場次 141 勝 180 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：ATL 在命中率上的優勢（44.5% 對 43.1%）是翻掉這份判讀最直接的路徑；POR 正吞 2 連敗，模型看不到更衣室氣氛。",
-      "predicted_margin": 0.83,
+      "ou_line": 225.5,
+      "ou_confidence": 63.0,
+      "analysis_content": "## The Call\nThe number says ATL, on the road.\nThe market has ATL at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is -1.0 for ATL (47% to win), a gap of 0.5 points in favour of the cover.\nConverted with measured from 341 games this season, a 0.5-point edge is a 52% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nATL is 15-9 (6-5 home, 9-4 away), scoring 115.0 (7th of 30) and allowing 111.5 (12th of 30) for a +3.5 margin (8th of 30), currently on a L1 run. Last out: L 119-127 vs IND, W 107-98 vs PHI, L 97-111 vs BOS.\nPOR is 15-10, scoring 114.1 (12th of 30) and allowing 110.8 (9th of 30) for a +3.3 margin (10th of 30), on a L2 run. Last out: W 118-109 vs UTAH, L 88-102 vs MEM, L 95-129 at DAL.\nAgainst the number: ATL 9-13 against the spread (41%); 9 over / 13 under; POR 11-12 against the spread (48%); 9 over / 14 under.\nHead to head, ATL is 1-2 in the last 3 meetings with an average margin of +1.3 (most recent 2026-03-01: W 135-101).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-30) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **FG%** — ATL shoots 44.5% from the floor to 43.1% (league avg 45.8%; ATL 21st vs POR 28th of 30).\nWhere POR pushes back:\n• **Points off turnovers** — POR holds the better number, 20.3 to ATL's 14.8 (league avg 17.5; ATL 26th vs POR 5th of 30).\n• **Net margin** — POR holds the better number, -4.3 to ATL's -11.8 (league avg -4.7; ATL 26th vs POR 14th of 30).\n• **FT%** — POR holds the better number, 75.9% to ATL's 71.0% (league avg 77.5%; ATL 29th vs POR 21st of 30).\nConsistency check: ATL's game margins over this stretch vary by ±19.1 points (one standard deviation) against ±12.7 for POR; the more volatile side is ATL.\n## Schedule & Rest\nATL comes in with 3 days of rest; POR has one day off.\nThe rest edge belongs to ATL.\nPOR has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 225.5\nTempo check: this season the two offences combine for 229.2 points and the two defences concede 222.4; on record they attempt 80 threes between them (league pair average 73) with 26 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 220.9 total points against a line of 225.5, 4.6 points below the number. With totals spreading ±18.1 points around the line, that is a 60% probability of the under; published confidence is 63%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 52%+ confidence they are 147-182; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.5 points (52% cover probability), inside normal line noise; POR's edge in Points off turnovers (20.3 vs 14.8) is the cleanest path to an upset of this read; ATL's results swing ±19.1 points game to game, so any single-game edge is fragile.",
+      "analysis_content_zh": "## 結論\n結論落在客場作戰的 ATL。\n市場開 ATL +1.5，等於預期輸 1.5 分、勝率 46%；模型估 ATL -1.0（勝率 47%），與盤口差 0.5 分，有利於過盤。\n以本季 341 場實際結果量得換算，0.5 分的優勢等於 52% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nATL 戰績 15-9（主 6-5、客 9-4），場均得 115.0（30 隊中第 7）、失 111.5（30 隊中第 12），淨勝 +3.5（30 隊中第 8），目前 L1。近況：主場負 IND 119-127、主場勝 PHI 107-98、主場負 BOS 97-111。\nPOR 戰績 15-10，場均得 114.1（30 隊中第 12）、失 110.8（30 隊中第 9），淨勝 +3.3（30 隊中第 10），目前 L2。近況：主場勝 UTAH 118-109、主場負 MEM 88-102、客場負 DAL 95-129。\n對盤口表現：ATL 讓分 9 勝 13 負 (41%)；大分 9 次、小分 13 次；POR 讓分 11 勝 12 負 (48%)；大分 9 次、小分 14 次。\n近 3 次交手 ATL 1 勝 2 負，平均分差 +1.3（最近一次 2026-03-01：勝 135-101）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-04-30）裡，ATL 和 POR 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **命中率**：ATL 命中率 44.5%，對手 43.1%（聯盟平均 45.8%；ATL 第 21、POR 第 28／30 隊）。\nPOR 能反擊的地方：\n• **失誤轉換得分**：POR 這項較好，20.3 對 ATL 的 14.8（聯盟平均 17.5；ATL 第 26、POR 第 5／30 隊）。\n• **淨勝分**：POR 這項較好，-4.3 對 ATL 的 -11.8（聯盟平均 -4.7；ATL 第 26、POR 第 14／30 隊）。\n• **罰球命中率**：POR 這項較好，75.9% 對 ATL 的 71.0%（聯盟平均 77.5%；ATL 第 29、POR 第 21／30 隊）。\n穩定度：這段期間 ATL 單場分差的標準差是 ±19.1 分，POR 是 ±12.7 分；ATL 的表現起伏較大。\n## 賽程與休息\nATL 休了 3 天；POR 休一天。\n體能上 ATL 較佔便宜。\nPOR 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 225.5\n節奏觀察：本季兩隊進攻合計 229.2 分，防守合計失 222.4 分；近況合計每場出手 80 記三分（聯盟兩隊平均 73）、快攻 26 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 220.9，盤口 225.5，低於盤口 4.6 分。以總分相對盤口 ±18.1 分的分佈換算，小分機率 60%；公布信心 63%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 52% 以上的場次 147 勝 182 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：優勢只有 0.5 分（過盤機率 52%），落在盤口正常波動範圍內；POR 在失誤轉換得分上的優勢（20.3 對 14.8）是翻掉這份判讀最直接的路徑；ATL 單場分差起伏 ±19.1 分，單場優勢並不牢靠。",
+      "predicted_margin": -0.96,
       "predicted_total": 220.86,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.689177",
+      "created_at": "2026-12-11T20:00:14.311596",
       "analysis_facts": {
         "profile_games": 10,
-        "profile_through": "2026-04-28",
+        "profile_through": "2026-04-30",
         "league_teams": 30,
         "season_teams": 30,
         "rows": [
@@ -149124,11 +149124,11 @@
             "key": "ppg",
             "en": "Points",
             "zh": "得分",
-            "rec": 108.5,
-            "opp": 106.4,
+            "rec": 106.4,
+            "opp": 108.5,
             "avg": 111.1,
-            "rec_rank": 20,
-            "opp_rank": 24,
+            "rec_rank": 24,
+            "opp_rank": 20,
             "unit": "",
             "better": "high"
           },
@@ -149136,11 +149136,11 @@
             "key": "papg",
             "en": "Points allowed",
             "zh": "失分",
-            "rec": 112.8,
-            "opp": 118.2,
+            "rec": 118.2,
+            "opp": 112.8,
             "avg": 115.8,
-            "rec_rank": 13,
-            "opp_rank": 20,
+            "rec_rank": 20,
+            "opp_rank": 13,
             "unit": "",
             "better": "low"
           },
@@ -149148,11 +149148,11 @@
             "key": "net",
             "en": "Net margin",
             "zh": "淨勝分",
-            "rec": -4.3,
-            "opp": -11.8,
+            "rec": -11.8,
+            "opp": -4.3,
             "avg": -4.7,
-            "rec_rank": 14,
-            "opp_rank": 26,
+            "rec_rank": 26,
+            "opp_rank": 14,
             "unit": "",
             "better": "high"
           },
@@ -149160,11 +149160,11 @@
             "key": "fg",
             "en": "FG%",
             "zh": "命中率",
-            "rec": 43.1,
-            "opp": 44.5,
+            "rec": 44.5,
+            "opp": 43.1,
             "avg": 45.8,
-            "rec_rank": 28,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 28,
             "unit": "%",
             "better": "high"
           },
@@ -149172,11 +149172,11 @@
             "key": "tp",
             "en": "3P%",
             "zh": "三分命中率",
-            "rec": 33.5,
-            "opp": 33.7,
+            "rec": 33.7,
+            "opp": 33.5,
             "avg": 34.9,
-            "rec_rank": 22,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 22,
             "unit": "%",
             "better": "high"
           },
@@ -149184,11 +149184,11 @@
             "key": "tpa",
             "en": "3PA",
             "zh": "三分出手",
-            "rec": 41.3,
-            "opp": 38.2,
+            "rec": 38.2,
+            "opp": 41.3,
             "avg": 36.4,
-            "rec_rank": 5,
-            "opp_rank": 9,
+            "rec_rank": 9,
+            "opp_rank": 5,
             "unit": "",
             "better": null
           },
@@ -149196,11 +149196,11 @@
             "key": "ft",
             "en": "FT%",
             "zh": "罰球命中率",
-            "rec": 75.9,
-            "opp": 71.0,
+            "rec": 71.0,
+            "opp": 75.9,
             "avg": 77.5,
-            "rec_rank": 21,
-            "opp_rank": 29,
+            "rec_rank": 29,
+            "opp_rank": 21,
             "unit": "%",
             "better": "high"
           },
@@ -149208,11 +149208,11 @@
             "key": "reb",
             "en": "Rebounds",
             "zh": "籃板",
-            "rec": 41.9,
-            "opp": 40.4,
+            "rec": 40.4,
+            "opp": 41.9,
             "avg": 41.9,
-            "rec_rank": 17,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 17,
             "unit": "",
             "better": "high"
           },
@@ -149220,11 +149220,11 @@
             "key": "oreb",
             "en": "Off. rebounds",
             "zh": "進攻籃板",
-            "rec": 12.7,
-            "opp": 11.1,
+            "rec": 11.1,
+            "opp": 12.7,
             "avg": 11.1,
-            "rec_rank": 5,
-            "opp_rank": 14,
+            "rec_rank": 14,
+            "opp_rank": 5,
             "unit": "",
             "better": "high"
           },
@@ -149232,11 +149232,11 @@
             "key": "ast",
             "en": "Assists",
             "zh": "助攻",
-            "rec": 24.0,
-            "opp": 23.7,
+            "rec": 23.7,
+            "opp": 24.0,
             "avg": 25.0,
-            "rec_rank": 19,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 19,
             "unit": "",
             "better": "high"
           },
@@ -149244,11 +149244,11 @@
             "key": "tov",
             "en": "Turnovers",
             "zh": "失誤",
-            "rec": 13.3,
-            "opp": 13.8,
+            "rec": 13.8,
+            "opp": 13.3,
             "avg": 13.6,
-            "rec_rank": 14,
-            "opp_rank": 18,
+            "rec_rank": 18,
+            "opp_rank": 14,
             "unit": "",
             "better": "low"
           },
@@ -149256,11 +149256,11 @@
             "key": "paint",
             "en": "Paint points",
             "zh": "禁區得分",
-            "rec": 43.2,
-            "opp": 45.2,
+            "rec": 45.2,
+            "opp": 43.2,
             "avg": 47.4,
-            "rec_rank": 22,
-            "opp_rank": 17,
+            "rec_rank": 17,
+            "opp_rank": 22,
             "unit": "",
             "better": "high"
           },
@@ -149268,11 +149268,11 @@
             "key": "fb",
             "en": "Fast-break points",
             "zh": "快攻得分",
-            "rec": 14.5,
-            "opp": 11.8,
+            "rec": 11.8,
+            "opp": 14.5,
             "avg": 14.2,
-            "rec_rank": 13,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 13,
             "unit": "",
             "better": "high"
           },
@@ -149280,11 +149280,11 @@
             "key": "pot",
             "en": "Points off turnovers",
             "zh": "失誤轉換得分",
-            "rec": 20.3,
-            "opp": 14.8,
+            "rec": 14.8,
+            "opp": 20.3,
             "avg": 17.5,
-            "rec_rank": 5,
-            "opp_rank": 26,
+            "rec_rank": 26,
+            "opp_rank": 5,
             "unit": "",
             "better": "high"
           },
@@ -149292,50 +149292,17 @@
             "key": "bench",
             "en": "Bench points",
             "zh": "板凳得分",
-            "rec": 29.7,
-            "opp": 31.4,
+            "rec": 31.4,
+            "opp": 29.7,
             "avg": 35.3,
-            "rec_rank": 22,
-            "opp_rank": 20,
+            "rec_rank": 20,
+            "opp_rank": 22,
             "unit": "",
             "better": "high"
           }
         ],
         "form": {
           "rec": {
-            "games": 25,
-            "wins": 15,
-            "losses": 10,
-            "home": [
-              7,
-              4
-            ],
-            "away": [
-              8,
-              6
-            ],
-            "ppg": 114.1,
-            "papg": 110.8,
-            "margin": 3.3,
-            "rank": {
-              "ppg": 12,
-              "papg": 9,
-              "margin": 10
-            },
-            "streak": "L2",
-            "ats": [
-              11,
-              12,
-              0
-            ],
-            "ou": [
-              9,
-              14,
-              0
-            ],
-            "rest": 2
-          },
-          "opp": {
             "games": 24,
             "wins": 15,
             "losses": 9,
@@ -149367,47 +149334,80 @@
               0
             ],
             "rest": 4
+          },
+          "opp": {
+            "games": 25,
+            "wins": 15,
+            "losses": 10,
+            "home": [
+              7,
+              4
+            ],
+            "away": [
+              8,
+              6
+            ],
+            "ppg": 114.1,
+            "papg": 110.8,
+            "margin": 3.3,
+            "rank": {
+              "ppg": 12,
+              "papg": 9,
+              "margin": 10
+            },
+            "streak": "L2",
+            "ats": [
+              11,
+              12,
+              0
+            ],
+            "ou": [
+              9,
+              14,
+              0
+            ],
+            "rest": 2
           }
         },
         "volatility": {
-          "rec": 12.7,
-          "opp": 19.1
+          "rec": 19.1,
+          "opp": 12.7
         },
         "h2h": [
           {
             "date": "2025-04-01",
-            "won": true,
-            "for": 127,
-            "against": 113
+            "won": false,
+            "for": 113,
+            "against": 127
           },
           {
             "date": "2026-01-15",
-            "won": true,
-            "for": 117,
-            "against": 101
+            "won": false,
+            "for": 101,
+            "against": 117
           },
           {
             "date": "2026-03-01",
-            "won": false,
-            "for": 101,
-            "against": 135
+            "won": true,
+            "for": 135,
+            "against": 101
           }
         ],
         "projection": {
-          "model_margin": 0.8,
-          "raw_margin": 0.8,
-          "market_margin": 0.0,
-          "edge": 0.8,
+          "model_margin": -1.0,
+          "raw_margin": -0.8,
+          "market_margin": -1.5,
+          "edge": 0.5,
           "pred_total": 220.9,
-          "total_line": 225.0,
-          "total_edge": -4.1,
-          "total_is_default": true
+          "total_line": 225.5,
+          "total_edge": -4.6,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.524,
-          "win_model": 0.524,
-          "win_market": null,
-          "total": 0.591,
+          "cover": 0.516,
+          "win_model": 0.472,
+          "win_market": 0.457,
+          "total": 0.601,
           "sigma_spread": 13.8,
           "sigma_total": 18.1,
           "sigma_measured": true
@@ -149433,11 +149433,11 @@
             182
           ],
           "spread_at_conf": [
-            141,
-            180
+            147,
+            182
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 384,
@@ -149449,8 +149449,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -1.5,
+        "vegas_total": 225.5,
         "home_team": {
           "code": "POR",
           "full_name": "Portland Trail Blazers",
@@ -149465,8 +149465,8 @@
         "away_team_nba_id": 1610612737
       },
       "recommended_team": {
-        "code": "POR",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
+        "code": "ATL",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
       }
     },
     {
@@ -149486,7 +149486,7 @@
       "predicted_total": 230.09,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.757333",
+      "created_at": "2026-12-11T20:00:14.382084",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -149810,7 +149810,7 @@
             23
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 378,
@@ -149845,24 +149845,24 @@
     {
       "id": 364,
       "match_id": 383,
-      "recommended_team_id": 8,
-      "confidence_score": 74.0,
-      "spread_logic": "AI projects DEN to win by 6.1 pts",
-      "spread_logic_zh": "AI 預測 DEN 贏 6.1 分",
-      "line_info": "0.0",
+      "recommended_team_id": 30,
+      "confidence_score": 51.0,
+      "spread_logic": "AI projects UTAH to lose by 6.2 pts",
+      "spread_logic_zh": "AI 預測 UTAH 輸 6.2 分",
+      "line_info": "6.5",
       "ou_pick": "OVER",
-      "ou_line": 225.0,
-      "ou_confidence": 90.0,
-      "analysis_content": "## The Call\nThe number says DEN, on the road.\nNo spread was posted when this ran, so this is a straight call on the winner: the model has DEN by 6.1, a 67% win probability.\nConfidence is moderate at 74%.\n## Season So Far\nDEN is 13-11 (5-4 home, 8-7 away), scoring 114.4 (10th of 30) and allowing 115.7 (23rd of 30) for a -1.2 margin (18th of 30), currently on a L1 run. Last out: L 103-119 at PHI, W 115-102 vs SAC, L 117-142 at GS.\nUTAH is 8-18, scoring 110.2 (24th of 30) and allowing 115.0 (20th of 30) for a -4.7 margin (23rd of 30), on a W2 run. Last out: L 109-118 at POR, W 136-109 vs MIL, W 120-119 at LAL.\nAgainst the number: DEN 8-14 against the spread (36%); 8 over / 14 under; UTAH 12-12 against the spread (50%); 11 over / 13 under.\nHead to head, DEN is 3-0 in the last 3 meetings with an average margin of +7.3 (most recent 2026-04-01: W 130-117).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-04-30), here is where DEN separates from UTAH. League averages and ranks across 30 teams are given for scale.\n• **FT%** — DEN converts 82.7% at the line to 67.5% (league avg 77.5%; DEN 5th vs UTAH 30th of 30).\n• **Points allowed** — DEN gives up 114.8 to 132.8 (league avg 115.8; DEN 16th vs UTAH 30th of 30).\n• **Net margin** — DEN outscores opponents by +2.5 per game against -14.2 (league avg -4.7; DEN 6th vs UTAH 28th of 30).\n• **Turnovers** — DEN commits 12.1 turnovers to 14.2 (league avg 13.6; DEN 6th vs UTAH 21st of 30).\nWhere UTAH pushes back:\n• **Fast-break points** — UTAH holds the better number, 24.9 to DEN's 14.3 (league avg 14.2; DEN 14th vs UTAH 1st of 30).\n• **Paint points** — UTAH holds the better number, 64.0 to DEN's 49.4 (league avg 47.4; DEN 12th vs UTAH 1st of 30).\n• **Assists** — UTAH holds the better number, 31.9 to DEN's 27.3 (league avg 25.0; DEN 4th vs UTAH 2nd of 30).\nConsistency check: DEN's game margins over this stretch vary by ±13.2 points (one standard deviation) against ±22.0 for UTAH; the steadier side is DEN.\n## Schedule & Rest\nDEN has one day off; UTAH has one day off.\nUTAH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161).\n## Total: OVER 225.0\nNo posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only.\nTempo check: this season the two offences combine for 224.6 points and the two defences concede 230.6; on record they attempt 66 threes between them (league pair average 73) with 39 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 244.7 total points against a line of 225.0, 19.7 points above the number. With totals spreading ±18.1 points around the line, that is a 86% probability of the over; published confidence is 90%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 74%+ confidence they are 52-78; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: UTAH's edge in Fast-break points (24.9 vs 14.3) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n本場站 客場的 DEN。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 DEN 贏 6.1 分，勝率 67%。\n信心中等（74%）。\n## 本季至今\nDEN 戰績 13-11（主 5-4、客 8-7），場均得 114.4（30 隊中第 10）、失 115.7（30 隊中第 23），淨勝 -1.2（30 隊中第 18），目前 L1。近況：客場負 PHI 103-119、主場勝 SAC 115-102、客場負 GS 117-142。\nUTAH 戰績 8-18，場均得 110.2（30 隊中第 24）、失 115.0（30 隊中第 20），淨勝 -4.7（30 隊中第 23），目前 W2。近況：客場負 POR 109-118、主場勝 MIL 136-109、客場勝 LAL 120-119。\n對盤口表現：DEN 讓分 8 勝 14 負 (36%)；大分 8 次、小分 14 次；UTAH 讓分 12 勝 12 負 (50%)；大分 11 次、小分 13 次。\n近 3 次交手 DEN 3 勝 0 負，平均分差 +7.3（最近一次 2026-04-01：勝 130-117）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-30），DEN 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **罰球命中率**：DEN 罰球 82.7%，對手 67.5%（聯盟平均 77.5%；DEN 第 5、UTAH 第 30／30 隊）。\n• **失分**：DEN 場均失 114.8 分，對手 132.8（聯盟平均 115.8；DEN 第 16、UTAH 第 30／30 隊）。\n• **淨勝分**：DEN 場均淨勝 +2.5 分，對手 -14.2（聯盟平均 -4.7；DEN 第 6、UTAH 第 28／30 隊）。\n• **失誤**：DEN 失誤 12.1 次，對手 14.2（聯盟平均 13.6；DEN 第 6、UTAH 第 21／30 隊）。\nUTAH 能反擊的地方：\n• **快攻得分**：UTAH 這項較好，24.9 對 DEN 的 14.3（聯盟平均 14.2；DEN 第 14、UTAH 第 1／30 隊）。\n• **禁區得分**：UTAH 這項較好，64.0 對 DEN 的 49.4（聯盟平均 47.4；DEN 第 12、UTAH 第 1／30 隊）。\n• **助攻**：UTAH 這項較好，31.9 對 DEN 的 27.3（聯盟平均 25.0；DEN 第 4、UTAH 第 2／30 隊）。\n穩定度：這段期間 DEN 單場分差的標準差是 ±13.2 分，UTAH 是 ±22.0 分；DEN 的表現較穩。\n## 賽程與休息\nDEN 休一天；UTAH 休一天。\nUTAH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 224.6 分，防守合計失 230.6 分；近況合計每場出手 66 記三分（聯盟兩隊平均 73）、快攻 39 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 244.7，盤口 225.0，高於盤口 19.7 分。以總分相對盤口 ±18.1 分的分佈換算，大分機率 86%；公布信心 90%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 74% 以上的場次 52 勝 78 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：UTAH 在快攻得分上的優勢（24.9 對 14.3）是翻掉這份判讀最直接的路徑。",
-      "predicted_margin": 6.08,
+      "ou_line": 231.5,
+      "ou_confidence": 89.0,
+      "analysis_content": "## The Call\nUTAH at home is the side.\nThe market has UTAH at +6.5, which implies a 6.5-point loss and a 32% win probability. Our projection is -6.2 for UTAH (33% to win), a gap of 0.3 points in favour of the cover.\nConverted with measured from 341 games this season, a 0.3-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nUTAH is 8-18 (3-10 home, 5-8 away), scoring 110.2 (24th of 30) and allowing 115.0 (20th of 30) for a -4.7 margin (23rd of 30), currently on a W2 run. Last out: L 109-118 at POR, W 136-109 vs MIL, W 120-119 at LAL.\nDEN is 13-11, scoring 114.4 (10th of 30) and allowing 115.7 (23rd of 30) for a -1.2 margin (18th of 30), on a L1 run. Last out: L 103-119 at PHI, W 115-102 vs SAC, L 117-142 at GS.\nAgainst the number: UTAH 12-12 against the spread (50%); 11 over / 13 under; DEN 8-14 against the spread (36%); 8 over / 14 under.\nHead to head, UTAH is 0-3 in the last 3 meetings with an average margin of -7.3 (most recent 2026-04-01: L 117-130).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-12) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Fast-break points** — UTAH runs for 24.9 fast-break points to 14.3 (league avg 14.2; UTAH 1st vs DEN 14th of 30).\n• **Paint points** — UTAH produces 64.0 paint points to 49.4 (league avg 47.4; UTAH 1st vs DEN 12th of 30).\n• **Assists** — UTAH records 31.9 assists to 27.3 (league avg 25.0; UTAH 2nd vs DEN 4th of 30).\n• **Off. rebounds** — UTAH grabs 12.4 offensive boards to 9.7 (league avg 11.1; UTAH 7th vs DEN 26th of 30).\nWhere DEN pushes back:\n• **FT%** — DEN holds the better number, 82.7% to UTAH's 67.5% (league avg 77.5%; UTAH 30th vs DEN 5th of 30).\n• **Points allowed** — DEN holds the better number, 114.8 to UTAH's 132.8 (league avg 115.8; UTAH 30th vs DEN 16th of 30).\n• **Net margin** — DEN holds the better number, +2.5 to UTAH's -14.2 (league avg -4.7; UTAH 28th vs DEN 6th of 30).\nConsistency check: UTAH's game margins over this stretch vary by ±22.0 points (one standard deviation) against ±13.2 for DEN; the more volatile side is UTAH.\n## Schedule & Rest\nUTAH has one day off; DEN has one day off.\nUTAH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 231.5\nTempo check: this season the two offences combine for 224.6 points and the two defences concede 230.6; on record they attempt 66 threes between them (league pair average 73) with 39 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 244.7 total points against a line of 231.5, 13.2 points above the number. With totals spreading ±18.1 points around the line, that is a 77% probability of the over; published confidence is 89%.\n## Model Track Record\nThis season, published spread picks are 159-190 (46%); at 51%+ confidence they are 153-189; totals are 173-182 (49%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.3 points (51% cover probability), inside normal line noise; DEN's edge in FT% (82.7% vs 67.5%) is the cleanest path to an upset of this read; UTAH's results swing ±22.0 points game to game, so any single-game edge is fragile.",
+      "analysis_content_zh": "## 結論\n數字指向 UTAH（主場）。\n市場開 UTAH +6.5，等於預期輸 6.5 分、勝率 32%；模型估 UTAH -6.2（勝率 33%），與盤口差 0.3 分，有利於過盤。\n以本季 341 場實際結果量得換算，0.3 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nUTAH 戰績 8-18（主 3-10、客 5-8），場均得 110.2（30 隊中第 24）、失 115.0（30 隊中第 20），淨勝 -4.7（30 隊中第 23），目前 W2。近況：客場負 POR 109-118、主場勝 MIL 136-109、客場勝 LAL 120-119。\nDEN 戰績 13-11，場均得 114.4（30 隊中第 10）、失 115.7（30 隊中第 23），淨勝 -1.2（30 隊中第 18），目前 L1。近況：客場負 PHI 103-119、主場勝 SAC 115-102、客場負 GS 117-142。\n對盤口表現：UTAH 讓分 12 勝 12 負 (50%)；大分 11 次、小分 13 次；DEN 讓分 8 勝 14 負 (36%)；大分 8 次、小分 14 次。\n近 3 次交手 UTAH 0 勝 3 負，平均分差 -7.3（最近一次 2026-04-01：負 117-130）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-12），UTAH 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **快攻得分**：UTAH 快攻 24.9 分，對手 14.3（聯盟平均 14.2；UTAH 第 1、DEN 第 14／30 隊）。\n• **禁區得分**：UTAH 禁區拿 64.0 分，對手 49.4（聯盟平均 47.4；UTAH 第 1、DEN 第 12／30 隊）。\n• **助攻**：UTAH 助攻 31.9 次，對手 27.3（聯盟平均 25.0；UTAH 第 2、DEN 第 4／30 隊）。\n• **進攻籃板**：UTAH 進攻籃板 12.4 個，對手 9.7（聯盟平均 11.1；UTAH 第 7、DEN 第 26／30 隊）。\nDEN 能反擊的地方：\n• **罰球命中率**：DEN 這項較好，82.7% 對 UTAH 的 67.5%（聯盟平均 77.5%；UTAH 第 30、DEN 第 5／30 隊）。\n• **失分**：DEN 這項較好，114.8 對 UTAH 的 132.8（聯盟平均 115.8；UTAH 第 30、DEN 第 16／30 隊）。\n• **淨勝分**：DEN 這項較好，+2.5 對 UTAH 的 -14.2（聯盟平均 -4.7；UTAH 第 28、DEN 第 6／30 隊）。\n穩定度：這段期間 UTAH 單場分差的標準差是 ±22.0 分，DEN 是 ±13.2 分；UTAH 的表現起伏較大。\n## 賽程與休息\nUTAH 休一天；DEN 休一天。\nUTAH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 231.5\n節奏觀察：本季兩隊進攻合計 224.6 分，防守合計失 230.6 分；近況合計每場出手 66 記三分（聯盟兩隊平均 73）、快攻 39 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 244.7，盤口 231.5，高於盤口 13.2 分。以總分相對盤口 ±18.1 分的分佈換算，大分機率 77%；公布信心 89%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 51% 以上的場次 153 勝 189 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：優勢只有 0.3 分（過盤機率 51%），落在盤口正常波動範圍內；DEN 在罰球命中率上的優勢（82.7% 對 67.5%）是翻掉這份判讀最直接的路徑；UTAH 單場分差起伏 ±22.0 分，單場優勢並不牢靠。",
+      "predicted_margin": -6.17,
       "predicted_total": 244.73,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-11T19:30:13.828118",
+      "created_at": "2026-12-11T20:00:14.452213",
       "analysis_facts": {
         "profile_games": 10,
-        "profile_through": "2026-04-30",
+        "profile_through": "2026-04-12",
         "league_teams": 30,
         "season_teams": 30,
         "rows": [
@@ -149870,11 +149870,11 @@
             "key": "ppg",
             "en": "Points",
             "zh": "得分",
-            "rec": 117.3,
-            "opp": 118.6,
+            "rec": 118.6,
+            "opp": 117.3,
             "avg": 111.1,
-            "rec_rank": 4,
-            "opp_rank": 2,
+            "rec_rank": 2,
+            "opp_rank": 4,
             "unit": "",
             "better": "high"
           },
@@ -149882,11 +149882,11 @@
             "key": "papg",
             "en": "Points allowed",
             "zh": "失分",
-            "rec": 114.8,
-            "opp": 132.8,
+            "rec": 132.8,
+            "opp": 114.8,
             "avg": 115.8,
-            "rec_rank": 16,
-            "opp_rank": 30,
+            "rec_rank": 30,
+            "opp_rank": 16,
             "unit": "",
             "better": "low"
           },
@@ -149894,11 +149894,11 @@
             "key": "net",
             "en": "Net margin",
             "zh": "淨勝分",
-            "rec": 2.5,
-            "opp": -14.2,
+            "rec": -14.2,
+            "opp": 2.5,
             "avg": -4.7,
-            "rec_rank": 6,
-            "opp_rank": 28,
+            "rec_rank": 28,
+            "opp_rank": 6,
             "unit": "",
             "better": "high"
           },
@@ -149906,11 +149906,11 @@
             "key": "fg",
             "en": "FG%",
             "zh": "命中率",
-            "rec": 47.3,
-            "opp": 48.2,
+            "rec": 48.2,
+            "opp": 47.3,
             "avg": 45.8,
-            "rec_rank": 9,
-            "opp_rank": 4,
+            "rec_rank": 4,
+            "opp_rank": 9,
             "unit": "%",
             "better": "high"
           },
@@ -149918,11 +149918,11 @@
             "key": "tp",
             "en": "3P%",
             "zh": "三分命中率",
-            "rec": 34.2,
-            "opp": 32.8,
+            "rec": 32.8,
+            "opp": 34.2,
             "avg": 34.9,
-            "rec_rank": 18,
-            "opp_rank": 25,
+            "rec_rank": 25,
+            "opp_rank": 18,
             "unit": "%",
             "better": "high"
           },
@@ -149930,11 +149930,11 @@
             "key": "tpa",
             "en": "3PA",
             "zh": "三分出手",
-            "rec": 34.0,
-            "opp": 31.8,
+            "rec": 31.8,
+            "opp": 34.0,
             "avg": 36.4,
-            "rec_rank": 20,
-            "opp_rank": 25,
+            "rec_rank": 25,
+            "opp_rank": 20,
             "unit": "",
             "better": null
           },
@@ -149942,11 +149942,11 @@
             "key": "ft",
             "en": "FT%",
             "zh": "罰球命中率",
-            "rec": 82.7,
-            "opp": 67.5,
+            "rec": 67.5,
+            "opp": 82.7,
             "avg": 77.5,
-            "rec_rank": 5,
-            "opp_rank": 30,
+            "rec_rank": 30,
+            "opp_rank": 5,
             "unit": "%",
             "better": "high"
           },
@@ -149954,11 +149954,11 @@
             "key": "reb",
             "en": "Rebounds",
             "zh": "籃板",
-            "rec": 43.4,
-            "opp": 44.4,
+            "rec": 44.4,
+            "opp": 43.4,
             "avg": 41.9,
-            "rec_rank": 11,
-            "opp_rank": 8,
+            "rec_rank": 8,
+            "opp_rank": 11,
             "unit": "",
             "better": "high"
           },
@@ -149966,11 +149966,11 @@
             "key": "oreb",
             "en": "Off. rebounds",
             "zh": "進攻籃板",
-            "rec": 9.7,
-            "opp": 12.4,
+            "rec": 12.4,
+            "opp": 9.7,
             "avg": 11.1,
-            "rec_rank": 26,
-            "opp_rank": 7,
+            "rec_rank": 7,
+            "opp_rank": 26,
             "unit": "",
             "better": "high"
           },
@@ -149978,11 +149978,11 @@
             "key": "ast",
             "en": "Assists",
             "zh": "助攻",
-            "rec": 27.3,
-            "opp": 31.9,
+            "rec": 31.9,
+            "opp": 27.3,
             "avg": 25.0,
-            "rec_rank": 4,
-            "opp_rank": 2,
+            "rec_rank": 2,
+            "opp_rank": 4,
             "unit": "",
             "better": "high"
           },
@@ -149990,11 +149990,11 @@
             "key": "tov",
             "en": "Turnovers",
             "zh": "失誤",
-            "rec": 12.1,
-            "opp": 14.2,
+            "rec": 14.2,
+            "opp": 12.1,
             "avg": 13.6,
-            "rec_rank": 6,
-            "opp_rank": 21,
+            "rec_rank": 21,
+            "opp_rank": 6,
             "unit": "",
             "better": "low"
           },
@@ -150002,11 +150002,11 @@
             "key": "paint",
             "en": "Paint points",
             "zh": "禁區得分",
-            "rec": 49.4,
-            "opp": 64.0,
+            "rec": 64.0,
+            "opp": 49.4,
             "avg": 47.4,
-            "rec_rank": 12,
-            "opp_rank": 1,
+            "rec_rank": 1,
+            "opp_rank": 12,
             "unit": "",
             "better": "high"
           },
@@ -150014,11 +150014,11 @@
             "key": "fb",
             "en": "Fast-break points",
             "zh": "快攻得分",
-            "rec": 14.3,
-            "opp": 24.9,
+            "rec": 24.9,
+            "opp": 14.3,
             "avg": 14.2,
-            "rec_rank": 14,
-            "opp_rank": 1,
+            "rec_rank": 1,
+            "opp_rank": 14,
             "unit": "",
             "better": "high"
           },
@@ -150026,11 +150026,11 @@
             "key": "pot",
             "en": "Points off turnovers",
             "zh": "失誤轉換得分",
-            "rec": 15.9,
-            "opp": 20.2,
+            "rec": 20.2,
+            "opp": 15.9,
             "avg": 17.5,
-            "rec_rank": 21,
-            "opp_rank": 6,
+            "rec_rank": 6,
+            "opp_rank": 21,
             "unit": "",
             "better": "high"
           },
@@ -150038,50 +150038,17 @@
             "key": "bench",
             "en": "Bench points",
             "zh": "板凳得分",
-            "rec": 34.2,
-            "opp": 34.0,
+            "rec": 34.0,
+            "opp": 34.2,
             "avg": 35.3,
-            "rec_rank": 18,
-            "opp_rank": 19,
+            "rec_rank": 19,
+            "opp_rank": 18,
             "unit": "",
             "better": "high"
           }
         ],
         "form": {
           "rec": {
-            "games": 24,
-            "wins": 13,
-            "losses": 11,
-            "home": [
-              5,
-              4
-            ],
-            "away": [
-              8,
-              7
-            ],
-            "ppg": 114.4,
-            "papg": 115.7,
-            "margin": -1.2,
-            "rank": {
-              "ppg": 10,
-              "papg": 23,
-              "margin": 18
-            },
-            "streak": "L1",
-            "ats": [
-              8,
-              14,
-              0
-            ],
-            "ou": [
-              8,
-              14,
-              0
-            ],
-            "rest": 2
-          },
-          "opp": {
             "games": 26,
             "wins": 8,
             "losses": 18,
@@ -150113,47 +150080,80 @@
               0
             ],
             "rest": 2
+          },
+          "opp": {
+            "games": 24,
+            "wins": 13,
+            "losses": 11,
+            "home": [
+              5,
+              4
+            ],
+            "away": [
+              8,
+              7
+            ],
+            "ppg": 114.4,
+            "papg": 115.7,
+            "margin": -1.2,
+            "rank": {
+              "ppg": 10,
+              "papg": 23,
+              "margin": 18
+            },
+            "streak": "L1",
+            "ats": [
+              8,
+              14,
+              0
+            ],
+            "ou": [
+              8,
+              14,
+              0
+            ],
+            "rest": 2
           }
         },
         "volatility": {
-          "rec": 13.2,
-          "opp": 22.0
+          "rec": 22.0,
+          "opp": 13.2
         },
         "h2h": [
           {
             "date": "2026-03-02",
-            "won": true,
-            "for": 128,
-            "against": 125
+            "won": false,
+            "for": 125,
+            "against": 128
           },
           {
             "date": "2026-03-27",
-            "won": true,
-            "for": 135,
-            "against": 129
+            "won": false,
+            "for": 129,
+            "against": 135
           },
           {
             "date": "2026-04-01",
-            "won": true,
-            "for": 130,
-            "against": 117
+            "won": false,
+            "for": 117,
+            "against": 130
           }
         ],
         "projection": {
-          "model_margin": 6.1,
-          "raw_margin": 6.1,
-          "market_margin": 0.0,
-          "edge": 6.1,
+          "model_margin": -6.2,
+          "raw_margin": -6.1,
+          "market_margin": -6.5,
+          "edge": 0.3,
           "pred_total": 244.7,
-          "total_line": 225.0,
-          "total_edge": 19.7,
-          "total_is_default": true
+          "total_line": 231.5,
+          "total_edge": 13.2,
+          "total_is_default": false
         },
         "probability": {
-          "cover": 0.671,
-          "win_model": 0.671,
-          "win_market": null,
-          "total": 0.863,
+          "cover": 0.51,
+          "win_model": 0.327,
+          "win_market": 0.318,
+          "total": 0.768,
           "sigma_spread": 13.8,
           "sigma_total": 18.1,
           "sigma_measured": true
@@ -150179,11 +150179,11 @@
             182
           ],
           "spread_at_conf": [
-            52,
-            78
+            153,
+            189
           ]
         },
-        "generated_at": "2026-12-11T19:30:13"
+        "generated_at": "2026-12-11T20:00:14"
       },
       "matches": {
         "id": 383,
@@ -150195,8 +150195,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 6.5,
+        "vegas_total": 231.5,
         "home_team": {
           "code": "UTAH",
           "full_name": "Utah Jazz",
@@ -150211,8 +150211,8 @@
         "away_team_nba_id": 1610612743
       },
       "recommended_team": {
-        "code": "DEN",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
+        "code": "UTAH",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
       }
     }
   ]
