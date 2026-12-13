@@ -14800,7 +14800,7 @@
       "start_time": "2026-12-13T02:00Z",
       "home_team_id": 21,
       "away_team_id": 17,
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINISHED",
       "home_score": 119,
       "away_score": 131,
       "period_scores": {
@@ -14839,20 +14839,20 @@
       "home_team_id": 30,
       "away_team_id": 8,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 98,
-      "away_score": 113,
+      "home_score": 101,
+      "away_score": 115,
       "period_scores": {
         "home": [
           33,
           32,
           26,
-          7
+          10
         ],
         "away": [
           38,
           32,
           36,
-          7
+          9
         ]
       },
       "vegas_spread": 5.5,
@@ -14877,18 +14877,18 @@
       "home_team_id": 22,
       "away_team_id": 1,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 64,
-      "away_score": 70,
+      "home_score": 66,
+      "away_score": 79,
       "period_scores": {
         "home": [
           39,
           22,
-          3
+          5
         ],
         "away": [
           24,
           38,
-          8
+          17
         ]
       },
       "vegas_spread": -1.5,
@@ -149243,8 +149243,8 @@
       "analysis_content_zh": "## 結論\n本場站 主場的 PHX。\n市場開 PHX +2.5，等於預期輸 2.5 分、勝率 43%；模型估 PHX +2.6（勝率 58%），與盤口差 5.1 分，有利於過盤。\n以本季 341 場實際結果量得換算，5.1 分的優勢等於 65% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n未向市場收斂前，模型原始值是 +3.9；我們固定把它往盤口拉 20%，尊重市場定價。\n信心中等（70%）。\n## 本季至今\nPHX 戰績 10-15（主 6-8、客 4-7），場均得 111.7（30 隊中第 22）、失 114.9（30 隊中第 18），淨勝 -3.2（30 隊中第 21），目前 L2。近況：主場勝 SAC 116-101、客場負 HOU 110-121、主場負 OKC 104-123。\nMIN 戰績 18-9，場均得 114.9（30 隊中第 8）、失 108.2（30 隊中第 6），淨勝 +6.7（30 隊中第 5），目前 L1。近況：客場勝 LAC 124-122、主場勝 LAC 105-104、客場負 SAC 106-109。\n對盤口表現：PHX 讓分 8 勝 14 負 (36%)；大分 11 次、小分 11 次；MIN 讓分 16 勝 8 負 (67%)；大分 9 次、小分 15 次。\n近 3 次交手 PHX 2 勝 1 負，平均分差 -2.7（最近一次 2026-03-17：負 104-116）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-27）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **命中率**：PHX 命中率 45.3%，對手 43.2%（聯盟平均 45.8%；PHX 第 18、MIN 第 27／30 隊）。\nMIN 能反擊的地方：\n• **板凳得分**：MIN 這項較好，40.9 對 PHX 的 25.6（聯盟平均 35.3；PHX 第 25、MIN 第 9／30 隊）。\n• **禁區得分**：MIN 這項較好，50.2 對 PHX 的 39.4（聯盟平均 47.4；PHX 第 27、MIN 第 9／30 隊）。\n• **籃板**：MIN 這項較好，45.4 對 PHX 的 41.6（聯盟平均 41.9；PHX 第 18、MIN 第 4／30 隊）。\n穩定度：這段期間 PHX 單場分差的標準差是 ±18.7 分，MIN 是 ±19.2 分；PHX 的表現較穩。\n## 賽程與休息\nPHX 休一天；MIN 休一天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 220.5\n節奏觀察：本季兩隊進攻合計 226.6 分，防守合計失 223.1 分；近況合計每場出手 68 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 222.7，盤口 220.5，高於盤口 2.2 分。以總分相對盤口 ±18.1 分的分佈換算，大分機率 55%；公布信心 56%。\n## 模型本季戰績\n本季至今，已發佈讓分 159 勝 190 負（46%）；信心 70% 以上的場次 62 勝 98 負；大小分 173 勝 182 負（49%）。\n## 風險\n坦白說：MIN 在板凳得分上的優勢（40.9 對 25.6）是翻掉這份判讀最直接的路徑；PHX 單場分差起伏 ±18.7 分，單場優勢並不牢靠；PHX 正吞 2 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": 2.63,
       "predicted_total": 222.75,
-      "spread_outcome": null,
-      "total_outcome": null,
+      "spread_outcome": "LOSS",
+      "total_outcome": "WIN",
       "created_at": "2026-12-11T23:30:12.861810",
       "analysis_facts": {
         "profile_games": 10,
@@ -149577,7 +149577,7 @@
         "start_time": "2026-12-13T02:00Z",
         "home_team_id": 21,
         "away_team_id": 17,
-        "status": "STATUS_IN_PROGRESS",
+        "status": "STATUS_FINISHED",
         "home_score": 119,
         "away_score": 131,
         "period_scores": {
@@ -149964,18 +149964,18 @@
         "home_team_id": 22,
         "away_team_id": 1,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 64,
-        "away_score": 70,
+        "home_score": 66,
+        "away_score": 79,
         "period_scores": {
           "home": [
             39,
             22,
-            3
+            5
           ],
           "away": [
             24,
             38,
-            8
+            17
           ]
         },
         "vegas_spread": -1.5,
@@ -150734,20 +150734,20 @@
         "home_team_id": 30,
         "away_team_id": 8,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 98,
-        "away_score": 113,
+        "home_score": 101,
+        "away_score": 115,
         "period_scores": {
           "home": [
             33,
             32,
             26,
-            7
+            10
           ],
           "away": [
             38,
             32,
             36,
-            7
+            9
           ]
         },
         "vegas_spread": 5.5,
