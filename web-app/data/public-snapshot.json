@@ -15107,20 +15107,20 @@
       "home_team_id": 23,
       "away_team_id": 27,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 78,
-      "away_score": 92,
+      "home_score": 82,
+      "away_score": 96,
       "period_scores": {
         "home": [
           27,
           27,
           24,
-          0
+          4
         ],
         "away": [
           27,
           41,
           24,
-          0
+          4
         ]
       },
       "vegas_spread": 5.5,
@@ -15223,8 +15223,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -11.5,
+      "vegas_total": 213.5,
       "home_team": {
         "code": "BOS",
         "full_name": "Boston Celtics",
@@ -15248,8 +15248,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 8.5,
+      "vegas_total": 236.5,
       "home_team": {
         "code": "CHI",
         "full_name": "Chicago Bulls",
@@ -152823,20 +152823,20 @@
         "home_team_id": 23,
         "away_team_id": 27,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 78,
-        "away_score": 92,
+        "home_score": 82,
+        "away_score": 96,
         "period_scores": {
           "home": [
             27,
             27,
             24,
-            0
+            4
           ],
           "away": [
             27,
             41,
             24,
-            0
+            4
           ]
         },
         "vegas_spread": 5.5,
@@ -153600,8 +153600,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -11.5,
+        "vegas_total": 213.5,
         "home_team": {
           "code": "BOS",
           "full_name": "Boston Celtics",
@@ -154346,8 +154346,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": 8.5,
+        "vegas_total": 236.5,
         "home_team": {
           "code": "CHI",
           "full_name": "Chicago Bulls",
@@ -157367,7 +157367,7 @@
       "predicted_total": 218.99,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-14T03:30:13.790455",
+      "created_at": "2026-12-14T04:00:14.181932",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -157691,7 +157691,7 @@
             182
           ]
         },
-        "generated_at": "2026-12-14T03:30:13"
+        "generated_at": "2026-12-14T04:00:14"
       },
       "matches": {
         "id": 403,
@@ -157740,7 +157740,7 @@
       "predicted_total": 224.61,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-14T03:30:13.860992",
+      "created_at": "2026-12-14T04:00:14.272703",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -158064,7 +158064,7 @@
             189
           ]
         },
-        "generated_at": "2026-12-14T03:30:13"
+        "generated_at": "2026-12-14T04:00:14"
       },
       "matches": {
         "id": 404,
