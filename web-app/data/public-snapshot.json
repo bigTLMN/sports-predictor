@@ -15145,16 +15145,18 @@
       "home_team_id": 4,
       "away_team_id": 24,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 53,
-      "away_score": 49,
+      "home_score": 58,
+      "away_score": 53,
       "period_scores": {
         "home": [
           23,
-          30
+          30,
+          5
         ],
         "away": [
           28,
-          21
+          21,
+          4
         ]
       },
       "vegas_spread": 1.5,
@@ -15213,16 +15215,18 @@
       "home_team_id": 19,
       "away_team_id": 20,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 68,
-      "away_score": 52,
+      "home_score": 70,
+      "away_score": 56,
       "period_scores": {
         "home": [
           34,
-          34
+          34,
+          2
         ],
         "away": [
           29,
-          23
+          23,
+          4
         ]
       },
       "vegas_spread": 2.5,
@@ -15247,12 +15251,12 @@
       "home_team_id": 2,
       "away_team_id": 25,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 49,
+      "home_score": 56,
       "away_score": 31,
       "period_scores": {
         "home": [
           40,
-          9
+          16
         ],
         "away": [
           22,
@@ -15281,11 +15285,11 @@
       "home_team_id": 5,
       "away_team_id": 15,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 15,
+      "home_score": 21,
       "away_score": 17,
       "period_scores": {
         "home": [
-          15
+          21
         ],
         "away": [
           17
@@ -15313,11 +15317,11 @@
       "home_team_id": 7,
       "away_team_id": 16,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 14,
+      "home_score": 17,
       "away_score": 22,
       "period_scores": {
         "home": [
-          14
+          17
         ],
         "away": [
           22
@@ -15345,14 +15349,14 @@
       "home_team_id": 14,
       "away_team_id": 26,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 17,
-      "away_score": 19,
+      "home_score": 23,
+      "away_score": 24,
       "period_scores": {
         "home": [
-          17
+          23
         ],
         "away": [
-          19
+          24
         ]
       },
       "vegas_spread": -1.5,
@@ -15381,7 +15385,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -1.5,
-      "vegas_total": 215.5,
+      "vegas_total": 214.5,
       "home_team": {
         "code": "HOU",
         "full_name": "Houston Rockets",
@@ -15430,7 +15434,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 6.5,
+      "vegas_spread": 5.5,
       "vegas_total": 228.5,
       "home_team": {
         "code": "UTAH",
@@ -153954,12 +153958,12 @@
         "home_team_id": 2,
         "away_team_id": 25,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 49,
+        "home_score": 56,
         "away_score": 31,
         "period_scores": {
           "home": [
             40,
-            9
+            16
           ],
           "away": [
             22,
@@ -154336,16 +154340,18 @@
         "home_team_id": 4,
         "away_team_id": 24,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 53,
-        "away_score": 49,
+        "home_score": 58,
+        "away_score": 53,
         "period_scores": {
           "home": [
             23,
-            30
+            30,
+            5
           ],
           "away": [
             28,
-            21
+            21,
+            4
           ]
         },
         "vegas_spread": 1.5,
@@ -154718,11 +154724,11 @@
         "home_team_id": 5,
         "away_team_id": 15,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 15,
+        "home_score": 21,
         "away_score": 17,
         "period_scores": {
           "home": [
-            15
+            21
           ],
           "away": [
             17
@@ -155098,11 +155104,11 @@
         "home_team_id": 7,
         "away_team_id": 16,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 14,
+        "home_score": 17,
         "away_score": 22,
         "period_scores": {
           "home": [
-            14
+            17
           ],
           "away": [
             22
@@ -155864,7 +155870,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -1.5,
-        "vegas_total": 215.5,
+        "vegas_total": 214.5,
         "home_team": {
           "code": "HOU",
           "full_name": "Houston Rockets",
@@ -156606,14 +156612,14 @@
         "home_team_id": 14,
         "away_team_id": 26,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 17,
-        "away_score": 19,
+        "home_score": 23,
+        "away_score": 24,
         "period_scores": {
           "home": [
-            17
+            23
           ],
           "away": [
-            19
+            24
           ]
         },
         "vegas_spread": -1.5,
@@ -156986,16 +156992,18 @@
         "home_team_id": 19,
         "away_team_id": 20,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 68,
-        "away_score": 52,
+        "home_score": 70,
+        "away_score": 56,
         "period_scores": {
           "home": [
             34,
-            34
+            34,
+            2
           ],
           "away": [
             29,
-            23
+            23,
+            4
           ]
         },
         "vegas_spread": 2.5,
@@ -157744,7 +157752,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": 6.5,
+        "vegas_spread": 5.5,
         "vegas_total": 228.5,
         "home_team": {
           "code": "UTAH",
@@ -158527,7 +158535,7 @@
       "predicted_total": 227.34,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.329400",
+      "created_at": "2026-12-15T01:30:14.319276",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -158851,7 +158859,7 @@
             14
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 405,
@@ -158900,7 +158908,7 @@
       "predicted_total": 226.68,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.387067",
+      "created_at": "2026-12-15T01:30:14.388416",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -159224,7 +159232,7 @@
             140
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 410,
@@ -159273,7 +159281,7 @@
       "predicted_total": 219.84,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.447643",
+      "created_at": "2026-12-15T01:30:14.456978",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -159597,7 +159605,7 @@
             101
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 406,
@@ -159646,7 +159654,7 @@
       "predicted_total": 245.16,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.507105",
+      "created_at": "2026-12-15T01:30:14.523734",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -159970,7 +159978,7 @@
             145
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 412,
@@ -160019,7 +160027,7 @@
       "predicted_total": 218.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.571254",
+      "created_at": "2026-12-15T01:30:14.592463",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -160343,7 +160351,7 @@
             52
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 407,
@@ -160392,7 +160400,7 @@
       "predicted_total": 223.84,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.631625",
+      "created_at": "2026-12-15T01:30:14.658960",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-01",
@@ -160716,7 +160724,7 @@
             23
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 416,
@@ -160765,7 +160773,7 @@
       "predicted_total": 231.95,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.694214",
+      "created_at": "2026-12-15T01:30:14.725986",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -161089,7 +161097,7 @@
             176
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 408,
@@ -161138,7 +161146,7 @@
       "predicted_total": 246.05,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.748932",
+      "created_at": "2026-12-15T01:30:14.787031",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -161462,7 +161470,7 @@
             14
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 413,
@@ -161511,7 +161519,7 @@
       "predicted_total": 219.8,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.814280",
+      "created_at": "2026-12-15T01:30:14.854384",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -161835,7 +161843,7 @@
             166
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 417,
@@ -161884,7 +161892,7 @@
       "predicted_total": 226.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.886405",
+      "created_at": "2026-12-15T01:30:14.925117",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -162208,7 +162216,7 @@
             14
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 415,
@@ -162257,7 +162265,7 @@
       "predicted_total": 218.61,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:13.953935",
+      "created_at": "2026-12-15T01:30:14.988724",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -162581,7 +162589,7 @@
             158
           ]
         },
-        "generated_at": "2026-12-15T01:00:13"
+        "generated_at": "2026-12-15T01:30:14"
       },
       "matches": {
         "id": 409,
@@ -162630,7 +162638,7 @@
       "predicted_total": 216.1,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:14.016897",
+      "created_at": "2026-12-15T01:30:15.050714",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -162954,7 +162962,7 @@
             198
           ]
         },
-        "generated_at": "2026-12-15T01:00:14"
+        "generated_at": "2026-12-15T01:30:15"
       },
       "matches": {
         "id": 411,
@@ -163003,7 +163011,7 @@
       "predicted_total": 226.59,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-15T01:00:14.077779",
+      "created_at": "2026-12-15T01:30:15.115638",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -163327,7 +163335,7 @@
             59
           ]
         },
-        "generated_at": "2026-12-15T01:00:14"
+        "generated_at": "2026-12-15T01:30:15"
       },
       "matches": {
         "id": 414,
