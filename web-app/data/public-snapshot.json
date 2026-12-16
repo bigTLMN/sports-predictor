@@ -15601,20 +15601,20 @@
       "home_team_id": 22,
       "away_team_id": 8,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 87,
-      "away_score": 103,
+      "home_score": 92,
+      "away_score": 107,
       "period_scores": {
         "home": [
           26,
           19,
           28,
-          14
+          19
         ],
         "away": [
           24,
           32,
           34,
-          13
+          17
         ]
       },
       "vegas_spread": 2.5,
@@ -15667,8 +15667,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": -3.5,
-      "vegas_total": 212.5,
+      "vegas_spread": -2.5,
+      "vegas_total": 213.5,
       "home_team": {
         "code": "CHA",
         "full_name": "Charlotte Hornets",
@@ -15692,7 +15692,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": -5.5,
+      "vegas_spread": -4.5,
       "vegas_total": 216.5,
       "home_team": {
         "code": "DET",
@@ -15742,8 +15742,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -3.5,
+      "vegas_total": 217.5,
       "home_team": {
         "code": "ORL",
         "full_name": "Orlando Magic",
@@ -15793,7 +15793,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 1.5,
-      "vegas_total": 219.5,
+      "vegas_total": 218.5,
       "home_team": {
         "code": "TOR",
         "full_name": "Toronto Raptors",
@@ -15842,7 +15842,7 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 2.5,
+      "vegas_spread": 1.5,
       "vegas_total": 229.5,
       "home_team": {
         "code": "MEM",
@@ -15918,7 +15918,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -14.5,
-      "vegas_total": 229.5,
+      "vegas_total": 228.5,
       "home_team": {
         "code": "HOU",
         "full_name": "Houston Rockets",
@@ -158798,20 +158798,20 @@
         "home_team_id": 22,
         "away_team_id": 8,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 87,
-        "away_score": 103,
+        "home_score": 92,
+        "away_score": 107,
         "period_scores": {
           "home": [
             26,
             19,
             28,
-            14
+            19
           ],
           "away": [
             24,
             32,
             34,
-            13
+            17
           ]
         },
         "vegas_spread": 2.5,
@@ -159933,8 +159933,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": -3.5,
-        "vegas_total": 212.5,
+        "vegas_spread": -2.5,
+        "vegas_total": 213.5,
         "home_team": {
           "code": "CHA",
           "full_name": "Charlotte Hornets",
@@ -160679,7 +160679,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": -5.5,
+        "vegas_spread": -4.5,
         "vegas_total": 216.5,
         "home_team": {
           "code": "DET",
@@ -161053,7 +161053,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -14.5,
-        "vegas_total": 229.5,
+        "vegas_total": 228.5,
         "home_team": {
           "code": "HOU",
           "full_name": "Houston Rockets",
@@ -161798,7 +161798,7 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": 2.5,
+        "vegas_spread": 1.5,
         "vegas_total": 229.5,
         "home_team": {
           "code": "MEM",
@@ -162917,8 +162917,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -3.5,
+        "vegas_total": 217.5,
         "home_team": {
           "code": "ORL",
           "full_name": "Orlando Magic",
@@ -163291,7 +163291,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 1.5,
-        "vegas_total": 219.5,
+        "vegas_total": 218.5,
         "home_team": {
           "code": "TOR",
           "full_name": "Toronto Raptors",
@@ -163700,7 +163700,7 @@
       "predicted_total": 224.52,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-16T06:00:13.640118",
+      "created_at": "2026-12-16T06:30:13.969457",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -164024,7 +164024,7 @@
             123
           ]
         },
-        "generated_at": "2026-12-16T06:00:13"
+        "generated_at": "2026-12-16T06:30:13"
       },
       "matches": {
         "id": 420,
@@ -164073,7 +164073,7 @@
       "predicted_total": 228.76,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-16T06:00:13.712534",
+      "created_at": "2026-12-16T06:30:14.034677",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -164397,7 +164397,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-16T06:00:13"
+        "generated_at": "2026-12-16T06:30:14"
       },
       "matches": {
         "id": 418,
@@ -164446,7 +164446,7 @@
       "predicted_total": 232.06,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-16T06:00:13.785298",
+      "created_at": "2026-12-16T06:30:14.105707",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-10",
@@ -164770,7 +164770,7 @@
             83
           ]
         },
-        "generated_at": "2026-12-16T06:00:13"
+        "generated_at": "2026-12-16T06:30:14"
       },
       "matches": {
         "id": 419,
