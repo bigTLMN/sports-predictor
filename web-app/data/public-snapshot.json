@@ -15563,14 +15563,14 @@
       "home_team_id": 6,
       "away_team_id": 29,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 16,
-      "away_score": 15,
+      "home_score": 22,
+      "away_score": 20,
       "period_scores": {
         "home": [
-          16
+          22
         ],
         "away": [
-          15
+          20
         ]
       },
       "vegas_spread": 3.5,
@@ -15599,7 +15599,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 2.5,
-      "vegas_total": 234.5,
+      "vegas_total": 235.5,
       "home_team": {
         "code": "POR",
         "full_name": "Portland Trail Blazers",
@@ -15923,8 +15923,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -2.5,
+      "vegas_total": 223.5,
       "home_team": {
         "code": "MIN",
         "full_name": "Minnesota Timberwolves",
@@ -158393,14 +158393,14 @@
         "home_team_id": 6,
         "away_team_id": 29,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 16,
-        "away_score": 15,
+        "home_score": 22,
+        "away_score": 20,
         "period_scores": {
           "home": [
-            16
+            22
           ],
           "away": [
-            15
+            20
           ]
         },
         "vegas_spread": 3.5,
@@ -158777,7 +158777,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 2.5,
-        "vegas_total": 234.5,
+        "vegas_total": 235.5,
         "home_team": {
           "code": "POR",
           "full_name": "Portland Trail Blazers",
@@ -162133,8 +162133,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": null,
-        "vegas_total": null,
+        "vegas_spread": -2.5,
+        "vegas_total": 223.5,
         "home_team": {
           "code": "MIN",
           "full_name": "Minnesota Timberwolves",
@@ -163662,7 +163662,7 @@
       "predicted_total": 224.52,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-16T01:00:13.524212",
+      "created_at": "2026-12-16T01:30:13.603537",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -163986,7 +163986,7 @@
             123
           ]
         },
-        "generated_at": "2026-12-16T01:00:13"
+        "generated_at": "2026-12-16T01:30:13"
       },
       "matches": {
         "id": 420,
@@ -164035,7 +164035,7 @@
       "predicted_total": 228.76,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-16T01:00:13.583815",
+      "created_at": "2026-12-16T01:30:13.676552",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-28",
@@ -164359,7 +164359,7 @@
             139
           ]
         },
-        "generated_at": "2026-12-16T01:00:13"
+        "generated_at": "2026-12-16T01:30:13"
       },
       "matches": {
         "id": 418,
@@ -164408,7 +164408,7 @@
       "predicted_total": 232.06,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-16T01:00:13.644331",
+      "created_at": "2026-12-16T01:30:13.766418",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-10",
@@ -164732,7 +164732,7 @@
             83
           ]
         },
-        "generated_at": "2026-12-16T01:00:13"
+        "generated_at": "2026-12-16T01:30:13"
       },
       "matches": {
         "id": 419,
