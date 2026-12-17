@@ -15638,10 +15638,17 @@
       "start_time": "2026-12-17T00:00Z",
       "home_team_id": 2,
       "away_team_id": 25,
-      "status": "STATUS_SCHEDULED",
-      "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "status": "STATUS_IN_PROGRESS",
+      "home_score": 4,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          4
+        ],
+        "away": [
+          2
+        ]
+      },
       "vegas_spread": -10.5,
       "vegas_total": 217.5,
       "home_team": {
@@ -15663,10 +15670,17 @@
       "start_time": "2026-12-17T00:00Z",
       "home_team_id": 4,
       "away_team_id": 12,
-      "status": "STATUS_SCHEDULED",
-      "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "status": "STATUS_IN_PROGRESS",
+      "home_score": 6,
+      "away_score": 12,
+      "period_scores": {
+        "home": [
+          6
+        ],
+        "away": [
+          12
+        ]
+      },
       "vegas_spread": -4.5,
       "vegas_total": 210.5,
       "home_team": {
@@ -15688,10 +15702,17 @@
       "start_time": "2026-12-17T00:00Z",
       "home_team_id": 9,
       "away_team_id": 21,
-      "status": "STATUS_SCHEDULED",
-      "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "status": "STATUS_IN_PROGRESS",
+      "home_score": 8,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          8
+        ],
+        "away": [
+          3
+        ]
+      },
       "vegas_spread": -5.5,
       "vegas_total": 213.5,
       "home_team": {
@@ -15713,10 +15734,17 @@
       "start_time": "2026-12-17T00:00Z",
       "home_team_id": 11,
       "away_team_id": 26,
-      "status": "STATUS_SCHEDULED",
-      "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "status": "STATUS_IN_PROGRESS",
+      "home_score": 5,
+      "away_score": 5,
+      "period_scores": {
+        "home": [
+          5
+        ],
+        "away": [
+          5
+        ]
+      },
       "vegas_spread": -7.5,
       "vegas_total": 225.5,
       "home_team": {
@@ -15738,10 +15766,17 @@
       "start_time": "2026-12-17T00:00Z",
       "home_team_id": 19,
       "away_team_id": 6,
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          0
+        ],
+        "away": [
+          2
+        ]
+      },
       "vegas_spread": -2.5,
       "vegas_total": 220.5,
       "home_team": {
@@ -159433,10 +159468,17 @@
         "start_time": "2026-12-17T00:00Z",
         "home_team_id": 2,
         "away_team_id": 25,
-        "status": "STATUS_SCHEDULED",
-        "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "status": "STATUS_IN_PROGRESS",
+        "home_score": 4,
+        "away_score": 2,
+        "period_scores": {
+          "home": [
+            4
+          ],
+          "away": [
+            2
+          ]
+        },
         "vegas_spread": -10.5,
         "vegas_total": 217.5,
         "home_team": {
@@ -160179,10 +160221,17 @@
         "start_time": "2026-12-17T00:00Z",
         "home_team_id": 4,
         "away_team_id": 12,
-        "status": "STATUS_SCHEDULED",
-        "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "status": "STATUS_IN_PROGRESS",
+        "home_score": 6,
+        "away_score": 12,
+        "period_scores": {
+          "home": [
+            6
+          ],
+          "away": [
+            12
+          ]
+        },
         "vegas_spread": -4.5,
         "vegas_total": 210.5,
         "home_team": {
@@ -160925,10 +160974,17 @@
         "start_time": "2026-12-17T00:00Z",
         "home_team_id": 9,
         "away_team_id": 21,
-        "status": "STATUS_SCHEDULED",
-        "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "status": "STATUS_IN_PROGRESS",
+        "home_score": 8,
+        "away_score": 1,
+        "period_scores": {
+          "home": [
+            8
+          ],
+          "away": [
+            3
+          ]
+        },
         "vegas_spread": -5.5,
         "vegas_total": 213.5,
         "home_team": {
@@ -161671,10 +161727,17 @@
         "start_time": "2026-12-17T00:00Z",
         "home_team_id": 11,
         "away_team_id": 26,
-        "status": "STATUS_SCHEDULED",
-        "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "status": "STATUS_IN_PROGRESS",
+        "home_score": 5,
+        "away_score": 5,
+        "period_scores": {
+          "home": [
+            5
+          ],
+          "away": [
+            5
+          ]
+        },
         "vegas_spread": -7.5,
         "vegas_total": 225.5,
         "home_team": {
@@ -163163,10 +163226,17 @@
         "start_time": "2026-12-17T00:00Z",
         "home_team_id": 19,
         "away_team_id": 6,
-        "status": "STATUS_SCHEDULED",
+        "status": "STATUS_IN_PROGRESS",
         "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "away_score": 2,
+        "period_scores": {
+          "home": [
+            0
+          ],
+          "away": [
+            2
+          ]
+        },
         "vegas_spread": -2.5,
         "vegas_total": 220.5,
         "home_team": {
