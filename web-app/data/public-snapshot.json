@@ -16133,18 +16133,20 @@
       "home_team_id": 11,
       "away_team_id": 22,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 72,
-      "away_score": 83,
+      "home_score": 74,
+      "away_score": 88,
       "period_scores": {
         "home": [
           16,
           31,
-          25
+          25,
+          2
         ],
         "away": [
           27,
           35,
-          21
+          21,
+          5
         ]
       },
       "vegas_spread": 1.5,
@@ -16169,20 +16171,20 @@
       "home_team_id": 20,
       "away_team_id": 7,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 91,
-      "away_score": 94,
+      "home_score": 93,
+      "away_score": 96,
       "period_scores": {
         "home": [
           25,
           34,
           29,
-          3
+          5
         ],
         "away": [
           27,
           28,
           30,
-          9
+          13
         ]
       },
       "vegas_spread": -7.5,
@@ -165268,18 +165270,20 @@
         "home_team_id": 11,
         "away_team_id": 22,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 72,
-        "away_score": 83,
+        "home_score": 74,
+        "away_score": 88,
         "period_scores": {
           "home": [
             16,
             31,
-            25
+            25,
+            2
           ],
           "away": [
             27,
             35,
-            21
+            21,
+            5
           ]
         },
         "vegas_spread": 1.5,
@@ -165652,20 +165656,20 @@
         "home_team_id": 20,
         "away_team_id": 7,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 91,
-        "away_score": 94,
+        "home_score": 93,
+        "away_score": 96,
         "period_scores": {
           "home": [
             25,
             34,
             29,
-            3
+            5
           ],
           "away": [
             27,
             28,
             30,
-            9
+            13
           ]
         },
         "vegas_spread": -7.5,
