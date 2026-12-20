@@ -16857,20 +16857,20 @@
       "home_team_id": 3,
       "away_team_id": 25,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 97,
-      "away_score": 94,
+      "home_score": 102,
+      "away_score": 100,
       "period_scores": {
         "home": [
           28,
           23,
           28,
-          18
+          23
         ],
         "away": [
           33,
           16,
           26,
-          19
+          25
         ]
       },
       "vegas_spread": -1.5,
@@ -16895,18 +16895,18 @@
       "home_team_id": 24,
       "away_team_id": 10,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 73,
-      "away_score": 78,
+      "home_score": 82,
+      "away_score": 79,
       "period_scores": {
         "home": [
           29,
           22,
-          22
+          31
         ],
         "away": [
           32,
           27,
-          19
+          20
         ]
       },
       "vegas_spread": 8.5,
@@ -16936,11 +16936,13 @@
       "period_scores": {
         "home": [
           23,
-          26
+          26,
+          0
         ],
         "away": [
           22,
-          26
+          26,
+          0
         ]
       },
       "vegas_spread": -5.5,
@@ -173685,20 +173687,20 @@
         "home_team_id": 3,
         "away_team_id": 25,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 97,
-        "away_score": 94,
+        "home_score": 102,
+        "away_score": 100,
         "period_scores": {
           "home": [
             28,
             23,
             28,
-            18
+            23
           ],
           "away": [
             33,
             16,
             26,
-            19
+            25
           ]
         },
         "vegas_spread": -1.5,
@@ -174822,11 +174824,13 @@
         "period_scores": {
           "home": [
             23,
-            26
+            26,
+            0
           ],
           "away": [
             22,
-            26
+            26,
+            0
           ]
         },
         "vegas_spread": -5.5,
@@ -175945,18 +175949,18 @@
         "home_team_id": 24,
         "away_team_id": 10,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 73,
-        "away_score": 78,
+        "home_score": 82,
+        "away_score": 79,
         "period_scores": {
           "home": [
             29,
             22,
-            22
+            31
           ],
           "away": [
             32,
             27,
-            19
+            20
           ]
         },
         "vegas_spread": 8.5,
