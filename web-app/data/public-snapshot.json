@@ -16742,7 +16742,7 @@
       "start_time": "2026-12-20T00:00Z",
       "home_team_id": 1,
       "away_team_id": 19,
-      "status": "STATUS_IN_PROGRESS",
+      "status": "STATUS_FINISHED",
       "home_score": 99,
       "away_score": 91,
       "period_scores": {
@@ -16781,18 +16781,18 @@
       "home_team_id": 7,
       "away_team_id": 5,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 68,
-      "away_score": 55,
+      "home_score": 74,
+      "away_score": 63,
       "period_scores": {
         "home": [
           33,
           27,
-          8
+          14
         ],
         "away": [
           19,
           26,
-          10
+          18
         ]
       },
       "vegas_spread": -5.5,
@@ -16817,14 +16817,14 @@
       "home_team_id": 8,
       "away_team_id": 13,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 24,
-      "away_score": 17,
+      "home_score": 32,
+      "away_score": 24,
       "period_scores": {
         "home": [
-          24
+          32
         ],
         "away": [
-          17
+          24
         ]
       },
       "vegas_spread": -6.5,
@@ -171017,8 +171017,8 @@
       "analysis_content_zh": "## 結論\n數字指向 ATL（主場）。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 ATL 贏 4.7 分，勝率 63%。\n信心中等（68%）。\n## 本季至今\nATL 戰績 17-10（主 6-5、客 11-5），場均得 115.2（30 隊中第 10）、失 112.2（30 隊中第 12），淨勝 +3.0（30 隊中第 9），目前 W1。近況：客場勝 POR 121-114、客場負 PHX 106-124、客場勝 DEN 122-115。\nORL 戰績 14-12，場均得 110.5（30 隊中第 23）、失 109.8（30 隊中第 9），淨勝 +0.7（30 隊中第 13），目前 L1。近況：客場勝 PHI 118-100、主場勝 PHI 133-101、主場負 CLE 112-130。\n對盤口表現：ATL 讓分 11 勝 14 負 (44%)；大分 12 次、小分 13 次；ORL 讓分 12 勝 12 負 (50%)；大分 11 次、小分 13 次。\n近 3 次交手 ATL 3 勝 0 負，平均分差 +18.7（最近一次 2026-04-01：勝 130-101）。\n## 數據體質\n近 10 場技術統計（有紀錄的比賽資料到 2026-04-30）裡，ATL 和 ORL 拉開差距的地方在這幾項。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：ATL 板凳貢獻 31.4 分，對手 23.0（聯盟平均 35.3；ATL 第 20、ORL 第 27／30 隊）。\n• **命中率**：ATL 命中率 44.5%，對手 40.8%（聯盟平均 45.8%；ATL 第 21、ORL 第 30／30 隊）。\n• **助攻**：ATL 助攻 23.7 次，對手 20.7（聯盟平均 25.0；ATL 第 21、ORL 第 30／30 隊）。\n• **禁區得分**：ATL 禁區拿 45.2 分，對手 39.6（聯盟平均 47.4；ATL 第 17、ORL 第 26／30 隊）。\nORL 能反擊的地方：\n• **失分**：ORL 這項較好，102.9 對 ATL 的 118.2（聯盟平均 115.8；ATL 第 20、ORL 第 2／30 隊）。\n• **淨勝分**：ORL 這項較好，-1.9 對 ATL 的 -11.8（聯盟平均 -4.7；ATL 第 26、ORL 第 12／30 隊）。\n• **快攻得分**：ORL 這項較好，17.2 對 ATL 的 11.8（聯盟平均 14.2；ATL 第 21、ORL 第 6／30 隊）。\n穩定度：這段期間 ATL 單場分差的標準差是 ±19.1 分，ORL 是 ±15.1 分；ATL 的表現起伏較大。\n## 賽程與休息\nATL 休一天；ORL 休了 2 天。\n體能上 ORL 較佔便宜。\nATL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：小分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 225.6 分，防守合計失 222.0 分；近況合計每場出手 72 記三分（聯盟兩隊平均 73）、快攻 29 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 219.5，盤口 225.0，低於盤口 5.5 分。以總分相對盤口 ±17.8 分的分佈換算，小分機率 62%；公布信心 66%。\n## 模型本季戰績\n本季至今，已發佈讓分 180 勝 213 負（46%）；信心 68% 以上的場次 75 勝 116 負；大小分 194 勝 205 負（49%）。\n## 風險\n坦白說：ORL 在失分上的優勢（102.9 對 118.2）是翻掉這份判讀最直接的路徑；ATL 單場分差起伏 ±19.1 分，單場優勢並不牢靠。",
       "predicted_margin": 4.73,
       "predicted_total": 219.48,
-      "spread_outcome": null,
-      "total_outcome": null,
+      "spread_outcome": "WIN",
+      "total_outcome": "WIN",
       "created_at": "2026-12-18T23:30:18.563671",
       "analysis_facts": {
         "profile_games": 10,
@@ -171351,7 +171351,7 @@
         "start_time": "2026-12-20T00:00Z",
         "home_team_id": 1,
         "away_team_id": 19,
-        "status": "STATUS_IN_PROGRESS",
+        "status": "STATUS_FINISHED",
         "home_score": 99,
         "away_score": 91,
         "period_scores": {
@@ -172126,18 +172126,18 @@
         "home_team_id": 7,
         "away_team_id": 5,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 68,
-        "away_score": 55,
+        "home_score": 74,
+        "away_score": 63,
         "period_scores": {
           "home": [
             33,
             27,
-            8
+            14
           ],
           "away": [
             19,
             26,
-            10
+            18
           ]
         },
         "vegas_spread": -5.5,
@@ -172510,14 +172510,14 @@
         "home_team_id": 8,
         "away_team_id": 13,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 24,
-        "away_score": 17,
+        "home_score": 32,
+        "away_score": 24,
         "period_scores": {
           "home": [
-            24
+            32
           ],
           "away": [
-            17
+            24
           ]
         },
         "vegas_spread": -6.5,
