@@ -180878,7 +180878,7 @@
       "predicted_total": 219.58,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:30:22.420902",
+      "created_at": "2026-12-22T22:00:23.414012",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -181202,7 +181202,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T21:30:22",
+        "generated_at": "2026-12-22T22:00:23",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181274,7 +181274,7 @@
       "predicted_total": 222.09,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:30:27.856607",
+      "created_at": "2026-12-22T22:00:28.916481",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -181598,7 +181598,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T21:30:27",
+        "generated_at": "2026-12-22T22:00:28",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181666,7 +181666,7 @@
       "predicted_total": 222.6,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:30:33.218336",
+      "created_at": "2026-12-22T22:00:34.312142",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -181990,7 +181990,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T21:30:33",
+        "generated_at": "2026-12-22T22:00:34",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -182062,7 +182062,7 @@
       "predicted_total": 218.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:30:58.603204",
+      "created_at": "2026-12-22T22:01:00.270066",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -182386,7 +182386,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T21:30:58",
+        "generated_at": "2026-12-22T22:01:00",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182442,7 +182442,7 @@
       "predicted_total": 218.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:04.013699",
+      "created_at": "2026-12-22T22:01:05.723492",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -182766,15 +182766,21 @@
             12
           ]
         },
-        "generated_at": "2026-12-22T21:31:04",
+        "generated_at": "2026-12-22T22:01:05",
         "bplus": {
           "model_version": "bplus_r31b_v1",
-          "injury_source": "fallback_unavailable",
+          "injury_source": "nba_official_pdf",
           "spread_source": "legacy",
           "total_source": "legacy",
           "out_players": {
             "BOS": [],
-            "POR": []
+            "POR": [
+              "vit krejci",
+              "damian lillard",
+              "ja morant",
+              "shaedon sharpe",
+              "chris youngblood"
+            ]
           }
         }
       },
@@ -182822,7 +182828,7 @@
       "predicted_total": 217.91,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:09.417333",
+      "created_at": "2026-12-22T22:01:11.142302",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -183146,7 +183152,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-22T21:31:09",
+        "generated_at": "2026-12-22T22:01:11",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183202,7 +183208,7 @@
       "predicted_total": 228.15,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:14.754286",
+      "created_at": "2026-12-22T22:01:16.533722",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -183526,7 +183532,7 @@
             4
           ]
         },
-        "generated_at": "2026-12-22T21:31:14",
+        "generated_at": "2026-12-22T22:01:16",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183582,7 +183588,7 @@
       "predicted_total": 220.11,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:20.125430",
+      "created_at": "2026-12-22T22:01:21.925164",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -183906,7 +183912,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T21:31:20",
+        "generated_at": "2026-12-22T22:01:21",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183962,7 +183968,7 @@
       "predicted_total": 233.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:25.517467",
+      "created_at": "2026-12-22T22:01:27.372201",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -184286,7 +184292,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-22T21:31:25",
+        "generated_at": "2026-12-22T22:01:27",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184342,7 +184348,7 @@
       "predicted_total": 247.04,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:31.142539",
+      "created_at": "2026-12-22T22:01:32.838724",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -184666,15 +184672,18 @@
             3
           ]
         },
-        "generated_at": "2026-12-22T21:31:31",
+        "generated_at": "2026-12-22T22:01:32",
         "bplus": {
           "model_version": "bplus_r31b_v1",
-          "injury_source": "fallback_unavailable",
+          "injury_source": "nba_official_pdf",
           "spread_source": "legacy",
           "total_source": "legacy",
           "out_players": {
             "MIA": [],
-            "CHI": []
+            "CHI": [
+              "jalen smith",
+              "caleb wilson"
+            ]
           }
         }
       },
@@ -184722,7 +184731,7 @@
       "predicted_total": 226.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:36.580898",
+      "created_at": "2026-12-22T22:01:38.578840",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -185046,7 +185055,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T21:31:36",
+        "generated_at": "2026-12-22T22:01:38",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -185102,7 +185111,7 @@
       "predicted_total": 217.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:41.981140",
+      "created_at": "2026-12-22T22:01:44.019642",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -185426,15 +185435,25 @@
             61
           ]
         },
-        "generated_at": "2026-12-22T21:31:41",
+        "generated_at": "2026-12-22T22:01:44",
         "bplus": {
           "model_version": "bplus_r31b_v1",
-          "injury_source": "fallback_unavailable",
+          "injury_source": "nba_official_pdf",
           "spread_source": "legacy",
           "total_source": "legacy",
           "out_players": {
-            "ORL": [],
-            "CHA": []
+            "ORL": [
+              "paolo banchero",
+              "goga bitadze",
+              "jonathan isaac",
+              "izaiyah nelson",
+              "noah penda",
+              "franz wagner"
+            ],
+            "CHA": [
+              "moussa diabate",
+              "kon knueppel"
+            ]
           }
         }
       },
@@ -185482,7 +185501,7 @@
       "predicted_total": 218.95,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:47.376564",
+      "created_at": "2026-12-22T22:01:49.471857",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-01",
@@ -185806,15 +185825,22 @@
             48
           ]
         },
-        "generated_at": "2026-12-22T21:31:47",
+        "generated_at": "2026-12-22T22:01:49",
         "bplus": {
           "model_version": "bplus_r31b_v1",
-          "injury_source": "fallback_unavailable",
+          "injury_source": "nba_official_pdf",
           "spread_source": "legacy",
           "total_source": "legacy",
           "out_players": {
-            "PHI": [],
-            "HOU": []
+            "PHI": [
+              "joel embiid",
+              "ariel hukporti",
+              "lebron james",
+              "rayan rupert"
+            ],
+            "HOU": [
+              "jabari smith"
+            ]
           }
         }
       },
@@ -185862,7 +185888,7 @@
       "predicted_total": 227.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:52.787526",
+      "created_at": "2026-12-22T22:01:54.902891",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -186186,7 +186212,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-22T21:31:52",
+        "generated_at": "2026-12-22T22:01:54",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186242,7 +186268,7 @@
       "predicted_total": 236.13,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:31:58.174462",
+      "created_at": "2026-12-22T22:02:00.363074",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -186566,7 +186592,7 @@
             38
           ]
         },
-        "generated_at": "2026-12-22T21:31:58",
+        "generated_at": "2026-12-22T22:02:00",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186622,7 +186648,7 @@
       "predicted_total": 230.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:32:03.649968",
+      "created_at": "2026-12-22T22:02:05.842386",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -186946,7 +186972,7 @@
             7
           ]
         },
-        "generated_at": "2026-12-22T21:32:03",
+        "generated_at": "2026-12-22T22:02:05",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -187002,7 +187028,7 @@
       "predicted_total": 231.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:32:09.054302",
+      "created_at": "2026-12-22T22:02:11.404340",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -187326,7 +187352,7 @@
             8
           ]
         },
-        "generated_at": "2026-12-22T21:32:09",
+        "generated_at": "2026-12-22T22:02:11",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -187382,7 +187408,7 @@
       "predicted_total": 233.37,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T21:32:14.394267",
+      "created_at": "2026-12-22T22:02:16.819875",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -187706,15 +187732,26 @@
             0
           ]
         },
-        "generated_at": "2026-12-22T21:32:14",
+        "generated_at": "2026-12-22T22:02:16",
         "bplus": {
           "model_version": "bplus_r31b_v1",
-          "injury_source": "fallback_unavailable",
+          "injury_source": "nba_official_pdf",
           "spread_source": "legacy",
           "total_source": "legacy",
           "out_players": {
-            "NY": [],
-            "UTAH": []
+            "NY": [
+              "jordan clarkson",
+              "mohamed diawara",
+              "miles mcbride",
+              "landry shamet"
+            ],
+            "UTAH": [
+              "jonas aidoo",
+              "kobe bufkin",
+              "josh green",
+              "harrison ingram",
+              "darryn peterson"
+            ]
           }
         }
       },
