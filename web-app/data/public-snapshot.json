@@ -17621,7 +17621,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -1.5,
-      "vegas_total": 220.5,
+      "vegas_total": 221.5,
       "home_team": {
         "code": "WSH",
         "full_name": "Washington Wizards",
@@ -180678,7 +180678,7 @@
       "predicted_total": 219.25,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:23.464860",
+      "created_at": "2026-12-22T09:30:25.303941",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -181002,7 +181002,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T09:00:23",
+        "generated_at": "2026-12-22T09:30:25",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181066,15 +181066,15 @@
       "spread_logic_zh": "AI 預測 WSH 贏 2.0 分",
       "line_info": "-1.5",
       "ou_pick": "OVER",
-      "ou_line": 220.5,
+      "ou_line": 221.5,
       "ou_confidence": 58.0,
-      "analysis_content": "## The Call\nWSH at home is the side.\nThe market has WSH at -1.5, which implies a 1.5-point win and a 54% win probability. Our projection is +2.0 for WSH (56% to win), a gap of 0.5 points in favour of the cover.\nConverted with measured from 421 games this season, a 0.5-point edge is a 52% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 53%.\n## Season So Far\nWSH is 10-20 (5-8 home, 5-12 away), scoring 108.7 (27th of 30) and allowing 114.9 (20th of 30) for a -6.2 margin (26th of 30), currently on a L1 run. Last out: L 114-119 at BOS, W 108-105 vs NY, L 102-105 at BKN.\nTOR is 12-18, scoring 112.6 (17th of 30) and allowing 112.4 (16th of 30) for a +0.2 margin (17th of 30), on a W2 run. Last out: L 93-106 vs SA, W 115-112 vs GS, W 108-106 vs HOU.\nAgainst the number: WSH 13-15 against the spread (46%); 11 over / 17 under; TOR 13-14 against the spread (48%); 14 over / 13 under.\nHead to head, WSH is 1-2 in the last 3 meetings with an average margin of -6.0 (most recent 2026-02-28: L 125-134).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-12) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — WSH gets 45.7 from the bench to 35.6 (league avg 35.3; WSH 4th vs TOR 15th of 30).\n• **FT%** — WSH converts 77.4% at the line to 72.9% (league avg 77.5%; WSH 16th vs TOR 28th of 30).\nWhere TOR pushes back:\n• **Points allowed** — TOR holds the better number, 111.0 to WSH's 131.8 (league avg 115.8; WSH 28th vs TOR 9th of 30).\n• **Net margin** — TOR holds the better number, +2.0 to WSH's -18.1 (league avg -4.7; WSH 29th vs TOR 8th of 30).\n• **Points off turnovers** — TOR holds the better number, 21.3 to WSH's 17.2 (league avg 17.5; WSH 16th vs TOR 2nd of 30).\nConsistency check: WSH's game margins over this stretch vary by ±9.4 points (one standard deviation) against ±16.2 for TOR; the steadier side is WSH.\n## Schedule & Rest\nWSH has one day off; TOR has one day off.\nWSH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 220.5\nTempo check: this season the two offences combine for 221.3 points and the two defences concede 227.3; on record they attempt 64 threes between them (league pair average 73) with 30 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 221.6 total points against a line of 220.5, 1.1 points above the number. With totals spreading ±17.8 points around the line, that is a 52% probability of the over; published confidence is 58%.\n## Model Track Record\nThis season, published spread picks are 59-77 (43%); at 53%+ confidence they are 48-69; totals are 73-69 (51%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.5 points (52% cover probability), inside normal line noise; TOR's edge in Points allowed (111.0 vs 131.8) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n結論落在主場作戰的 WSH。\n市場開 WSH -1.5，等於預期贏 1.5 分、勝率 54%；模型估 WSH +2.0（勝率 56%），與盤口差 0.5 分，有利於過盤。\n以本季 421 場實際結果量得換算，0.5 分的優勢等於 52% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（53%）。\n## 本季至今\nWSH 戰績 10-20（主 5-8、客 5-12），場均得 108.7（30 隊中第 27）、失 114.9（30 隊中第 20），淨勝 -6.2（30 隊中第 26），目前 L1。近況：客場負 BOS 114-119、主場勝 NY 108-105、客場負 BKN 102-105。\nTOR 戰績 12-18，場均得 112.6（30 隊中第 17）、失 112.4（30 隊中第 16），淨勝 +0.2（30 隊中第 17），目前 W2。近況：主場負 SA 93-106、主場勝 GS 115-112、主場勝 HOU 108-106。\n對盤口表現：WSH 讓分 13 勝 15 負 (46%)；大分 11 次、小分 17 次；TOR 讓分 13 勝 14 負 (48%)；大分 14 次、小分 13 次。\n近 3 次交手 WSH 1 勝 2 負，平均分差 -6.0（最近一次 2026-02-28：負 125-134）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-12）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：WSH 板凳貢獻 45.7 分，對手 35.6（聯盟平均 35.3；WSH 第 4、TOR 第 15／30 隊）。\n• **罰球命中率**：WSH 罰球 77.4%，對手 72.9%（聯盟平均 77.5%；WSH 第 16、TOR 第 28／30 隊）。\nTOR 能反擊的地方：\n• **失分**：TOR 這項較好，111.0 對 WSH 的 131.8（聯盟平均 115.8；WSH 第 28、TOR 第 9／30 隊）。\n• **淨勝分**：TOR 這項較好，+2.0 對 WSH 的 -18.1（聯盟平均 -4.7；WSH 第 29、TOR 第 8／30 隊）。\n• **失誤轉換得分**：TOR 這項較好，21.3 對 WSH 的 17.2（聯盟平均 17.5；WSH 第 16、TOR 第 2／30 隊）。\n穩定度：這段期間 WSH 單場分差的標準差是 ±9.4 分，TOR 是 ±16.2 分；WSH 的表現較穩。\n## 賽程與休息\nWSH 休一天；TOR 休一天。\nWSH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 220.5\n節奏觀察：本季兩隊進攻合計 221.3 分，防守合計失 227.3 分；近況合計每場出手 64 記三分（聯盟兩隊平均 73）、快攻 30 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 221.6，盤口 220.5，高於盤口 1.1 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 52%；公布信心 58%。\n## 模型本季戰績\n本季至今，已發佈讓分 59 勝 77 負（43%）；信心 53% 以上的場次 48 勝 69 負；大小分 73 勝 69 負（51%）。\n## 風險\n坦白說：優勢只有 0.5 分（過盤機率 52%），落在盤口正常波動範圍內；TOR 在失分上的優勢（111.0 對 131.8）是翻掉這份判讀最直接的路徑。",
+      "analysis_content": "## The Call\nWSH at home is the side.\nThe market has WSH at -1.5, which implies a 1.5-point win and a 54% win probability. Our projection is +2.0 for WSH (56% to win), a gap of 0.5 points in favour of the cover.\nConverted with measured from 421 games this season, a 0.5-point edge is a 52% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 53%.\n## Season So Far\nWSH is 10-20 (5-8 home, 5-12 away), scoring 108.7 (27th of 30) and allowing 114.9 (20th of 30) for a -6.2 margin (26th of 30), currently on a L1 run. Last out: L 114-119 at BOS, W 108-105 vs NY, L 102-105 at BKN.\nTOR is 12-18, scoring 112.6 (17th of 30) and allowing 112.4 (16th of 30) for a +0.2 margin (17th of 30), on a W2 run. Last out: L 93-106 vs SA, W 115-112 vs GS, W 108-106 vs HOU.\nAgainst the number: WSH 13-15 against the spread (46%); 11 over / 17 under; TOR 13-14 against the spread (48%); 14 over / 13 under.\nHead to head, WSH is 1-2 in the last 3 meetings with an average margin of -6.0 (most recent 2026-02-28: L 125-134).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-12) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — WSH gets 45.7 from the bench to 35.6 (league avg 35.3; WSH 4th vs TOR 15th of 30).\n• **FT%** — WSH converts 77.4% at the line to 72.9% (league avg 77.5%; WSH 16th vs TOR 28th of 30).\nWhere TOR pushes back:\n• **Points allowed** — TOR holds the better number, 111.0 to WSH's 131.8 (league avg 115.8; WSH 28th vs TOR 9th of 30).\n• **Net margin** — TOR holds the better number, +2.0 to WSH's -18.1 (league avg -4.7; WSH 29th vs TOR 8th of 30).\n• **Points off turnovers** — TOR holds the better number, 21.3 to WSH's 17.2 (league avg 17.5; WSH 16th vs TOR 2nd of 30).\nConsistency check: WSH's game margins over this stretch vary by ±9.4 points (one standard deviation) against ±16.2 for TOR; the steadier side is WSH.\n## Schedule & Rest\nWSH has one day off; TOR has one day off.\nWSH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 221.5\nTempo check: this season the two offences combine for 221.3 points and the two defences concede 227.3; on record they attempt 64 threes between them (league pair average 73) with 30 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 222.6 total points against a line of 221.5, 1.1 points above the number. With totals spreading ±17.8 points around the line, that is a 52% probability of the over; published confidence is 58%.\n## Model Track Record\nThis season, published spread picks are 59-77 (43%); at 53%+ confidence they are 48-69; totals are 73-69 (51%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.5 points (52% cover probability), inside normal line noise; TOR's edge in Points allowed (111.0 vs 131.8) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n結論落在主場作戰的 WSH。\n市場開 WSH -1.5，等於預期贏 1.5 分、勝率 54%；模型估 WSH +2.0（勝率 56%），與盤口差 0.5 分，有利於過盤。\n以本季 421 場實際結果量得換算，0.5 分的優勢等於 52% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（53%）。\n## 本季至今\nWSH 戰績 10-20（主 5-8、客 5-12），場均得 108.7（30 隊中第 27）、失 114.9（30 隊中第 20），淨勝 -6.2（30 隊中第 26），目前 L1。近況：客場負 BOS 114-119、主場勝 NY 108-105、客場負 BKN 102-105。\nTOR 戰績 12-18，場均得 112.6（30 隊中第 17）、失 112.4（30 隊中第 16），淨勝 +0.2（30 隊中第 17），目前 W2。近況：主場負 SA 93-106、主場勝 GS 115-112、主場勝 HOU 108-106。\n對盤口表現：WSH 讓分 13 勝 15 負 (46%)；大分 11 次、小分 17 次；TOR 讓分 13 勝 14 負 (48%)；大分 14 次、小分 13 次。\n近 3 次交手 WSH 1 勝 2 負，平均分差 -6.0（最近一次 2026-02-28：負 125-134）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-12）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：WSH 板凳貢獻 45.7 分，對手 35.6（聯盟平均 35.3；WSH 第 4、TOR 第 15／30 隊）。\n• **罰球命中率**：WSH 罰球 77.4%，對手 72.9%（聯盟平均 77.5%；WSH 第 16、TOR 第 28／30 隊）。\nTOR 能反擊的地方：\n• **失分**：TOR 這項較好，111.0 對 WSH 的 131.8（聯盟平均 115.8；WSH 第 28、TOR 第 9／30 隊）。\n• **淨勝分**：TOR 這項較好，+2.0 對 WSH 的 -18.1（聯盟平均 -4.7；WSH 第 29、TOR 第 8／30 隊）。\n• **失誤轉換得分**：TOR 這項較好，21.3 對 WSH 的 17.2（聯盟平均 17.5；WSH 第 16、TOR 第 2／30 隊）。\n穩定度：這段期間 WSH 單場分差的標準差是 ±9.4 分，TOR 是 ±16.2 分；WSH 的表現較穩。\n## 賽程與休息\nWSH 休一天；TOR 休一天。\nWSH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 221.5\n節奏觀察：本季兩隊進攻合計 221.3 分，防守合計失 227.3 分；近況合計每場出手 64 記三分（聯盟兩隊平均 73）、快攻 30 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 222.6，盤口 221.5，高於盤口 1.1 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 52%；公布信心 58%。\n## 模型本季戰績\n本季至今，已發佈讓分 59 勝 77 負（43%）；信心 53% 以上的場次 48 勝 69 負；大小分 73 勝 69 負（51%）。\n## 風險\n坦白說：優勢只有 0.5 分（過盤機率 52%），落在盤口正常波動範圍內；TOR 在失分上的優勢（111.0 對 131.8）是翻掉這份判讀最直接的路徑。",
       "predicted_margin": 2.03,
-      "predicted_total": 221.56,
+      "predicted_total": 222.56,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:29.097589",
+      "created_at": "2026-12-22T09:30:30.954915",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -181359,8 +181359,8 @@
           "raw_margin": 2.0,
           "market_margin": 1.5,
           "edge": 0.5,
-          "pred_total": 221.6,
-          "total_line": 220.5,
+          "pred_total": 222.6,
+          "total_line": 221.5,
           "total_edge": 1.1,
           "total_is_default": false
         },
@@ -181398,7 +181398,7 @@
             69
           ]
         },
-        "generated_at": "2026-12-22T09:00:29",
+        "generated_at": "2026-12-22T09:30:30",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181430,7 +181430,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -1.5,
-        "vegas_total": 220.5,
+        "vegas_total": 221.5,
         "home_team": {
           "code": "WSH",
           "full_name": "Washington Wizards",
@@ -181466,7 +181466,7 @@
       "predicted_total": 229.23,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:34.590723",
+      "created_at": "2026-12-22T09:30:36.578602",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -181790,7 +181790,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T09:00:34",
+        "generated_at": "2026-12-22T09:30:36",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181859,7 +181859,7 @@
       "predicted_total": 218.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:42.332747",
+      "created_at": "2026-12-22T09:30:44.658579",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -182183,7 +182183,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T09:00:42",
+        "generated_at": "2026-12-22T09:30:44",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182239,7 +182239,7 @@
       "predicted_total": 218.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:48.028380",
+      "created_at": "2026-12-22T09:30:50.368311",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -182563,7 +182563,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-22T09:00:48",
+        "generated_at": "2026-12-22T09:30:50",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182619,7 +182619,7 @@
       "predicted_total": 217.91,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:53.708539",
+      "created_at": "2026-12-22T09:30:56.125511",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -182943,7 +182943,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-22T09:00:53",
+        "generated_at": "2026-12-22T09:30:56",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182999,7 +182999,7 @@
       "predicted_total": 228.15,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:00:59.501956",
+      "created_at": "2026-12-22T09:31:02.083870",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -183323,7 +183323,7 @@
             4
           ]
         },
-        "generated_at": "2026-12-22T09:00:59",
+        "generated_at": "2026-12-22T09:31:02",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183379,7 +183379,7 @@
       "predicted_total": 220.11,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:05.137207",
+      "created_at": "2026-12-22T09:31:07.777506",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -183703,7 +183703,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T09:01:05",
+        "generated_at": "2026-12-22T09:31:07",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183759,7 +183759,7 @@
       "predicted_total": 233.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:10.908380",
+      "created_at": "2026-12-22T09:31:13.452840",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -184083,7 +184083,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-22T09:01:10",
+        "generated_at": "2026-12-22T09:31:13",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184139,7 +184139,7 @@
       "predicted_total": 247.04,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:16.733772",
+      "created_at": "2026-12-22T09:31:19.328971",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -184463,7 +184463,7 @@
             3
           ]
         },
-        "generated_at": "2026-12-22T09:01:16",
+        "generated_at": "2026-12-22T09:31:19",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184519,7 +184519,7 @@
       "predicted_total": 226.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:22.364267",
+      "created_at": "2026-12-22T09:31:25.167117",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -184843,7 +184843,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T09:01:22",
+        "generated_at": "2026-12-22T09:31:25",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184899,7 +184899,7 @@
       "predicted_total": 217.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:28.126679",
+      "created_at": "2026-12-22T09:31:30.887121",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -185223,7 +185223,7 @@
             61
           ]
         },
-        "generated_at": "2026-12-22T09:01:28",
+        "generated_at": "2026-12-22T09:31:30",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -185279,7 +185279,7 @@
       "predicted_total": 218.95,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:33.941193",
+      "created_at": "2026-12-22T09:31:36.802432",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-01",
@@ -185603,7 +185603,7 @@
             48
           ]
         },
-        "generated_at": "2026-12-22T09:01:33",
+        "generated_at": "2026-12-22T09:31:36",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -185659,7 +185659,7 @@
       "predicted_total": 227.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:39.611485",
+      "created_at": "2026-12-22T09:31:42.516499",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -185983,7 +185983,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-22T09:01:39",
+        "generated_at": "2026-12-22T09:31:42",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186039,7 +186039,7 @@
       "predicted_total": 236.13,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:45.271369",
+      "created_at": "2026-12-22T09:31:48.229862",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -186363,7 +186363,7 @@
             38
           ]
         },
-        "generated_at": "2026-12-22T09:01:45",
+        "generated_at": "2026-12-22T09:31:48",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186419,7 +186419,7 @@
       "predicted_total": 230.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:50.973796",
+      "created_at": "2026-12-22T09:31:54.012302",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -186743,7 +186743,7 @@
             7
           ]
         },
-        "generated_at": "2026-12-22T09:01:50",
+        "generated_at": "2026-12-22T09:31:54",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186799,7 +186799,7 @@
       "predicted_total": 231.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:01:56.744161",
+      "created_at": "2026-12-22T09:31:59.980310",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -187123,7 +187123,7 @@
             8
           ]
         },
-        "generated_at": "2026-12-22T09:01:56",
+        "generated_at": "2026-12-22T09:31:59",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -187179,7 +187179,7 @@
       "predicted_total": 233.37,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T09:02:02.621810",
+      "created_at": "2026-12-22T09:32:05.787464",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -187503,7 +187503,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-22T09:02:02",
+        "generated_at": "2026-12-22T09:32:05",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
