@@ -17671,7 +17671,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -3.5,
-      "vegas_total": 226.5,
+      "vegas_total": 227.5,
       "home_team": {
         "code": "GS",
         "full_name": "Golden State Warriors",
@@ -18070,8 +18070,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": 1.5,
+      "vegas_total": 216.5,
       "home_team": {
         "code": "NY",
         "full_name": "New York Knicks",
@@ -18095,8 +18095,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -6.5,
+      "vegas_total": 226.5,
       "home_team": {
         "code": "BOS",
         "full_name": "Boston Celtics",
@@ -18120,8 +18120,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -7.5,
+      "vegas_total": 226.5,
       "home_team": {
         "code": "LAL",
         "full_name": "Los Angeles Lakers",
@@ -18145,8 +18145,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": null,
-      "vegas_total": null,
+      "vegas_spread": -3.5,
+      "vegas_total": 225.5,
       "home_team": {
         "code": "MIN",
         "full_name": "Minnesota Timberwolves",
@@ -18170,8 +18170,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": 2.5,
-      "vegas_total": null,
+      "vegas_spread": -1.5,
+      "vegas_total": 236.5,
       "home_team": {
         "code": "GS",
         "full_name": "Golden State Warriors",
@@ -180678,7 +180678,7 @@
       "predicted_total": 219.25,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:23.448782",
+      "created_at": "2026-12-22T09:00:23.464860",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-17",
@@ -181002,7 +181002,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T08:30:23",
+        "generated_at": "2026-12-22T09:00:23",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181074,7 +181074,7 @@
       "predicted_total": 221.56,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:29.082017",
+      "created_at": "2026-12-22T09:00:29.097589",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -181398,7 +181398,7 @@
             69
           ]
         },
-        "generated_at": "2026-12-22T08:30:29",
+        "generated_at": "2026-12-22T09:00:29",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181458,15 +181458,15 @@
       "spread_logic_zh": "AI 預測 GS 贏 3.5 分",
       "line_info": "-3.5",
       "ou_pick": "OVER",
-      "ou_line": 226.5,
+      "ou_line": 227.5,
       "ou_confidence": 62.0,
-      "analysis_content": "## The Call\nGS at home is the side.\nThe market has GS at -3.5, which implies a 3.5-point win and a 60% win probability. Our projection is +3.5 for GS (60% to win), a gap of 0.0 points in favour of the cover.\nConverted with measured from 421 games this season, a 0.0-point edge is a 50% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 50%.\n## Season So Far\nGS is 16-13 (11-2 home, 5-11 away), scoring 113.7 (12th of 30) and allowing 113.4 (17th of 30) for a +0.3 margin (16th of 30), currently on a W1 run. Last out: L 106-129 at IND, L 112-115 at TOR, W 116-101 at MIL.\nDAL is 16-13, scoring 113.1 (15th of 30) and allowing 112.1 (14th of 30) for a +1.0 margin (14th of 30), on a W1 run. Last out: W 124-118 at BKN, L 108-111 at PHI, W 128-107 vs CHI.\nAgainst the number: GS 13-14 against the spread (48%); 13 over / 14 under; DAL 17-9 against the spread (65%); 10 over / 16 under.\nHead to head, GS is 2-1 in the last 3 meetings with an average margin of +2.7 (most recent 2026-03-23: W 137-131).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-17) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — GS gives up 117.3 to 124.3 (league avg 115.8; GS 19th vs DAL 24th of 30).\n• **FG%** — GS shoots 47.1% from the floor to 43.7% (league avg 45.8%; GS 10th vs DAL 26th of 30).\n• **Assists** — GS records 27.3 assists to 25.2 (league avg 25.0; GS 5th vs DAL 12th of 30).\n• **3P%** — GS hits 35.7% from three against 32.9% (league avg 34.9%; GS 11th vs DAL 24th of 30).\nWhere DAL pushes back:\n• **Turnovers** — DAL holds the better number, 11.1 to GS's 14.9 (league avg 13.6; GS 25th vs DAL 1st of 30).\n• **Fast-break points** — DAL holds the better number, 16.1 to GS's 9.7 (league avg 14.2; GS 27th vs DAL 9th of 30).\n• **Rebounds** — DAL holds the better number, 45.0 to GS's 39.2 (league avg 41.9; GS 25th vs DAL 6th of 30).\nConsistency check: GS's game margins over this stretch vary by ±8.8 points (one standard deviation) against ±14.7 for DAL; the steadier side is GS.\n## Schedule & Rest\nGS has one day off; DAL comes in with 2 days of rest.\nThe rest edge belongs to DAL.\nGS has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 226.5\nTempo check: this season the two offences combine for 226.8 points and the two defences concede 225.5; on record they attempt 73 threes between them (league pair average 73) with 26 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 228.2 total points against a line of 226.5, 1.7 points above the number. With totals spreading ±17.8 points around the line, that is a 54% probability of the over; published confidence is 62%.\n## Model Track Record\nThis season, published spread picks are 59-77 (43%); at 50%+ confidence they are 59-77; totals are 73-69 (51%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.0 points (50% cover probability), inside normal line noise; DAL's edge in Turnovers (11.1 vs 14.9) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n數字指向 GS（主場）。\n市場開 GS -3.5，等於預期贏 3.5 分、勝率 60%；模型估 GS +3.5（勝率 60%），與盤口差 0.0 分，有利於過盤。\n以本季 421 場實際結果量得換算，0.0 分的優勢等於 50% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（50%）。\n## 本季至今\nGS 戰績 16-13（主 11-2、客 5-11），場均得 113.7（30 隊中第 12）、失 113.4（30 隊中第 17），淨勝 +0.3（30 隊中第 16），目前 W1。近況：客場負 IND 106-129、客場負 TOR 112-115、客場勝 MIL 116-101。\nDAL 戰績 16-13，場均得 113.1（30 隊中第 15）、失 112.1（30 隊中第 14），淨勝 +1.0（30 隊中第 14），目前 W1。近況：客場勝 BKN 124-118、客場負 PHI 108-111、主場勝 CHI 128-107。\n對盤口表現：GS 讓分 13 勝 14 負 (48%)；大分 13 次、小分 14 次；DAL 讓分 17 勝 9 負 (65%)；大分 10 次、小分 16 次。\n近 3 次交手 GS 2 勝 1 負，平均分差 +2.7（最近一次 2026-03-23：勝 137-131）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-17）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：GS 場均失 117.3 分，對手 124.3（聯盟平均 115.8；GS 第 19、DAL 第 24／30 隊）。\n• **命中率**：GS 命中率 47.1%，對手 43.7%（聯盟平均 45.8%；GS 第 10、DAL 第 26／30 隊）。\n• **助攻**：GS 助攻 27.3 次，對手 25.2（聯盟平均 25.0；GS 第 5、DAL 第 12／30 隊）。\n• **三分命中率**：GS 三分命中 35.7%，對手 32.9%（聯盟平均 34.9%；GS 第 11、DAL 第 24／30 隊）。\nDAL 能反擊的地方：\n• **失誤**：DAL 這項較好，11.1 對 GS 的 14.9（聯盟平均 13.6；GS 第 25、DAL 第 1／30 隊）。\n• **快攻得分**：DAL 這項較好，16.1 對 GS 的 9.7（聯盟平均 14.2；GS 第 27、DAL 第 9／30 隊）。\n• **籃板**：DAL 這項較好，45.0 對 GS 的 39.2（聯盟平均 41.9；GS 第 25、DAL 第 6／30 隊）。\n穩定度：這段期間 GS 單場分差的標準差是 ±8.8 分，DAL 是 ±14.7 分；GS 的表現較穩。\n## 賽程與休息\nGS 休一天；DAL 休了 2 天。\n體能上 DAL 較佔便宜。\nGS 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 226.5\n節奏觀察：本季兩隊進攻合計 226.8 分，防守合計失 225.5 分；近況合計每場出手 73 記三分（聯盟兩隊平均 73）、快攻 26 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 228.2，盤口 226.5，高於盤口 1.7 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 54%；公布信心 62%。\n## 模型本季戰績\n本季至今，已發佈讓分 59 勝 77 負（43%）；信心 50% 以上的場次 59 勝 77 負；大小分 73 勝 69 負（51%）。\n## 風險\n坦白說：優勢只有 0.0 分（過盤機率 50%），落在盤口正常波動範圍內；DAL 在失誤上的優勢（11.1 對 14.9）是翻掉這份判讀最直接的路徑。",
+      "analysis_content": "## The Call\nGS at home is the side.\nThe market has GS at -3.5, which implies a 3.5-point win and a 60% win probability. Our projection is +3.5 for GS (60% to win), a gap of 0.0 points in favour of the cover.\nConverted with measured from 421 games this season, a 0.0-point edge is a 50% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 50%.\n## Season So Far\nGS is 16-13 (11-2 home, 5-11 away), scoring 113.7 (12th of 30) and allowing 113.4 (17th of 30) for a +0.3 margin (16th of 30), currently on a W1 run. Last out: L 106-129 at IND, L 112-115 at TOR, W 116-101 at MIL.\nDAL is 16-13, scoring 113.1 (15th of 30) and allowing 112.1 (14th of 30) for a +1.0 margin (14th of 30), on a W1 run. Last out: W 124-118 at BKN, L 108-111 at PHI, W 128-107 vs CHI.\nAgainst the number: GS 13-14 against the spread (48%); 13 over / 14 under; DAL 17-9 against the spread (65%); 10 over / 16 under.\nHead to head, GS is 2-1 in the last 3 meetings with an average margin of +2.7 (most recent 2026-03-23: W 137-131).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-04-17) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Points allowed** — GS gives up 117.3 to 124.3 (league avg 115.8; GS 19th vs DAL 24th of 30).\n• **FG%** — GS shoots 47.1% from the floor to 43.7% (league avg 45.8%; GS 10th vs DAL 26th of 30).\n• **Assists** — GS records 27.3 assists to 25.2 (league avg 25.0; GS 5th vs DAL 12th of 30).\n• **3P%** — GS hits 35.7% from three against 32.9% (league avg 34.9%; GS 11th vs DAL 24th of 30).\nWhere DAL pushes back:\n• **Turnovers** — DAL holds the better number, 11.1 to GS's 14.9 (league avg 13.6; GS 25th vs DAL 1st of 30).\n• **Fast-break points** — DAL holds the better number, 16.1 to GS's 9.7 (league avg 14.2; GS 27th vs DAL 9th of 30).\n• **Rebounds** — DAL holds the better number, 45.0 to GS's 39.2 (league avg 41.9; GS 25th vs DAL 6th of 30).\nConsistency check: GS's game margins over this stretch vary by ±8.8 points (one standard deviation) against ±14.7 for DAL; the steadier side is GS.\n## Schedule & Rest\nGS has one day off; DAL comes in with 2 days of rest.\nThe rest edge belongs to DAL.\nGS has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 227.5\nTempo check: this season the two offences combine for 226.8 points and the two defences concede 225.5; on record they attempt 73 threes between them (league pair average 73) with 26 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 229.2 total points against a line of 227.5, 1.7 points above the number. With totals spreading ±17.8 points around the line, that is a 54% probability of the over; published confidence is 62%.\n## Model Track Record\nThis season, published spread picks are 59-77 (43%); at 50%+ confidence they are 59-77; totals are 73-69 (51%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.0 points (50% cover probability), inside normal line noise; DAL's edge in Turnovers (11.1 vs 14.9) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n數字指向 GS（主場）。\n市場開 GS -3.5，等於預期贏 3.5 分、勝率 60%；模型估 GS +3.5（勝率 60%），與盤口差 0.0 分，有利於過盤。\n以本季 421 場實際結果量得換算，0.0 分的優勢等於 50% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（50%）。\n## 本季至今\nGS 戰績 16-13（主 11-2、客 5-11），場均得 113.7（30 隊中第 12）、失 113.4（30 隊中第 17），淨勝 +0.3（30 隊中第 16），目前 W1。近況：客場負 IND 106-129、客場負 TOR 112-115、客場勝 MIL 116-101。\nDAL 戰績 16-13，場均得 113.1（30 隊中第 15）、失 112.1（30 隊中第 14），淨勝 +1.0（30 隊中第 14），目前 W1。近況：客場勝 BKN 124-118、客場負 PHI 108-111、主場勝 CHI 128-107。\n對盤口表現：GS 讓分 13 勝 14 負 (48%)；大分 13 次、小分 14 次；DAL 讓分 17 勝 9 負 (65%)；大分 10 次、小分 16 次。\n近 3 次交手 GS 2 勝 1 負，平均分差 +2.7（最近一次 2026-03-23：勝 137-131）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-17）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失分**：GS 場均失 117.3 分，對手 124.3（聯盟平均 115.8；GS 第 19、DAL 第 24／30 隊）。\n• **命中率**：GS 命中率 47.1%，對手 43.7%（聯盟平均 45.8%；GS 第 10、DAL 第 26／30 隊）。\n• **助攻**：GS 助攻 27.3 次，對手 25.2（聯盟平均 25.0；GS 第 5、DAL 第 12／30 隊）。\n• **三分命中率**：GS 三分命中 35.7%，對手 32.9%（聯盟平均 34.9%；GS 第 11、DAL 第 24／30 隊）。\nDAL 能反擊的地方：\n• **失誤**：DAL 這項較好，11.1 對 GS 的 14.9（聯盟平均 13.6；GS 第 25、DAL 第 1／30 隊）。\n• **快攻得分**：DAL 這項較好，16.1 對 GS 的 9.7（聯盟平均 14.2；GS 第 27、DAL 第 9／30 隊）。\n• **籃板**：DAL 這項較好，45.0 對 GS 的 39.2（聯盟平均 41.9；GS 第 25、DAL 第 6／30 隊）。\n穩定度：這段期間 GS 單場分差的標準差是 ±8.8 分，DAL 是 ±14.7 分；GS 的表現較穩。\n## 賽程與休息\nGS 休一天；DAL 休了 2 天。\n體能上 DAL 較佔便宜。\nGS 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 227.5\n節奏觀察：本季兩隊進攻合計 226.8 分，防守合計失 225.5 分；近況合計每場出手 73 記三分（聯盟兩隊平均 73）、快攻 26 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 229.2，盤口 227.5，高於盤口 1.7 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 54%；公布信心 62%。\n## 模型本季戰績\n本季至今，已發佈讓分 59 勝 77 負（43%）；信心 50% 以上的場次 59 勝 77 負；大小分 73 勝 69 負（51%）。\n## 風險\n坦白說：優勢只有 0.0 分（過盤機率 50%），落在盤口正常波動範圍內；DAL 在失誤上的優勢（11.1 對 14.9）是翻掉這份判讀最直接的路徑。",
       "predicted_margin": 3.52,
-      "predicted_total": 228.23,
+      "predicted_total": 229.23,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:34.721197",
+      "created_at": "2026-12-22T09:00:34.590723",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -181751,8 +181751,8 @@
           "raw_margin": 3.5,
           "market_margin": 3.5,
           "edge": 0.0,
-          "pred_total": 228.2,
-          "total_line": 226.5,
+          "pred_total": 229.2,
+          "total_line": 227.5,
           "total_edge": 1.7,
           "total_is_default": false
         },
@@ -181790,7 +181790,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T08:30:34",
+        "generated_at": "2026-12-22T09:00:34",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -181823,7 +181823,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -3.5,
-        "vegas_total": 226.5,
+        "vegas_total": 227.5,
         "home_team": {
           "code": "GS",
           "full_name": "Golden State Warriors",
@@ -181859,7 +181859,7 @@
       "predicted_total": 218.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:42.220358",
+      "created_at": "2026-12-22T09:00:42.332747",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -182183,7 +182183,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T08:30:42",
+        "generated_at": "2026-12-22T09:00:42",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182239,7 +182239,7 @@
       "predicted_total": 218.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:47.681789",
+      "created_at": "2026-12-22T09:00:48.028380",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -182563,7 +182563,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-22T08:30:47",
+        "generated_at": "2026-12-22T09:00:48",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182619,7 +182619,7 @@
       "predicted_total": 217.91,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:53.162300",
+      "created_at": "2026-12-22T09:00:53.708539",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -182943,7 +182943,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-22T08:30:53",
+        "generated_at": "2026-12-22T09:00:53",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -182999,7 +182999,7 @@
       "predicted_total": 228.15,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:30:59.200895",
+      "created_at": "2026-12-22T09:00:59.501956",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -183323,7 +183323,7 @@
             4
           ]
         },
-        "generated_at": "2026-12-22T08:30:59",
+        "generated_at": "2026-12-22T09:00:59",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183379,7 +183379,7 @@
       "predicted_total": 220.11,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:04.816334",
+      "created_at": "2026-12-22T09:01:05.137207",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -183703,7 +183703,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-22T08:31:04",
+        "generated_at": "2026-12-22T09:01:05",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -183759,7 +183759,7 @@
       "predicted_total": 233.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:10.447425",
+      "created_at": "2026-12-22T09:01:10.908380",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-03",
@@ -184083,7 +184083,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-22T08:31:10",
+        "generated_at": "2026-12-22T09:01:10",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184139,7 +184139,7 @@
       "predicted_total": 247.04,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:16.027251",
+      "created_at": "2026-12-22T09:01:16.733772",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-14",
@@ -184463,7 +184463,7 @@
             3
           ]
         },
-        "generated_at": "2026-12-22T08:31:16",
+        "generated_at": "2026-12-22T09:01:16",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184519,7 +184519,7 @@
       "predicted_total": 226.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:21.604089",
+      "created_at": "2026-12-22T09:01:22.364267",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -184843,7 +184843,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-22T08:31:21",
+        "generated_at": "2026-12-22T09:01:22",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -184899,7 +184899,7 @@
       "predicted_total": 217.65,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:27.088068",
+      "created_at": "2026-12-22T09:01:28.126679",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -185223,7 +185223,7 @@
             61
           ]
         },
-        "generated_at": "2026-12-22T08:31:27",
+        "generated_at": "2026-12-22T09:01:28",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -185279,7 +185279,7 @@
       "predicted_total": 218.95,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:32.735768",
+      "created_at": "2026-12-22T09:01:33.941193",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-01",
@@ -185603,7 +185603,7 @@
             48
           ]
         },
-        "generated_at": "2026-12-22T08:31:32",
+        "generated_at": "2026-12-22T09:01:33",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -185659,7 +185659,7 @@
       "predicted_total": 227.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:38.249249",
+      "created_at": "2026-12-22T09:01:39.611485",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-27",
@@ -185983,7 +185983,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-22T08:31:38",
+        "generated_at": "2026-12-22T09:01:39",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186039,7 +186039,7 @@
       "predicted_total": 236.13,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:43.734186",
+      "created_at": "2026-12-22T09:01:45.271369",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -186363,7 +186363,7 @@
             38
           ]
         },
-        "generated_at": "2026-12-22T08:31:43",
+        "generated_at": "2026-12-22T09:01:45",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186419,7 +186419,7 @@
       "predicted_total": 230.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:49.278776",
+      "created_at": "2026-12-22T09:01:50.973796",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-25",
@@ -186743,7 +186743,7 @@
             7
           ]
         },
-        "generated_at": "2026-12-22T08:31:49",
+        "generated_at": "2026-12-22T09:01:50",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -186799,7 +186799,7 @@
       "predicted_total": 231.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:31:54.827374",
+      "created_at": "2026-12-22T09:01:56.744161",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -187123,7 +187123,7 @@
             8
           ]
         },
-        "generated_at": "2026-12-22T08:31:54",
+        "generated_at": "2026-12-22T09:01:56",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -187179,7 +187179,7 @@
       "predicted_total": 233.37,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-22T08:32:00.543857",
+      "created_at": "2026-12-22T09:02:02.621810",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -187503,7 +187503,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-22T08:32:00",
+        "generated_at": "2026-12-22T09:02:02",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
