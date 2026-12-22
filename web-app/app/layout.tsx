@@ -5,6 +5,16 @@ import { Providers } from "./providers";
 export const metadata: Metadata = {
   title: "Edge Analytics | AI Sports Prediction",
   description: "Find the Value. Beat the Odds. Daily AI-driven sports betting analysis.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.png", type: "image/png", sizes: "64x64" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png?v=1", sizes: "180x180", type: "image/png" }],
+  },
+  appleWebApp: {
+    title: "EdgeAnalytics",
+  },
 };
 
 export default function RootLayout({
