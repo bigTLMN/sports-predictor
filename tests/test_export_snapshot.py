@@ -40,6 +40,31 @@ class ExportSnapshotTests(unittest.TestCase):
         finally:
             os.unlink(path)
 
+    def test_snapshot_allows_unpublished_recommendation_fields(self):
+        conn = store.connect(os.path.join(tempfile.mkdtemp(), "nba.sqlite"))
+        home = store.upsert_team(conn, "NYK", "Knicks", "New York Knicks", "h2", 3)
+        away = store.upsert_team(conn, "BKN", "Nets", "Brooklyn Nets", "a2", 4)
+        match_id = store.upsert_match(conn, {
+            "date": "2026-10-19", "start_time": "2026-10-19T23:00:00Z",
+            "home_team_id": home, "away_team_id": away, "status": "STATUS_SCHEDULED",
+            "home_score": 0, "away_score": 0, "period_scores": None,
+            "vegas_spread": None, "vegas_total": None,
+        })
+        store.upsert_pick(conn, {
+            "match_id": match_id, "recommended_team_id": None, "confidence_score": None,
+            "spread_logic": "", "spread_logic_zh": "", "line_info": "",
+            "ou_pick": None, "ou_line": None, "ou_confidence": None,
+            "analysis_content": "a", "analysis_content_zh": "甲",
+            "predicted_margin": 1.0, "predicted_total": 220.0, "created_at": "2026-10-18T00:00:00",
+        })
+        snap = store.export_snapshot(conn)
+        pick = next(p for p in snap["picks"] if p["match_id"] == match_id)
+        self.assertIsNone(pick["recommended_team_id"])
+        self.assertIsNone(pick["recommended_team"])
+        self.assertIsNone(pick["ou_pick"])
+        self.assertIsNone(pick["ou_line"])
+        self.assertIsNone(pick["ou_confidence"])
+
 
 if __name__ == "__main__":
     unittest.main()

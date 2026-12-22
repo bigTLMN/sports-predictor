@@ -1,12 +1,24 @@
+import json
 import pandas as pd
 import joblib
 import os
 import numpy as np
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from typing import Optional, Tuple
 import sqlite_store
 import insight_writer
+import pipeline_rules
 from nba_schedule_features import b2b_before_game, load_schedule_for_b2b
+
+try:
+    import bplus_model
+except Exception:
+    bplus_model = None
+
+try:
+    import nba_injury_report
+except Exception:
+    nba_injury_report = None
 
 # ==========================================
 # 設定：只預測未來 1 天 (配合 CI/CD 每日執行)
@@ -244,6 +256,7 @@ def get_latest_stats():
         return {}
 
 def upcoming_matches(conn, start_iso, end_iso):
+    """Date-range candidate lookup. Callers still apply lock/status filters."""
     rows = conn.execute(
         """
         SELECT m.*, h.code AS home_code, h.nba_team_id AS home_nba,
@@ -291,10 +304,370 @@ def prepare_features(h_id, a_id, stats, b2b_h=0, b2b_a=0):
     # 回傳：Spread特徵, Total特徵, 原始Diff
     return df[features_spread], df[features_total], df
 
+def _load_bplus_runtime(conn):
+    """Load B+ artifact and strict < t history. Failures return empty runtime."""
+    runtime = {"artifact": None, "history": None, "state": None, "player_stats": {}}
+    if bplus_model is None:
+        return runtime
+    try:
+        runtime["artifact"] = bplus_model.load_bplus("model_bplus.pkl")
+    except Exception as e:
+        print(f"⚠️ B+ model load failed ({e}); using legacy spread/total models.")
+        runtime["artifact"] = None
+    try:
+        history, _train = bplus_model.load_history_from_sqlite_and_csv(
+            conn, include_training_rows=False
+        )
+        runtime["history"] = history
+    except Exception as e:
+        print(f"⚠️ B+ history load failed ({e}); injury/Elo features default to warmup zeros.")
+        runtime["history"] = pd.DataFrame()
+    if nba_injury_report is not None:
+        try:
+            nba_injury_report.clear_report_cache()
+        except Exception:
+            pass
+        try:
+            runtime["player_stats"] = nba_injury_report.load_player_stats()
+        except Exception:
+            runtime["player_stats"] = {}
+    return runtime
+
+
+def _parse_pick_facts(raw):
+    if isinstance(raw, dict):
+        return raw
+    if isinstance(raw, str) and raw.strip():
+        try:
+            parsed = json.loads(raw)
+        except ValueError:
+            return None
+        return parsed if isinstance(parsed, dict) else None
+    return None
+
+
+def _out_players_for_team(out_players, team_code):
+    if not isinstance(out_players, dict) or not team_code:
+        return []
+    target = str(team_code).strip().upper()
+    if nba_injury_report is not None:
+        target = nba_injury_report.canonical_team_code(team_code) or target
+    names = []
+    for key, value in out_players.items():
+        key_code = str(key).strip().upper()
+        if nba_injury_report is not None:
+            key_code = nba_injury_report.canonical_team_code(key) or key_code
+        if key_code != target and str(key).strip().upper() != str(team_code).strip().upper():
+            continue
+        if isinstance(value, dict):
+            names.extend(str(item) for item in value.keys())
+        elif isinstance(value, (list, tuple, set)):
+            names.extend(str(item) for item in value)
+        elif value:
+            names.append(str(value))
+    return names
+
+
+def _coerce_utc(value):
+    if value in (None, ""):
+        return None
+    if isinstance(value, datetime):
+        return pipeline_rules.ensure_utc(value)
+    if hasattr(value, "to_pydatetime"):
+        try:
+            return pipeline_rules.ensure_utc(value.to_pydatetime())
+        except Exception:
+            return None
+    return pipeline_rules.parse_utc(value)
+
+
+def _row_value(row, key, index):
+    if hasattr(row, "keys"):
+        return row[key]
+    return row[index]
+
+
+def _match_table_columns(conn):
+    try:
+        rows = conn.execute("PRAGMA table_info(matches)").fetchall()
+    except Exception:
+        return set()
+    names = set()
+    for row in rows:
+        if hasattr(row, "keys"):
+            names.add(row["name"])
+        else:
+            names.add(row[1])
+    return names
+
+
+def _is_date_only(value):
+    text = str(value or "").strip()
+    if len(text) != 10:
+        return False
+    try:
+        datetime.strptime(text, "%Y-%m-%d")
+    except ValueError:
+        return False
+    return True
+
+
+def _same_match_id(row_id, match_id):
+    if match_id is None or row_id is None:
+        return False
+    try:
+        return int(row_id) == int(match_id)
+    except (TypeError, ValueError):
+        return str(row_id) == str(match_id)
+
+
+def _load_prior_out_records(conn, home_code, away_code, match_time, match_id=None):
+    """Load each team's prior Out list and the earlier game time it came from."""
+    prior = {str(home_code): [], str(away_code): []}
+    prior_times = {str(home_code): None, str(away_code): None}
+    if conn is None or not match_time:
+        return prior, prior_times
+    cutoff_utc = _coerce_utc(match_time)
+    if cutoff_utc is None:
+        return prior, prior_times
+    columns = _match_table_columns(conn)
+    start_time_select = "m.start_time" if "start_time" in columns else "NULL AS start_time"
+    try:
+        rows = conn.execute(
+            f"""
+            SELECT p.analysis_facts, m.id, {start_time_select}, m.date,
+                   h.code AS home_code, a.code AS away_code
+            FROM matches m
+            JOIN teams h ON h.id = m.home_team_id
+            JOIN teams a ON a.id = m.away_team_id
+            JOIN aggregated_picks p ON p.match_id = m.id
+            WHERE p.analysis_facts IS NOT NULL
+            """
+        ).fetchall()
+    except Exception:
+        rows = []
+
+    wanted = {str(code) for code in (home_code, away_code) if code}
+    best = {}
+    for row in rows:
+        row_id = _row_value(row, "id", 1)
+        if _same_match_id(row_id, match_id):
+            continue
+        start_time = _row_value(row, "start_time", 2)
+        date = _row_value(row, "date", 3)
+        chosen = start_time or date
+        if _is_date_only(chosen):
+            row_date = datetime.strptime(str(chosen).strip(), "%Y-%m-%d").date()
+            if row_date >= cutoff_utc.date():
+                continue
+        row_dt = _coerce_utc(chosen)
+        if row_dt is None or not (row_dt < cutoff_utc):
+            continue
+        home = str(_row_value(row, "home_code", 4) or "")
+        away = str(_row_value(row, "away_code", 5) or "")
+        facts = _parse_pick_facts(_row_value(row, "analysis_facts", 0))
+        bplus = facts.get("bplus") if isinstance(facts, dict) else None
+        if not isinstance(bplus, dict) or bplus.get("injury_source") != "nba_official_pdf":
+            continue
+        out_players = bplus.get("out_players")
+        prior_time = start_time or date
+        for code in (home, away):
+            if code not in wanted:
+                continue
+            current = best.get(code)
+            if current is None or row_dt > current[0]:
+                best[code] = (row_dt, _out_players_for_team(out_players, code), prior_time)
+
+    for code in wanted:
+        chosen = best.get(code)
+        if chosen is None:
+            continue
+        prior[code] = chosen[1]
+        prior_times[code] = chosen[2]
+    return prior, prior_times
+
+
+def _load_prior_out_players(conn, home_code, away_code, match_time, match_id=None):
+    """Load each team's Out/Doubtful list from its most recent earlier pick."""
+    prior, _prior_times = _load_prior_out_records(
+        conn, home_code, away_code, match_time, match_id=match_id
+    )
+    return prior
+
+
+def _batch_record_for_team(batch_out_players, team_code):
+    if not batch_out_players or not team_code:
+        return None
+    key = str(team_code)
+    if key in batch_out_players:
+        return batch_out_players[key]
+    if nba_injury_report is not None:
+        canon = nba_injury_report.canonical_team_code(team_code)
+        if canon and canon in batch_out_players:
+            return batch_out_players[canon]
+        target = canon or key.strip().upper()
+        for stored, record in batch_out_players.items():
+            stored_code = nba_injury_report.canonical_team_code(stored) or str(stored).strip().upper()
+            if stored_code == target:
+                return record
+    return None
+
+
+def _merge_batch_prior_out_players(
+    prior, prior_times, batch_out_players, home_code, away_code, match_time
+):
+    """Prefer in-batch official outs when they are newer than the SQLite prior."""
+    merged = dict(prior or {})
+    match_dt = _coerce_utc(match_time)
+    if match_dt is None or not batch_out_players:
+        return merged
+    times = prior_times if isinstance(prior_times, dict) else {}
+    for code in (home_code, away_code):
+        if not code:
+            continue
+        record = _batch_record_for_team(batch_out_players, code)
+        if not record:
+            continue
+        game_dt, names = record
+        game_dt = _coerce_utc(game_dt)
+        if game_dt is None or not (game_dt < match_dt):
+            continue
+        db_dt = _coerce_utc(times.get(str(code)))
+        if db_dt is None or game_dt >= db_dt:
+            merged[str(code)] = list(names or [])
+    return merged
+
+
+def _remember_batch_out_players(
+    batch_out_players, home_code, away_code, match_time, injury_source, injury_feats
+):
+    if batch_out_players is None or injury_source != "nba_official_pdf":
+        return
+    if _is_date_only(match_time):
+        return
+    match_dt = _coerce_utc(match_time)
+    if match_dt is None:
+        return
+    current = _current_out_players(injury_feats, home_code, away_code)
+    if home_code:
+        batch_out_players[str(home_code)] = (match_dt, list(current.get(str(home_code)) or []))
+    if away_code:
+        batch_out_players[str(away_code)] = (match_dt, list(current.get(str(away_code)) or []))
+
+
+def _current_out_players(injury_feats, home_code, away_code):
+    feats = injury_feats if isinstance(injury_feats, dict) else {}
+    return {
+        str(home_code): list(feats.get("home_out_players") or []),
+        str(away_code): list(feats.get("away_out_players") or []),
+    }
+
+
+def _has_valid_out_players(out_players):
+    if not isinstance(out_players, dict) or not out_players:
+        return False
+    for value in out_players.values():
+        names = []
+        if isinstance(value, dict):
+            names = list(value.keys())
+        elif isinstance(value, (list, tuple, set)):
+            names = list(value)
+        elif value:
+            names = [value]
+        if any(str(name).strip() for name in names):
+            return True
+    return False
+
+
+def _saved_official_bplus(conn, match_id):
+    """Return saved official B+ injury facts for this match, if still usable."""
+    if conn is None or match_id is None:
+        return None
+    try:
+        row = conn.execute(
+            "SELECT analysis_facts FROM aggregated_picks WHERE match_id=?",
+            (match_id,),
+        ).fetchone()
+    except Exception:
+        return None
+    if not row:
+        return None
+    facts = _parse_pick_facts(_row_value(row, "analysis_facts", 0))
+    bplus = facts.get("bplus") if isinstance(facts, dict) else None
+    if not isinstance(bplus, dict) or bplus.get("injury_source") != "nba_official_pdf":
+        return None
+    out_players = bplus.get("out_players")
+    if not _has_valid_out_players(out_players):
+        return None
+    return {
+        "injury_source": "nba_official_pdf",
+        "out_players": out_players,
+    }
+
+
+def _preserve_saved_official_injury(conn, match, injury_source, injury_feats):
+    """Keep a prior official PDF result when the current fetch is unavailable."""
+    if injury_source != "fallback_unavailable":
+        return injury_source, injury_feats, None
+    saved = _saved_official_bplus(conn, match.get("id") if isinstance(match, dict) else None)
+    if saved is None:
+        return injury_source, injury_feats, None
+    home_code = ((match.get("home_team") or {}).get("code") if isinstance(match, dict) else None)
+    away_code = ((match.get("away_team") or {}).get("code") if isinstance(match, dict) else None)
+    feats = dict(injury_feats) if isinstance(injury_feats, dict) else {}
+    feats["injury_source"] = "nba_official_pdf"
+    feats["home_out_players"] = _out_players_for_team(saved["out_players"], home_code)
+    feats["away_out_players"] = _out_players_for_team(saved["out_players"], away_code)
+    return "nba_official_pdf", feats, saved["out_players"]
+
+
+def _bplus_injury_features(
+    match, home_code, away_code, as_of, player_stats=None, conn=None, prior_out_players=None
+):
+    if nba_injury_report is None:
+        return {"injury_source": "fallback_unavailable"}
+    try:
+        tip = pipeline_rules.parse_utc(match.get("start_time")) or pipeline_rules.parse_utc(match.get("date"))
+        if tip is None:
+            return {"injury_source": "fallback_unavailable"}
+        stats = player_stats
+        if stats is None:
+            try:
+                stats = nba_injury_report.load_player_stats()
+            except Exception:
+                stats = {}
+        if prior_out_players is None:
+            prior_out_players = _load_prior_out_players(
+                conn,
+                home_code,
+                away_code,
+                match.get("start_time") or match.get("date"),
+                match_id=match.get("id"),
+            )
+        return nba_injury_report.get_pregame_injuries(
+            tip,
+            home_code,
+            away_code,
+            as_of_utc=as_of,
+            player_stats=stats,
+            prior_out_players=prior_out_players,
+        )
+    except Exception:
+        return {"injury_source": "fallback_unavailable"}
+
+
+def _attach_bplus_facts(analysis_facts, meta):
+    facts = analysis_facts if isinstance(analysis_facts, dict) else {}
+    facts = dict(facts)
+    facts["bplus"] = meta
+    return facts
+
+
 def run():
     conn = sqlite_store.connect()
     stats = get_latest_stats()
     if not stats: return
+    bplus_runtime = _load_bplus_runtime(conn)
 
     try:
         sched_df = load_schedule_for_b2b()
@@ -308,7 +681,7 @@ def run():
         print(f"⚠️ Team log load failed ({e}); analysis falls back to season form only.")
         team_logs = pd.DataFrame()
 
-    now = datetime.utcnow()
+    now = datetime.now(timezone.utc)
     today_iso = now.strftime("%Y-%m-%d")
     try:
         league_ctx = {
@@ -321,11 +694,12 @@ def run():
     except Exception as e:
         print(f"⚠️ League context failed ({e}); analysis omits league ranks.")
         league_ctx, base_record = {}, {}
-    end_date = now + timedelta(days=PREDICT_DAYS)
-    
-    print(f"📅 抓取賽程範圍: {now.strftime('%Y-%m-%d')} 至 {end_date.strftime('%Y-%m-%d')}")
+    start_date, end_date = pipeline_rules.candidate_date_bounds(now, PREDICT_DAYS)
+    lock_mins = pipeline_rules.lock_minutes()
 
-    matches = upcoming_matches(conn, now.isoformat(), end_date.isoformat())
+    print(f"📅 抓取賽程範圍: {start_date} 至 {end_date}（鎖盤 {lock_mins} 分鐘）")
+
+    matches = upcoming_matches(conn, start_date, end_date)
 
     if not matches:
         print("📭 無比賽。")
@@ -333,14 +707,17 @@ def run():
 
     print(f"🤖 準備掃描 {len(matches)} 場比賽...")
     picks = []
+    batch_out_players = {}
     
     for m in matches:
         try:
-            # 狀態檢查
+            # 狀態檢查：已完賽／進行中不更新。鎖盤：開賽前 LOCK_MINUTES 起凍結。
             finished_statuses = ['STATUS_FINAL', 'STATUS_FINISHED', 'Final', 'STATUS_IN_PROGRESS']
             is_finished = m.get('status') in finished_statuses
             
             if is_finished and not CHEAT_MODE:
+                continue
+            if not pipeline_rules.is_before_lock(m, now, lock_mins):
                 continue
 
             h_id = int(m['home_team']['nba_team_id'])
@@ -364,23 +741,87 @@ def run():
             raw_vegas_spread = m.get("vegas_spread")
             vegas_total = m.get("vegas_total")
 
-            # 盤口 shrinkage：僅在有有效讓分時拉近模型與市場
-            if (
-                raw_vegas_spread is not None
-                and MARGIN_SHRINK_WEIGHT > 0.0
-                and abs(float(raw_vegas_spread)) > 1e-6
-            ):
-                market_home_margin = -float(raw_vegas_spread)
-                w = MARGIN_SHRINK_WEIGHT
-                pred_margin = (1.0 - w) * pred_margin + w * market_home_margin
+            spread_source = "legacy"
+            total_source = "legacy"
+            injury_source = "fallback_unavailable"
+            injury_feats = {}
+            bplus_pred = None
+            artifact = bplus_runtime.get("artifact")
+            history = bplus_runtime.get("history")
+            if artifact and history is not None and bplus_model is not None:
+                try:
+                    home_code = m["home_team"]["code"]
+                    away_code = m["away_team"]["code"]
+                    prior_match_time = m.get("start_time") or m.get("date")
+                    prior_out_players, prior_times = _load_prior_out_records(
+                        conn, home_code, away_code, prior_match_time, match_id=m.get("id")
+                    )
+                    prior_out_players = _merge_batch_prior_out_players(
+                        prior_out_players,
+                        prior_times,
+                        batch_out_players,
+                        home_code,
+                        away_code,
+                        prior_match_time,
+                    )
+                    injury_feats = _bplus_injury_features(
+                        m, home_code, away_code, now,
+                        player_stats=bplus_runtime.get("player_stats"),
+                        conn=conn,
+                        prior_out_players=prior_out_players,
+                    )
+                    injury_source = injury_feats.get("injury_source", "fallback_unavailable")
+                    _remember_batch_out_players(
+                        batch_out_players,
+                        home_code,
+                        away_code,
+                        prior_match_time,
+                        injury_source,
+                        injury_feats,
+                    )
+                    game_dt = pipeline_rules.parse_utc(m.get("start_time")) or match_time.to_pydatetime()
+                    state = bplus_model.build_state_before(history, game_dt)
+                    features = bplus_model.build_pregame_features_from_state(
+                        state,
+                        m["home_team"]["code"],
+                        m["away_team"]["code"],
+                        game_dt,
+                        pipeline_rules.real_line(raw_vegas_spread),
+                        pipeline_rules.real_line(vegas_total),
+                        injury_feats,
+                    )
+                    bplus_pred = bplus_model.predict_bplus(artifact, features)
+                except Exception as e:
+                    print(f"⚠️ B+ inference failed for match {m['id']} ({e}); using legacy models.")
+                    bplus_pred = None
 
-            vegas_spread = float(raw_vegas_spread) if raw_vegas_spread is not None else 0.0
-            total_is_default = vegas_total is None
-            if vegas_total is None:
-                vegas_total = 225.0
+            if bplus_pred and bplus_pred.get("pred_margin") is not None:
+                pred_margin = float(bplus_pred["pred_margin"])
+                raw_pred_margin = pred_margin
+                spread_source = "bplus"
+            else:
+                # 盤口 shrinkage：僅在有有效讓分時拉近模型與市場
+                shrink_spread = pipeline_rules.real_line(raw_vegas_spread)
+                if (
+                    shrink_spread is not None
+                    and MARGIN_SHRINK_WEIGHT > 0.0
+                    and abs(shrink_spread) > 1e-6
+                ):
+                    market_home_margin = -float(shrink_spread)
+                    w = MARGIN_SHRINK_WEIGHT
+                    pred_margin = (1.0 - w) * pred_margin + w * market_home_margin
 
-            # 邏輯核心
-            cutoff = vegas_spread * -1
+            if bplus_pred and bplus_pred.get("pred_total") is not None:
+                pred_total = float(bplus_pred["pred_total"])
+                total_source = "bplus"
+
+            spread_line = pipeline_rules.real_line(raw_vegas_spread)
+            total_fields = pipeline_rules.total_pick_fields(vegas_total, pred_total)
+            total_is_default = total_fields["ou_line"] is None
+            insight_total = total_fields["vegas_total"]
+
+            # 邏輯核心：缺真實讓分盤口時不選邊；0.0 平盤仍是有效盤口。
+            cutoff = (spread_line * -1) if spread_line is not None else 0.0
             if pred_margin > cutoff: 
                 rec_id = m['home_team_id']
                 rec_code = m['home_team']['code']
@@ -393,15 +834,25 @@ def run():
                 diff = abs(pred_margin - cutoff)
 
             conf = min(50 + int(diff * 4), 95)
-            ou_pick = "OVER" if pred_total > vegas_total else "UNDER"
-            ou_conf = min(50 + int(abs(pred_total - vegas_total) * 3), 90)
+            if spread_source == "bplus" and bplus_pred and bplus_pred.get("spread_confidence") is not None:
+                conf = int(bplus_pred["spread_confidence"])
+            ou_pick = total_fields["ou_pick"]
+            ou_conf = total_fields["ou_confidence"]
+            if total_source == "bplus" and bplus_pred and bplus_pred.get("ou_confidence") is not None:
+                ou_conf = int(bplus_pred["ou_confidence"])
 
-            vs = float(vegas_spread)
-            withhold_spread = (
-                not SPREAD_POLICY_B_DISABLE
-                and _is_recommended_underdog(vs, rec_id, m["home_team_id"])
-                and abs(vs) >= SPREAD_POLICY_B_MIN_ABS_LINE
+            spread_fields = pipeline_rules.spread_pick_fields(
+                raw_spread=raw_vegas_spread,
+                pred_margin=pred_margin,
+                home_team_id=m["home_team_id"],
+                away_team_id=m["away_team_id"],
+                spread_confidence=conf,
+                ou_confidence=ou_conf,
+                policy_b_disable=SPREAD_POLICY_B_DISABLE,
+                policy_b_min_abs_line=SPREAD_POLICY_B_MIN_ABS_LINE,
             )
+            withhold_spread = bool(spread_fields["withhold_spread"])
+            vs = spread_fields["vegas_spread"]
 
             is_rec_home = (rec_id == m['home_team_id'])
             my_proj_margin = pred_margin if is_rec_home else -pred_margin
@@ -427,13 +878,14 @@ def run():
                     "rec_db_id": rec_id, "opp_db_id": opp_id,
                     "league": dict(league_ctx, record=record),
                     "rec_is_home": is_rec_home, "home_code": m['home_team']['code'],
-                    "vegas_spread": raw_vegas_spread, "vegas_total": vegas_total,
+                    "vegas_spread": spread_line, "vegas_total": insight_total,
                     "total_is_default": total_is_default,
                     "pred_margin_rec": my_proj_margin,
                     "raw_margin_rec": raw_pred_margin if is_rec_home else -raw_pred_margin,
                     "pred_total": pred_total, "ou_pick": ou_pick,
                     "confidence": conf, "ou_confidence": ou_conf,
                     "withhold_spread": withhold_spread,
+                    "missing_spread": not spread_fields["has_spread_line"],
                     "rec_form": rec_form, "opp_form": opp_form,
                     "rec_profile": insight_writer.team_profile(team_logs, rec_nba),
                     "opp_profile": insight_writer.team_profile(team_logs, opp_nba),
@@ -446,7 +898,34 @@ def run():
                 analysis_text_en, analysis_text_zh = generate_insight_bilingual(
                     rec_code, opp_code, is_rec_home, raw_df,
                 )
-                analysis_facts = None
+                analysis_facts = pipeline_rules.insight_failure_analysis_facts(total_is_default)
+
+            injury_source, injury_feats, preserved_out_players = _preserve_saved_official_injury(
+                conn, m, injury_source, injury_feats
+            )
+            if preserved_out_players is not None:
+                _remember_batch_out_players(
+                    batch_out_players,
+                    m["home_team"]["code"],
+                    m["away_team"]["code"],
+                    m.get("start_time") or m.get("date"),
+                    injury_source,
+                    injury_feats,
+                )
+
+            analysis_facts = _attach_bplus_facts(analysis_facts, {
+                "model_version": (artifact or {}).get("model_version") if artifact else None,
+                "injury_source": injury_source,
+                "spread_source": spread_source,
+                "total_source": total_source,
+                "out_players": (
+                    preserved_out_players
+                    if preserved_out_players is not None
+                    else _current_out_players(
+                        injury_feats, m["home_team"]["code"], m["away_team"]["code"]
+                    )
+                ),
+            })
 
             if my_proj_margin > 0:
                 logic_str_en = f"AI projects {rec_code} to win by {abs(my_proj_margin):.1f} pts"
@@ -455,30 +934,42 @@ def run():
                 logic_str_en = f"AI projects {rec_code} to lose by {abs(my_proj_margin):.1f} pts"
                 logic_str_zh = f"AI 預測 {rec_code} 輸 {abs(my_proj_margin):.1f} 分"
 
-            if withhold_spread:
+            if not spread_fields["has_spread_line"]:
+                line_info_val = ""
+                spread_logic_out_en = spread_fields["spread_logic"]
+                spread_logic_out_zh = spread_fields["spread_logic_zh"]
+                confidence_out = spread_fields["confidence_score"]
+                published_rec_id = None
+                print(
+                    f"   -> {m['away_team']['code']} @ {m['home_team']['code']}: "
+                    f"缺讓分盤口，不發佈讓分"
+                )
+            elif withhold_spread:
                 line_info_val = ""
                 spread_logic_out_en = "Spread pick withheld (large underdog filter)."
                 spread_logic_out_zh = "因大受讓政策，本場不發佈讓分建議。"
                 confidence_out = ou_conf
+                published_rec_id = spread_fields["recommended_team_id"]
                 print(
                     f"   -> {m['away_team']['code']} @ {m['home_team']['code']}: "
                     f"政策B 不發佈讓分 [{rec_code}] |line|={abs(vs):.1f}，仍更新 O/U"
                 )
             else:
-                line_info_val = str(vegas_spread)
+                line_info_val = spread_fields["line_info"]
                 spread_logic_out_en = logic_str_en
                 spread_logic_out_zh = logic_str_zh
                 confidence_out = conf
+                published_rec_id = spread_fields["recommended_team_id"]
 
             picks.append({
                 "match_id": m['id'],
-                "recommended_team_id": rec_id,
+                "recommended_team_id": published_rec_id,
                 "confidence_score": confidence_out,
                 "spread_logic": spread_logic_out_en,
                 "spread_logic_zh": spread_logic_out_zh,
                 "line_info": line_info_val,
                 "ou_pick": ou_pick,
-                "ou_line": float(vegas_total),
+                "ou_line": total_fields["ou_line"],
                 "ou_confidence": ou_conf,
                 "analysis_content": analysis_text_en,
                 "analysis_content_zh": analysis_text_zh,
@@ -488,7 +979,7 @@ def run():
                 "predicted_total": round(float(pred_total), 2),
                 "created_at": datetime.utcnow().isoformat()
             })
-            if not withhold_spread:
+            if spread_fields["has_spread_line"] and not withhold_spread:
                 print(f"   -> {m['away_team']['code']} @ {m['home_team']['code']}: 預測更新 [{rec_code}]")
 
         except Exception as e:
@@ -497,9 +988,21 @@ def run():
     # 寫入
     if picks:
         try:
+            written = 0
             for p in picks:
+                latest = pipeline_rules.reload_match(conn, p["match_id"])
+                if latest is None:
+                    continue
+                if latest.get("status") in (
+                    "STATUS_FINAL", "STATUS_FINISHED", "Final", "STATUS_IN_PROGRESS"
+                ) and not CHEAT_MODE:
+                    continue
+                write_now = datetime.now(timezone.utc)
+                if not pipeline_rules.is_before_lock(latest, write_now, lock_mins):
+                    continue
                 sqlite_store.upsert_pick(conn, p)
-            print(f"✅ 完成！已更新 {len(picks)} 筆未開賽預測。")
+                written += 1
+            print(f"✅ 完成！已更新 {written} 筆未開賽預測。")
         except Exception as e:
             print(f"❌ 寫入失敗: {e}")
     else:

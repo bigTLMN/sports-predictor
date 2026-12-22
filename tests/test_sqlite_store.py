@@ -76,6 +76,31 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(graded["total_outcome"], "LOSS")
         self.assertEqual(graded["confidence_score"], 61)
 
+    def test_grade_pick_can_clear_outcomes_to_null(self):
+        home = store.upsert_team(self.conn, "OKC", "Thunder", "Oklahoma City Thunder", None, 50)
+        away = store.upsert_team(self.conn, "UTA", "Jazz", "Utah Jazz", None, 51)
+        match_id = store.upsert_match(self.conn, {
+            "date": "2026-10-27", "start_time": "2026-10-27T23:00:00Z",
+            "home_team_id": home, "away_team_id": away, "status": "STATUS_FINISHED",
+            "home_score": 130, "away_score": 110, "period_scores": None,
+            "vegas_spread": -14.5, "vegas_total": 230.5,
+        })
+        pick_id = store.upsert_pick(self.conn, {
+            "match_id": match_id, "recommended_team_id": away, "confidence_score": 55,
+            "spread_logic": "en", "spread_logic_zh": "zh", "line_info": "",
+            "ou_pick": "OVER", "ou_line": 230.5, "ou_confidence": 55,
+            "analysis_content": "a", "analysis_content_zh": "甲",
+            "predicted_margin": -2.0, "predicted_total": 236.0, "created_at": "2026-10-26T00:00:00",
+        })
+        store.grade_pick(self.conn, pick_id, "WIN", "WIN")
+        store.grade_pick(self.conn, pick_id, None, "WIN")
+        graded = self.conn.execute(
+            "SELECT spread_outcome, total_outcome FROM aggregated_picks WHERE id=?",
+            (pick_id,),
+        ).fetchone()
+        self.assertIsNone(graded["spread_outcome"])
+        self.assertEqual(graded["total_outcome"], "WIN")
+
     def test_export_snapshot_nests_teams(self):
         home = store.upsert_team(self.conn, "LAL", "Lakers", "Los Angeles Lakers", "h", 1)
         away = store.upsert_team(self.conn, "BOS", "Celtics", "Boston Celtics", "a", 2)

@@ -6,10 +6,17 @@ import { useI18n } from '@/lib/i18n';
 import {
   formatSignedLine,
   formatTotalLine,
+  hasPublishedSpreadPick,
+  hasPublishedTotalPick,
   isFinishedMatch,
+  marketSpreadHomeLine,
+  marketTotalLine,
   pickSpreadHomeLine,
   pickTotalLine,
   recommendedCoverNumber,
+  recommendedIsHome,
+  recommendedTeamCode,
+  resolveDisplayConfidence,
   resolveDisplayedOutcomes,
 } from '@/lib/pickModelLabels';
 import { pickAnalysisContent } from '@/lib/pickLocalized';
@@ -21,31 +28,44 @@ export default function MatchDetailView({ pick }: { pick: any }) {
   const m = pick.matches;
 
   const spreadHomeLine = pickSpreadHomeLine(m, pick);
-  const hasSpreadLine = spreadHomeLine !== null && !!pick.recommended_team;
+  const marketSpread = marketSpreadHomeLine(m);
+  const recIsHome = recommendedIsHome(pick, m);
+  const recCode = recommendedTeamCode(pick, m) ?? '';
+  const hasSpreadLine =
+    hasPublishedSpreadPick(pick) &&
+    spreadHomeLine !== null &&
+    !!recCode &&
+    recIsHome !== null;
 
   const ouLabel =
     pick.ou_pick === 'OVER' ? t('card.ou.over') : pick.ou_pick === 'UNDER' ? t('card.ou.under') : pick.ou_pick;
 
   const coverNumber = hasSpreadLine
-    ? recommendedCoverNumber(spreadHomeLine, pick.recommended_team?.code, m.home_team?.code)
+    ? recommendedCoverNumber(spreadHomeLine, recCode, m.home_team?.code)
     : null;
   const coverLineText = coverNumber === null ? null : formatSignedLine(coverNumber);
-  const spreadPickText = [pick.recommended_team?.code, coverLineText, t('card.toCover')]
+  const spreadPickText = [recCode, coverLineText, t('card.toCover')]
     .filter((part) => part)
     .join(' ');
   const totalLineNumber = pickTotalLine(m, pick);
-  const totalLineText = totalLineNumber === null ? null : formatTotalLine(totalLineNumber);
+  const marketTotal = marketTotalLine(m);
+  const hasOuPick = hasPublishedTotalPick(pick) && totalLineNumber !== null;
+  const hasPublishedMarket = hasSpreadLine || hasOuPick;
+  const displayConfidence = resolveDisplayConfidence(pick, hasSpreadLine);
+  const showConfidence = hasPublishedMarket && displayConfidence != null;
+  const marketTotalText = marketTotal === null ? null : formatTotalLine(marketTotal);
+  const pickTotalText = hasOuPick && totalLineNumber !== null ? formatTotalLine(totalLineNumber) : null;
   const totalCoverText =
-    ouLabel && totalLineText
-      ? t('card.totalCoverLine', { side: ouLabel, line: totalLineText })
-      : ouLabel
+    ouLabel && pickTotalText
+      ? t('card.totalCoverLine', { side: ouLabel, line: pickTotalText })
+      : ouLabel && hasOuPick
         ? `${ouLabel} ${t('card.toCover')}`
         : null;
 
   const analysisDisplay = pickAnalysisContent(pick, locale);
   const facts = pick.analysis_facts && typeof pick.analysis_facts === 'object' ? pick.analysis_facts : null;
-  const recCode = pick.recommended_team?.code ?? '';
-  const oppCode = recCode === m.home_team?.code ? m.away_team?.code ?? '' : m.home_team?.code ?? '';
+  const oppCode =
+    recIsHome === true ? m.away_team?.code ?? '' : recIsHome === false ? m.home_team?.code ?? '' : '';
   const isFinished = isFinishedMatch(m.status);
   const finishedScores =
     isFinished && m.home_score != null && m.away_score != null
@@ -100,11 +120,11 @@ export default function MatchDetailView({ pick }: { pick: any }) {
               <div className="text-slate-600 dark:text-slate-300 text-sm font-bold tracking-widest uppercase">{t('card.vegas')}</div>
               <div className="text-xl font-black text-slate-900 dark:text-white">
                 {m.home_team.code}{' '}
-                {spreadHomeLine !== null ? formatSignedLine(spreadHomeLine) : t('card.pk')}
+                {marketSpread !== null ? formatSignedLine(marketSpread) : '—'}
               </div>
-              {totalLineText && (
+              {marketTotalText && (
                 <div className="text-lg font-black text-yellow-600 dark:text-yellow-400 tabular-nums">
-                  {t('card.vegasTotal')} {totalLineText}
+                  {t('card.vegasTotal')} {marketTotalText}
                 </div>
               )}
             </div>
@@ -139,12 +159,14 @@ export default function MatchDetailView({ pick }: { pick: any }) {
                 </h3>
               </div>
 
-              <div className="flex flex-col items-center bg-black/20 p-6 rounded-2xl border border-white/5 backdrop-blur-sm">
-                <span className="text-blue-400 text-sm font-black uppercase tracking-widest mb-1">
-                  {hasSpreadLine ? t('detail.confidence') : t('card.confTotal')}
-                </span>
-                <span className="text-5xl font-black text-white">{pick.confidence_score}%</span>
-              </div>
+              {showConfidence ? (
+                <div className="flex flex-col items-center bg-black/20 p-6 rounded-2xl border border-white/5 backdrop-blur-sm">
+                  <span className="text-blue-400 text-sm font-black uppercase tracking-widest mb-1">
+                    {hasSpreadLine ? t('detail.confidence') : t('card.confTotal')}
+                  </span>
+                  <span className="text-5xl font-black text-white">{displayConfidence}%</span>
+                </div>
+              ) : null}
             </div>
           </div>
         </div>
@@ -175,7 +197,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
               <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-800">
                 <span className="text-slate-600 dark:text-slate-300 text-sm font-bold uppercase">{t('detail.totalLine')}</span>
                 <div className="text-right">
-                  <span className="text-slate-900 dark:text-white font-bold tabular-nums">{totalLineText ?? m.vegas_total}</span>
+                  <span className="text-slate-900 dark:text-white font-bold tabular-nums">{marketTotalText ?? m.vegas_total}</span>
                 </div>
               </div>
               <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-800">

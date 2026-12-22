@@ -7,9 +7,15 @@ import Link from 'next/link';
 import {
   formatSignedLine,
   formatTotalLine,
+  hasPublishedSpreadPick,
+  hasPublishedTotalPick,
+  marketSpreadHomeLine,
+  marketTotalLine,
   pickSpreadHomeLine,
   pickTotalLine,
   recommendedCoverNumber,
+  recommendedIsHome,
+  recommendedTeamCode,
   resolveDisplayedOutcomes,
 } from '@/lib/pickModelLabels';
 import { useI18n } from '@/lib/i18n';
@@ -25,15 +31,23 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
   const m = pick.matches;
 
   const spreadHomeLine = pickSpreadHomeLine(m, pick);
-  const hasSpreadLine = spreadHomeLine !== null && !!pick.recommended_team;
-  const hasOuPick = !!(pick.ou_pick && pick.ou_line != null && pick.ou_line !== '');
-  const hasPrediction =
-    (!!pick.recommended_team && hasSpreadLine) || hasOuPick;
+  const marketSpread = marketSpreadHomeLine(m);
+  const recCode = recommendedTeamCode(pick, m);
+  const recIsHome = recommendedIsHome(pick, m);
+  const hasSpreadLine =
+    hasPublishedSpreadPick(pick) &&
+    spreadHomeLine !== null &&
+    !!recCode &&
+    recIsHome !== null;
+  const totalLineNumber = pickTotalLine(m, pick);
+  const marketTotal = marketTotalLine(m);
+  const hasOuPick = hasPublishedTotalPick(pick) && totalLineNumber !== null;
+  const hasPrediction = hasSpreadLine || hasOuPick;
 
   const isFinished = m.status === 'STATUS_FINISHED' || m.status === 'STATUS_FINAL' || m.status === 'Final';
 
   const spreadText =
-    spreadHomeLine !== null ? formatSignedLine(spreadHomeLine) : t('card.pk');
+    marketSpread !== null ? formatSignedLine(marketSpread) : '—';
 
   // 政策 B 不發佈讓分時，aggregate 會把 confidence_score 設成「大小分信心」；若仍用同一門檻會誤標 High Value
   const isHighConfidence =
@@ -43,18 +57,22 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
     pick.ou_pick === 'OVER' ? t('card.ou.over') : pick.ou_pick === 'UNDER' ? t('card.ou.under') : pick.ou_pick;
 
   const coverNumber = hasSpreadLine
-    ? recommendedCoverNumber(spreadHomeLine, pick.recommended_team?.code, m.home_team?.code)
+    ? recommendedCoverNumber(spreadHomeLine, recCode, m.home_team?.code)
     : null;
   const coverLineText = coverNumber === null ? null : formatSignedLine(coverNumber);
-  const spreadPickText = [pick.recommended_team?.code, coverLineText, t('card.toCover')]
+  const spreadPickText = [recCode, coverLineText, t('card.toCover')]
     .filter((part) => part)
     .join(' ');
+  const recTeam =
+    pick.recommended_team ??
+    (recIsHome === true ? m.home_team : recIsHome === false ? m.away_team : null);
+  const recLogo = recTeam?.logo_url;
 
-  const totalLineNumber = pickTotalLine(m, pick);
-  const totalLineText = totalLineNumber === null ? null : formatTotalLine(totalLineNumber);
+  const marketTotalText = marketTotal === null ? null : formatTotalLine(marketTotal);
+  const pickTotalText = hasOuPick && totalLineNumber !== null ? formatTotalLine(totalLineNumber) : null;
   const totalCoverText =
-    hasOuPick && ouLabel && totalLineText
-      ? t('card.totalCoverLine', { side: ouLabel, line: totalLineText })
+    hasOuPick && ouLabel && pickTotalText
+      ? t('card.totalCoverLine', { side: ouLabel, line: pickTotalText })
       : null;
 
   const spreadLogicDisplay = pickSpreadLogic(pick, locale);
@@ -100,14 +118,14 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
               <span>{m.home_team.code}</span>
               <span className="text-yellow-400">{spreadText}</span>
             </div>
-            {totalLineText && (
+            {marketTotalText && (
               <div className="text-base font-black leading-none mt-1 text-yellow-400 tabular-nums">
-                {t('card.vegasTotal')} {totalLineText}
+                {t('card.vegasTotal')} {marketTotalText}
               </div>
             )}
           </div>
 
-          <div className={`${totalLineText ? 'pt-20' : 'pt-14'} pb-4 px-4 flex justify-between items-center bg-gradient-to-b from-slate-50 to-white dark:from-[#161b22] dark:to-[#161b22]`}>
+          <div className={`${marketTotalText ? 'pt-20' : 'pt-14'} pb-4 px-4 flex justify-between items-center bg-gradient-to-b from-slate-50 to-white dark:from-[#161b22] dark:to-[#161b22]`}>
             <div className="flex flex-col items-center w-1/3 relative">
               <div className="w-14 h-14 p-2 bg-white dark:bg-slate-900 rounded-full shadow-sm border border-slate-100 dark:border-slate-700 mb-2 flex items-center justify-center transition-transform duration-300">
                 <img
@@ -185,10 +203,12 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                     </div>
                   </div>
 
-                  {hasSpreadLine && pick.recommended_team ? (
+                  {hasSpreadLine ? (
                     <div className="flex justify-between items-start gap-3 mb-3 relative z-10">
                       <div className="flex items-center gap-3 min-w-0">
-                        <img src={pick.recommended_team.logo_url} className="w-8 h-8 shrink-0 object-contain drop-shadow-sm" />
+                        {recLogo ? (
+                          <img src={recLogo} className="w-8 h-8 shrink-0 object-contain drop-shadow-sm" />
+                        ) : null}
                         <div className="min-w-0">
                           <div className="text-lg font-black text-slate-800 dark:text-white leading-snug flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5">
                             <span>{spreadPickText}</span>

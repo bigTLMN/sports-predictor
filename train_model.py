@@ -345,5 +345,18 @@ def train():
     
     print("\n💾 V8.0 (Ensemble) 模型訓練完成！存檔模型含全部已結束比賽，驗證分數來自較早的切分。")
 
+    try:
+        import bplus_model
+        artifact = bplus_model.train_and_save_bplus()
+        if artifact and (artifact.get("spread_model") or artifact.get("total_model")):
+            print(
+                f"💾 B+ {artifact.get('model_version')} saved "
+                f"(spread rows={artifact.get('train_rows_sp')}, ou rows={artifact.get('train_rows_ou')})"
+            )
+        else:
+            print("⚠️ B+ training produced no usable market model; existing model_bplus.pkl left unchanged.")
+    except Exception as e:
+        print(f"⚠️ B+ training failed ({e}); legacy models were saved and model_bplus.pkl was not overwritten.")
+
 if __name__ == "__main__":
     train()

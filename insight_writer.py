@@ -17,6 +17,8 @@ from typing import Dict, List, Optional, Tuple
 import numpy as np
 import pandas as pd
 
+from pipeline_rules import historical_default_total, historical_missing_spread
+
 FINISHED = ("STATUS_FINISHED", "STATUS_FINAL", "Final")
 PROFILE_GAMES = 10
 # Standard deviation of NBA outcomes around the closing line. Used only when this
@@ -239,14 +241,26 @@ def model_record(conn, before_date: str) -> dict:
     """Graded results of this season's published picks, overall and by confidence."""
     rows = conn.execute(
         """
-        SELECT p.confidence_score, p.ou_confidence, p.spread_outcome, p.total_outcome, p.line_info
+        SELECT p.confidence_score, p.ou_confidence, p.spread_outcome, p.total_outcome,
+               p.line_info, p.ou_line, p.analysis_facts
         FROM aggregated_picks p JOIN matches m ON m.id = p.match_id
         WHERE m.date < ?
         """,
         (before_date,),
     ).fetchall()
-    spread = [(r["confidence_score"], r["spread_outcome"]) for r in rows if r["spread_outcome"] in ("WIN", "LOSS") and r["line_info"] not in (None, "")]
-    total = [(r["ou_confidence"], r["total_outcome"]) for r in rows if r["total_outcome"] in ("WIN", "LOSS")]
+    spread = [
+        (r["confidence_score"], r["spread_outcome"])
+        for r in rows
+        if r["spread_outcome"] in ("WIN", "LOSS")
+        and r["line_info"] not in (None, "")
+        and not historical_missing_spread(r["line_info"], r["analysis_facts"])
+    ]
+    total = [
+        (r["ou_confidence"], r["total_outcome"])
+        for r in rows
+        if r["total_outcome"] in ("WIN", "LOSS")
+        and not historical_default_total(r["ou_line"], r["analysis_facts"])
+    ]
 
     def tally(items, min_conf=None):
         picked = [o for c, o in items if min_conf is None or (c is not None and c >= min_conf)]
@@ -483,12 +497,14 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     total_line = ctx.get("vegas_total")
     total_default = bool(ctx.get("total_is_default"))
     pred_total = float(ctx["pred_total"])
-    ou = ctx["ou_pick"]
+    ou = ctx.get("ou_pick")
     total_edge = pred_total - float(total_line) if total_line is not None else 0.0
 
     conf = float(ctx["confidence"])
-    ou_conf = float(ctx["ou_confidence"])
+    raw_ou_conf = ctx.get("ou_confidence")
+    ou_conf = float(raw_ou_conf) if raw_ou_conf is not None else None
     withheld = bool(ctx.get("withhold_spread"))
+    missing_spread = bool(ctx.get("missing_spread")) or spread_home is None
 
     rec_form, opp_form = ctx.get("rec_form") or {}, ctx.get("opp_form") or {}
     rec_prof, opp_prof = ctx.get("rec_profile"), ctx.get("opp_profile")
@@ -527,14 +543,33 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     zh.append("## 結論")
     venue_en = "at home" if rec_home else "on the road"
     venue_zh = "主場" if rec_home else "客場"
-    if withheld:
+    if missing_spread:
+        en.append(
+            "No spread was posted when this ran, so no spread side or spread recommendation is published for this game."
+        )
+        zh.append("選邊當下沒有讓分盤口，本場不發佈讓分站邊或讓分建議。")
+        if total_line is not None and ou and not total_default:
+            en.append("Only the total is discussed here.")
+            zh.append("本場只討論大小分。")
+    elif withheld:
+        published_total = total_line is not None and ou and not total_default
+        total_clause_en = (
+            "Only the total is published here."
+            if published_total
+            else "No total was posted, so no totals pick is published."
+        )
+        total_clause_zh = (
+            "本場只公布大小分。"
+            if published_total
+            else "本場沒有公布大小分盤口，因此不發佈大小分建議。"
+        )
         en.append(
             f"The spread model leans {rec_name} {venue_en}, but the line is {_line(rec_line or 0.0)} "
-            f"and our large-underdog rule keeps a pick of that size off the board. Only the total is published here."
+            f"and our large-underdog rule keeps a pick of that size off the board. {total_clause_en}"
         )
         zh.append(
             f"讓分模型偏向{venue_zh}的 {rec_name}，但盤口是 {_line(rec_line or 0.0)}，"
-            f"依大受讓規則這種級距不發佈讓分建議。本場只公布大小分。"
+            f"依大受讓規則這種級距不發佈讓分建議。{total_clause_zh}"
         )
     else:
         openers_en = [
@@ -809,13 +844,17 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
         )
 
     # ---- 5. Total
-    en.append(f"## Total: {ou} {float(total_line):.1f}" if total_line is not None else "## Total")
-    zh.append(f"## 大小分：{'大分' if ou == 'OVER' else '小分'} {float(total_line):.1f}" if total_line is not None else "## 大小分")
-    if total_default:
+    if total_line is not None and ou:
+        en.append(f"## Total: {ou} {float(total_line):.1f}")
+        zh.append(f"## 大小分：{'大分' if ou == 'OVER' else '小分'} {float(total_line):.1f}")
+    else:
+        en.append("## Total")
+        zh.append("## 大小分")
+    if total_default or total_line is None or not ou:
         en.append(
-            "No posted total was available at run time, so the 225.0 reference is a placeholder and the lean below should be treated as directional only."
+            "No posted total was available at run time, so no totals pick is published for this game."
         )
-        zh.append("執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。")
+        zh.append("執行時沒有公布的大小分盤口，本場不發佈大小分建議。")
     tempo_bits_en, tempo_bits_zh = [], []
     if rec_form.get("games") and opp_form.get("games"):
         combined = rec_form["ppg"] + opp_form["ppg"]
@@ -844,7 +883,7 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     if tempo_bits_en:
         en.append("Tempo check: " + "; ".join(tempo_bits_en) + ".")
         zh.append("節奏觀察：" + "；".join(tempo_bits_zh) + "。")
-    if total_line is not None:
+    if total_line is not None and ou and ou_conf is not None:
         p_total = q["p_total"]
         en.append(
             f"The model projects {pred_total:.1f} total points against a line of {float(total_line):.1f}, "
@@ -873,7 +912,7 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
             bits_zh.append(f"已發佈讓分 {sp['w']} 勝 {sp['l']} 負（{_pct(sp['w'] / sp_n)}）")
             band = record.get("spread_at_conf") or {}
             band_n = band.get("w", 0) + band.get("l", 0)
-            if band_n >= 3 and not withheld:
+            if band_n >= 3 and not withheld and not missing_spread:
                 bits_en.append(f"at {conf:.0f}%+ confidence they are {band['w']}-{band['l']}")
                 bits_zh.append(f"信心 {conf:.0f}% 以上的場次 {band['w']} 勝 {band['l']} 負")
         if tt_n:
@@ -888,13 +927,13 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     en.append("## What Could Go Wrong")
     zh.append("## 風險")
     risks_en, risks_zh = [], []
-    if not withheld and has_spread and abs(edge_pts) < 1.5:
+    if not withheld and not missing_spread and has_spread and abs(edge_pts) < 1.5:
         risks_en.append(f"the edge is only {abs(edge_pts):.1f} points ({_pct(q['p_cover'])} cover probability), inside normal line noise")
         risks_zh.append(f"優勢只有 {abs(edge_pts):.1f} 分（過盤機率 {_pct(q['p_cover'])}），落在盤口正常波動範圍內")
     if rec_line is not None and rec_line <= -8:
         risks_en.append(f"laying {abs(rec_line):.1f} asks {rec} to win comfortably, not just win")
         risks_zh.append(f"讓 {abs(rec_line):.1f} 分代表 {rec} 不只要贏，還要贏得輕鬆")
-    if rec_line is not None and rec_line >= 8 and not withheld:
+    if rec_line is not None and rec_line >= 8 and not withheld and not missing_spread:
         risks_en.append(f"taking {_line(rec_line)} relies on {rec} staying within reach late")
         risks_zh.append(f"收 {_line(rec_line)} 的前提是 {rec} 末段還咬得住")
     if minus:
@@ -914,7 +953,7 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     if (rec_form.get("games") or 0) < 3 and (opp_form.get("games") or 0) < 3:
         risks_en.append("sample sizes this early in the season are thin and roster changes are not in the box scores yet")
         risks_zh.append("季初樣本很小，陣容異動也還沒反映在技術統計裡")
-    if raw_rec * model_rec < 0:
+    if raw_rec * model_rec < 0 and not missing_spread:
         risks_en.append("the raw model and the market-blended number disagree on the side; the published lean is the blended one")
         risks_zh.append("模型原始值和向市場收斂後的數字方向相反，這裡公布的是收斂後的版本")
     if not risks_en:

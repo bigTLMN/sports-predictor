@@ -91,11 +91,62 @@ class InsightWriterTest(unittest.TestCase):
         self.assertTrue(any(r["key"] == "fg" for r in facts["rows"]))
         self.assertEqual(facts["form"]["rec"]["wins"], 2)
 
+    def test_missing_total_fields_do_not_crash(self):
+        en, zh, facts = iw.build_insight(self._ctx(
+            vegas_total=None, total_is_default=True, ou_pick=None, ou_confidence=None,
+        ))
+        self.assertIn("## Total", en)
+        self.assertIn("## 大小分", zh)
+        self.assertIsNone(facts["projection"]["total_line"])
+        self.assertIsNone(facts["probability"]["total"])
+
     def test_withheld_pick_publishes_total_only(self):
         en, zh, _ = iw.build_insight(self._ctx(vegas_spread=-9.0, withhold_spread=True))
         self.assertIn("large-underdog rule", en)
         self.assertIn("大受讓規則", zh)
         self.assertNotIn("Confidence is", en)
+
+    def test_withheld_spread_without_total_does_not_claim_total_only(self):
+        en, zh, _ = iw.build_insight(self._ctx(
+            vegas_spread=-9.0, withhold_spread=True,
+            vegas_total=None, total_is_default=True, ou_pick=None, ou_confidence=None,
+        ))
+        call_en = en.split("## Season So Far")[0]
+        call_zh = zh.split("## 本季至今")[0]
+        self.assertIn("large-underdog rule", call_en)
+        self.assertIn("大受讓規則", call_zh)
+        self.assertNotIn("Only the total is published here.", call_en)
+        self.assertNotIn("本場只公布大小分。", call_zh)
+        self.assertIn("no totals pick is published", call_en.lower())
+        self.assertIn("不發佈大小分", call_zh)
+
+    def test_withheld_spread_with_real_total_still_says_total_only(self):
+        en, zh, _ = iw.build_insight(self._ctx(vegas_spread=-9.0, withhold_spread=True))
+        call_en = en.split("## Season So Far")[0]
+        call_zh = zh.split("## 本季至今")[0]
+        self.assertIn("Only the total is published here.", call_en)
+        self.assertIn("本場只公布大小分。", call_zh)
+
+    def test_missing_spread_does_not_publish_side_or_confidence(self):
+        en, zh, facts = iw.build_insight(self._ctx(
+            vegas_spread=None, missing_spread=True, withhold_spread=False,
+        ))
+        call_en = en.split("## Season So Far")[0]
+        call_zh = zh.split("## 本季至今")[0]
+        self.assertIn("No spread was posted", call_en)
+        self.assertIn("沒有讓分盤口", call_zh)
+        self.assertNotIn("is the side", call_en)
+        self.assertNotIn("We land on", call_en)
+        self.assertNotIn("The number says", call_en)
+        self.assertNotIn("straight call on the winner", call_en)
+        self.assertNotIn("Confidence is", call_en)
+        self.assertNotIn("本場站", call_zh)
+        self.assertNotIn("結論落在", call_zh)
+        self.assertNotIn("數字指向", call_zh)
+        self.assertNotIn("直接選勝方", call_zh)
+        self.assertNotIn("信心", call_zh)
+        self.assertIsNone(facts["probability"]["win_market"])
+        self.assertIn("## Total: OVER 226.5", en)
 
     def test_different_games_do_not_share_an_opener(self):
         openers = set()
@@ -172,6 +223,69 @@ class InsightWriterTest(unittest.TestCase):
     def test_line_sigmas_default_until_sample_is_large(self):
         s = iw.line_sigmas(self.conn, "2026-10-23")
         self.assertEqual((s["spread"], s["total"], s["measured"]), (iw.DEFAULT_SIGMA_SPREAD, iw.DEFAULT_SIGMA_TOTAL, False))
+
+    def _graded_pick(self, date, home, away, **pick):
+        match_id = sqlite_store.upsert_match(self.conn, {
+            "date": date, "home_team_id": home, "away_team_id": away, "start_time": date,
+            "status": "STATUS_FINAL", "home_score": 110, "away_score": 120, "period_scores": None,
+            "vegas_spread": 3.5, "vegas_total": 230.5,
+        })
+        row = {
+            "match_id": match_id, "recommended_team_id": home, "confidence_score": 60,
+            "spread_logic": "en", "spread_logic_zh": "zh", "line_info": "3.5",
+            "ou_pick": "OVER", "ou_line": 226.5, "ou_confidence": 55,
+            "analysis_content": "a", "analysis_content_zh": "甲",
+            "predicted_margin": 2.0, "predicted_total": 232.0, "created_at": date,
+        }
+        row.update(pick)
+        pick_id = sqlite_store.upsert_pick(self.conn, row)
+        sqlite_store.grade_pick(
+            self.conn, pick_id, pick.get("spread_outcome", "WIN"), pick.get("total_outcome", "WIN")
+        )
+        return pick_id
+
+    def test_model_record_excludes_placeholder_totals_from_win_rate(self):
+        other = sqlite_store.upsert_team(self.conn, "MIA", "Heat", "Miami Heat", None, 1610612748)
+        self._graded_pick(
+            "2026-10-10", self.rec, other,
+            ou_line=225.0, total_outcome="WIN",
+        )
+        self._graded_pick(
+            "2026-10-11", self.rec, other,
+            ou_line=225.0, total_outcome="WIN",
+            analysis_facts={"projection": {"total_is_default": True}},
+        )
+        self._graded_pick(
+            "2026-10-12", self.rec, other,
+            ou_line=225.0, total_outcome="LOSS",
+            analysis_facts={"projection": {"total_is_default": None}},
+        )
+        self._graded_pick(
+            "2026-10-13", self.rec, other,
+            ou_line=225.0, total_outcome="WIN",
+            analysis_facts={"projection": {"total_is_default": False, "total_line": 225.0}},
+        )
+        self._graded_pick(
+            "2026-10-14", self.rec, other,
+            ou_line=226.5, total_outcome="LOSS",
+        )
+        record = iw.model_record(self.conn, "2026-10-23")
+        self.assertEqual(record["total"], {"w": 1, "l": 1})
+
+    def test_model_record_excludes_historical_missing_spread_from_win_rate(self):
+        other = sqlite_store.upsert_team(self.conn, "MIA", "Heat", "Miami Heat", None, 1610612748)
+        self._graded_pick(
+            "2026-10-10", self.rec, other,
+            line_info="0.0", spread_outcome="WIN",
+            analysis_facts={"probability": {"win_market": None}},
+        )
+        self._graded_pick(
+            "2026-10-11", self.rec, other,
+            line_info="0.0", spread_outcome="LOSS",
+            analysis_facts={"probability": {"win_market": 0.5}},
+        )
+        record = iw.model_record(self.conn, "2026-10-23")
+        self.assertEqual(record["spread"], {"w": 0, "l": 1})
 
     def test_connect_adds_facts_column_to_old_database(self):
         import sqlite3
