@@ -17388,15 +17388,15 @@
       "start_time": "2026-12-22T00:30Z",
       "home_team_id": 15,
       "away_team_id": 5,
-      "status": "STATUS_IN_PROGRESS",
-      "home_score": 127,
+      "status": "STATUS_FINISHED",
+      "home_score": 128,
       "away_score": 122,
       "period_scores": {
         "home": [
           40,
           25,
           30,
-          32
+          33
         ],
         "away": [
           28,
@@ -17427,20 +17427,20 @@
       "home_team_id": 17,
       "away_team_id": 21,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 98,
-      "away_score": 97,
+      "home_score": 106,
+      "away_score": 102,
       "period_scores": {
         "home": [
           26,
           32,
           27,
-          13
+          18
         ],
         "away": [
           34,
           31,
           24,
-          8
+          13
         ]
       },
       "vegas_spread": -8.5,
@@ -17465,20 +17465,20 @@
       "home_team_id": 27,
       "away_team_id": 14,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 76,
-      "away_score": 85,
+      "home_score": 81,
+      "away_score": 90,
       "period_scores": {
         "home": [
           26,
           17,
           15,
-          18
+          23
         ],
         "away": [
           30,
           22,
           20,
-          13
+          18
         ]
       },
       "vegas_spread": 3.5,
@@ -17503,14 +17503,14 @@
       "home_team_id": 29,
       "away_team_id": 16,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 102,
+      "home_score": 110,
       "away_score": 93,
       "period_scores": {
         "home": [
           31,
           19,
           28,
-          24
+          33
         ],
         "away": [
           19,
@@ -17540,10 +17540,17 @@
       "start_time": "2026-12-22T03:00Z",
       "home_team_id": 13,
       "away_team_id": 11,
-      "status": "STATUS_SCHEDULED",
-      "home_score": 0,
-      "away_score": 0,
-      "period_scores": null,
+      "status": "STATUS_IN_PROGRESS",
+      "home_score": 12,
+      "away_score": 5,
+      "period_scores": {
+        "home": [
+          12
+        ],
+        "away": [
+          5
+        ]
+      },
       "vegas_spread": -10.5,
       "vegas_total": 232.5,
       "home_team": {
@@ -178655,10 +178662,17 @@
         "start_time": "2026-12-22T03:00Z",
         "home_team_id": 13,
         "away_team_id": 11,
-        "status": "STATUS_SCHEDULED",
-        "home_score": 0,
-        "away_score": 0,
-        "period_scores": null,
+        "status": "STATUS_IN_PROGRESS",
+        "home_score": 12,
+        "away_score": 5,
+        "period_scores": {
+          "home": [
+            12
+          ],
+          "away": [
+            5
+          ]
+        },
         "vegas_spread": -10.5,
         "vegas_total": 232.5,
         "home_team": {
@@ -178694,8 +178708,8 @@
       "analysis_content_zh": "## 結論\n數字指向 MIA（主場）。\n執行時還沒有讓分盤口，等於直接選勝方：模型估 MIA 贏 9.4 分，勝率 75%。\n信心高（87%）。\n## 本季至今\nMIA 戰績 19-10（主 12-3、客 7-7），場均得 119.2（30 隊中第 1）、失 117.1（30 隊中第 23），淨勝 +2.1（30 隊中第 11），目前 W1。近況：客場勝 CHI 125-120、客場負 MEM 106-113、主場勝 LAC 117-106。\nCHI 戰績 14-16，場均得 115.6（30 隊中第 7）、失 118.3（30 隊中第 27），淨勝 -2.6（30 隊中第 22），目前 L1。近況：主場勝 UTAH 131-96、客場勝 SA 111-107、客場負 DAL 107-128。\n對盤口表現：MIA 讓分 12 勝 14 負 (46%)；大分 13 次、小分 13 次；CHI 讓分 18 勝 9 負 (67%)；大分 10 次、小分 17 次。\n近 3 次交手 MIA 2 勝 1 負，平均分差 +13.0（最近一次 2026-02-01：勝 134-91）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-14）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **失誤**：MIA 失誤 11.3 次，對手 16.0（聯盟平均 13.6；MIA 第 3、CHI 第 28／30 隊）。\n• **三分命中率**：MIA 三分命中 39.1%，對手 29.7%（聯盟平均 34.9%；MIA 第 4、CHI 第 30／30 隊）。\n• **得分**：MIA 場均得 126.4 分，對手 116.2（聯盟平均 111.1；MIA 第 1、CHI 第 6／30 隊）。\n• **助攻**：MIA 助攻 31.1 次，對手 26.5（聯盟平均 25.0；MIA 第 3、CHI 第 7／30 隊）。\nCHI 能反擊的地方：\n• **禁區得分**：CHI 這項較好，59.2 對 MIA 的 57.0（聯盟平均 47.4；MIA 第 4、CHI 第 3／30 隊）。\n穩定度：這段期間 MIA 單場分差的標準差是 ±18.5 分，CHI 是 ±18.9 分；MIA 的表現較穩。\n## 賽程與休息\nMIA 休了 2 天；CHI 休一天。\n體能上 MIA 較佔便宜。\nMIA 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）。\n## 大小分：大分 225.0\n執行時沒有公布的大小分盤口，225.0 只是參考值，下面的判斷僅供方向參考。\n節奏觀察：本季兩隊進攻合計 234.8 分，防守合計失 235.3 分；近況合計每場出手 79 記三分（聯盟兩隊平均 73）、快攻 41 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 247.0，盤口 225.0，高於盤口 22.0 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 89%；公布信心 90%。\n## 模型本季戰績\n本季至今，已發佈讓分 189 勝 220 負（46%）；信心 87% 以上的場次 26 勝 35 負；大小分 203 勝 212 負（49%）。\n## 風險\n坦白說：CHI 在禁區得分上的優勢（59.2 對 57.0）是翻掉這份判讀最直接的路徑；MIA 單場分差起伏 ±18.5 分，單場優勢並不牢靠。",
       "predicted_margin": 9.39,
       "predicted_total": 247.04,
-      "spread_outcome": null,
-      "total_outcome": null,
+      "spread_outcome": "LOSS",
+      "total_outcome": "WIN",
       "created_at": "2026-12-20T23:30:13.793282",
       "analysis_facts": {
         "profile_games": 10,
@@ -179028,15 +179042,15 @@
         "start_time": "2026-12-22T00:30Z",
         "home_team_id": 15,
         "away_team_id": 5,
-        "status": "STATUS_IN_PROGRESS",
-        "home_score": 127,
+        "status": "STATUS_FINISHED",
+        "home_score": 128,
         "away_score": 122,
         "period_scores": {
           "home": [
             40,
             25,
             30,
-            32
+            33
           ],
           "away": [
             28,
@@ -179415,20 +179429,20 @@
         "home_team_id": 17,
         "away_team_id": 21,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 98,
-        "away_score": 97,
+        "home_score": 106,
+        "away_score": 102,
         "period_scores": {
           "home": [
             26,
             32,
             27,
-            13
+            18
           ],
           "away": [
             34,
             31,
             24,
-            8
+            13
           ]
         },
         "vegas_spread": -8.5,
@@ -180187,20 +180201,20 @@
         "home_team_id": 27,
         "away_team_id": 14,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 76,
-        "away_score": 85,
+        "home_score": 81,
+        "away_score": 90,
         "period_scores": {
           "home": [
             26,
             17,
             15,
-            18
+            23
           ],
           "away": [
             30,
             22,
             20,
-            13
+            18
           ]
         },
         "vegas_spread": 3.5,
@@ -180573,14 +180587,14 @@
         "home_team_id": 29,
         "away_team_id": 16,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 102,
+        "home_score": 110,
         "away_score": 93,
         "period_scores": {
           "home": [
             31,
             19,
             28,
-            24
+            33
           ],
           "away": [
             19,
