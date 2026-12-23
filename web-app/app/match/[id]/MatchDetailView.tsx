@@ -82,10 +82,18 @@ export default function MatchDetailView({ pick }: { pick: any }) {
   return (
     <div className="min-h-screen overflow-x-hidden bg-slate-100 text-slate-900 dark:bg-[#030712] dark:text-white font-sans selection:bg-orange-500/30">
       <div className="p-4 md:p-6 border-b border-slate-200 dark:border-white/10 flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-[#0D1117]">
-        <Link href="/" className="flex items-center gap-2 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors group">
-          <span className="group-hover:-translate-x-1 transition-transform">←</span>
-          <span className="font-bold text-sm tracking-wide uppercase">{t('detail.back')}</span>
-        </Link>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link href="/" className="flex items-center gap-2 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors group">
+            <span className="group-hover:-translate-x-1 transition-transform">←</span>
+            <span className="font-bold text-sm tracking-wide uppercase">{t('detail.back')}</span>
+          </Link>
+          <Link
+            href="/performance"
+            className="text-sm font-black tracking-wide text-orange-600 hover:text-orange-500 dark:text-orange-400 dark:hover:text-orange-300"
+          >
+            模型歷史績效
+          </Link>
+        </div>
         <div className="flex max-w-full flex-wrap items-center justify-end gap-2">
           <AppearanceSwitch compact />
           <div className="text-orange-500 font-black tracking-tighter uppercase">{t('detail.edgePro')}</div>

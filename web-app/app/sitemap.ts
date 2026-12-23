@@ -4,7 +4,10 @@ import { SITE_URL } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-const HOME_ENTRY: MetadataRoute.Sitemap = [{ url: `${SITE_URL}/` }];
+const BASE_ENTRIES: MetadataRoute.Sitemap = [
+  { url: `${SITE_URL}/` },
+  { url: `${SITE_URL}/performance` },
+];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   try {
@@ -18,13 +21,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ),
     ];
 
-    if (matchIds.length === 0) return HOME_ENTRY;
+    if (matchIds.length === 0) return BASE_ENTRIES;
 
     return [
-      ...HOME_ENTRY,
+      ...BASE_ENTRIES,
       ...matchIds.map((id) => ({ url: `${SITE_URL}/match/${id}` })),
     ];
   } catch {
-    return HOME_ENTRY;
+    return BASE_ENTRIES;
   }
 }

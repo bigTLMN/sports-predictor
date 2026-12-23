@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
   loadSnapshot,
   latestDate,
@@ -121,6 +122,14 @@ export default async function Home({
             <div className="relative">
               <StatsDashboard dailyPicks={picks} historyPicks={allHistoryData || []} />
             </div>
+            <p className="mt-3 text-center">
+              <Link
+                href="/performance"
+                className="inline-flex items-center text-sm font-black tracking-wide text-orange-600 hover:text-orange-500 dark:text-orange-400 dark:hover:text-orange-300"
+              >
+                模型歷史績效
+              </Link>
+            </p>
           </div>
 
           <HomeMarketBoard picks={picks} />
