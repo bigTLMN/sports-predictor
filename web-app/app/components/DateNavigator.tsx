@@ -4,7 +4,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import { format, addDays, subDays, isValid, parseISO } from 'date-fns';
 import { useTransition, useRef } from 'react';
 
-export default function DateNavigator() {
+export default function DateNavigator({ currentDate: currentDateProp }: { currentDate?: string }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [isPending, startTransition] = useTransition(); 
@@ -13,8 +13,9 @@ export default function DateNavigator() {
   // 1. 取得並解析目前日期
   const dateParam = searchParams.get('date');
   let currentDate = new Date();
-  if (dateParam) {
-    const parsed = parseISO(dateParam);
+  const sourceDate = dateParam || currentDateProp;
+  if (sourceDate) {
+    const parsed = parseISO(sourceDate);
     if (isValid(parsed)) {
       currentDate = parsed;
     }

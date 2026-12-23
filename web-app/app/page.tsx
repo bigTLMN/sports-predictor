@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import {
   loadSnapshot,
   latestDate,
@@ -11,11 +12,17 @@ import Footer from './components/Footer';
 import AppearanceSwitch from './components/AppearanceSwitch';
 import { format } from 'date-fns';
 import { toZonedTime } from 'date-fns-tz';
-import { redirect } from 'next/navigation';
+import { jsonLdString, SITE_NAME, SITE_URL } from '@/lib/seo';
 
 // 強制動態渲染，確保每次進來都會重新跑邏輯
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: `${SITE_URL}/`,
+  },
+};
 
 export default async function Home({
   searchParams,
@@ -31,22 +38,12 @@ export default async function Home({
 
   const snapshot = await loadSnapshot();
 
-  // ==========================================
-  // 🔥 1. 自動跳轉邏輯 (Auto-Redirect) - 強力版
-  // ==========================================
-  if (!params.date) {
-    console.log(`🔍 [Redirect Check] Checking for games from ${todayStr}...`);
-
-    const redirectDate = latestDate(snapshot, todayStr);
-    if (redirectDate) {
-      console.log(`🚀 [Redirect] Found game on ${redirectDate}, redirecting...`);
-      redirect(`/?date=${redirectDate}`);
-    } else {
-      console.log(`⚠️ [Redirect] No future games found. Staying on today.`);
-    }
-  }
-
-  const targetDate = (params.date as string) || todayStr;
+  const dateParam = Array.isArray(params.date)
+    ? params.date[0]
+    : typeof params.date === 'string'
+      ? params.date
+      : undefined;
+  const targetDate = dateParam || latestDate(snapshot, todayStr) || todayStr;
 
   const matches = matchesOnDate(snapshot, targetDate);
   const matchIds = matches.map((m) => m.id);
@@ -67,8 +64,20 @@ export default async function Home({
 
   const allHistoryData = historyPicks(snapshot);
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: SITE_URL,
+    inLanguage: "zh-Hant",
+  };
+
   return (
     <div className="min-h-screen overflow-x-hidden bg-slate-100 text-slate-900 dark:bg-gradient-to-b dark:from-[#1F2937] dark:to-[#030712] dark:text-white font-sans flex flex-col tracking-tight font-medium">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString(websiteJsonLd) }}
+      />
       <div className="h-[3px] w-full bg-gradient-to-r from-[#855e23] via-[#dfbd69] to-[#855e23] shadow-[0_0_12px_#dfbd69] brightness-110" />
       
       <main className="flex-1 p-4 md:p-8 bg-[radial-gradient(circle_at_top,rgba(255,165,0,0.05)_0%,transparent_50%)]">
@@ -103,7 +112,7 @@ export default async function Home({
 
           <div className="mb-8 ">
             <div className="bg-white rounded-xl p-1 border-2 border-slate-200 dark:bg-[#0D1117] dark:border-slate-200/20">
-              <DateNavigator />
+              <DateNavigator currentDate={targetDate} />
             </div>
           </div>
 
