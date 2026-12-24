@@ -30,11 +30,14 @@ const en: Messages = {
   'stats.row.combined': 'Combined',
   'stats.noDailyResults':
     'No daily settled results in this range for {label}. Try 30D / 90D or wait for more games.',
+  'stats.noDailySettled': 'No settled picks yet',
   'stats.noHistory': 'No settled pick history yet.',
 
   'trend.dailyRate': '{label} · daily rate (by game day)',
 
   'home.marketTitle': 'Market Board',
+  'home.historyLink': 'Model history',
+  'home.timesEt': 'Tip-off times are Eastern Time, matching the NBA slate date.',
   'home.noAction': 'No Action',
   'home.noActionSub': 'Scouting for new edges...',
 
@@ -56,6 +59,10 @@ const en: Messages = {
   'card.vegas': 'VEGAS',
   'card.vegasTotal': 'Total',
   'card.at': 'AT',
+  'card.away': 'AWAY',
+  'card.home': 'HOME',
+  'card.confidence': 'Confidence',
+  'card.tipoffEt': 'ET',
   'card.final': 'FINAL',
   'card.finalTotalAlign': '{pts} pts · line {line} · {edge}',
   'card.finalSpreadAlign': '{edge} vs line',
@@ -124,6 +131,60 @@ const en: Messages = {
   'detail.numbersB2b': 'Back-to-back margin · win rate',
   'detail.numbersAvgTotal': 'Average total points',
   'detail.numbersN': 'n = {n}',
+
+  'nav.prevDay': 'Previous day',
+  'nav.nextDay': 'Next day',
+  'nav.pickDate': 'Choose a slate date',
+
+  'perf.title': 'Model history',
+  'perf.home': 'Home',
+  'perf.rangeTitle': 'Settled date range',
+  'perf.rangeEmpty': 'No settled prediction records to summarize',
+  'perf.rangeValue': '{start} to {end}',
+  'perf.rangeMissingDates': 'Settled records are missing game dates, so a date range cannot be listed',
+  'perf.overall': 'Overall',
+  'perf.monthly': 'By month',
+  'perf.byVersion': 'By model version',
+  'perf.item': 'Market',
+  'perf.wins': 'Wins',
+  'perf.losses': 'Losses',
+  'perf.pushes': 'Pushes',
+  'perf.decided': 'Decided',
+  'perf.winRate': 'Win rate',
+  'perf.spreadAts': 'Spread ATS',
+  'perf.totalOu': 'Total O/U',
+  'perf.noMonthDates': 'Settled records are missing game dates, so they cannot be grouped by month',
+  'perf.captionOverall': 'Overall spread and total results',
+  'perf.captionMonth': '{month} spread and total results',
+  'perf.captionVersion': '{version} spread and total results',
+  'perf.notesTitle': 'About this data',
+  'perf.source': 'These figures come from the public prediction snapshot on this site.',
+  'perf.versioned':
+    'Records are grouped by the model version field on each public pick, with spread ATS and total O/U shown for each version.',
+  'perf.unversioned':
+    'The public prediction records do not include a model version field, so results are not split by version.',
+  'perf.coverage':
+    'The actual date range on this page is {start} to {end}{months}. Only records that exist in the public snapshot are listed.',
+  'perf.coverageMonths': ', covering months: {months}',
+  'perf.coverageNoRange': 'Only records that exist in the public snapshot are listed.',
+  'perf.faqTitle': 'FAQ',
+  'perf.faqRateQ': 'How is win rate calculated?',
+  'perf.faqRateA':
+    'Win rate is wins divided by wins plus losses. Pushes are left out of the denominator. Decided games likewise count only settled wins and losses.',
+  'perf.faqRangeQ': 'Which dates are included?',
+  'perf.faqRangeEmpty': 'There are no settled prediction records, so no date range can be listed.',
+  'perf.faqVersionQ': 'Are results split by model version?',
+  'perf.faqNoVersionQ': 'Why are results not split by model version?',
+  'perf.faqFutureQ': 'Does a past win rate predict future results?',
+  'perf.faqFutureA':
+    'No. History only describes settled past picks. It does not predict future games.',
+  'perf.faqBetQ': 'Is this betting advice?',
+  'perf.faqBetA':
+    'No. These figures are for research and game analysis only. They are not betting advice.',
+  'perf.disclaimerTitle': 'Disclaimer',
+  'perf.disclaimer':
+    'These figures are for research and game analysis only. They are not betting advice. Past performance does not predict future results.',
+  'perf.empty': 'No settled prediction records to summarize',
 };
 
 const zhTW: Messages = {
@@ -149,11 +210,14 @@ const zhTW: Messages = {
   'stats.row.total': '大小',
   'stats.row.combined': '合併',
   'stats.noDailyResults': '此區間與「{label}」尚無每日已結算資料，可改選 30 天／90 天或待更多場次。',
+  'stats.noDailySettled': '尚無已結算場次',
   'stats.noHistory': '尚無已結算的歷史紀錄。',
 
   'trend.dailyRate': '{label} · 依比賽日的每日命中率',
 
   'home.marketTitle': '盤面',
+  'home.historyLink': '模型歷史績效',
+  'home.timesEt': '開賽時間為美東時間，與 NBA 比賽日一致。',
   'home.noAction': '本日無賽事',
   'home.noActionSub': '等待新邊際…',
 
@@ -174,6 +238,10 @@ const zhTW: Messages = {
   'card.vegas': '盤口',
   'card.vegasTotal': '大小',
   'card.at': '開賽',
+  'card.away': '客隊',
+  'card.home': '主隊',
+  'card.confidence': '信心',
+  'card.tipoffEt': '美東',
   'card.final': '完賽',
   'card.finalTotalAlign': '總分 {pts}（盤 {line}）· 對盤 {edge}',
   'card.finalSpreadAlign': '對盤 {edge}',
@@ -241,6 +309,57 @@ const zhTW: Messages = {
   'detail.numbersB2b': '背靠背淨勝分・勝率',
   'detail.numbersAvgTotal': '平均總分',
   'detail.numbersN': '樣本 {n}',
+
+  'nav.prevDay': '前一天',
+  'nav.nextDay': '後一天',
+  'nav.pickDate': '選擇比賽日',
+
+  'perf.title': '模型歷史績效',
+  'perf.home': '首頁',
+  'perf.rangeTitle': '實際資料日期區間',
+  'perf.rangeEmpty': '目前沒有可統計的已結算預測紀錄',
+  'perf.rangeValue': '{start} 至 {end}',
+  'perf.rangeMissingDates': '已結算紀錄缺少比賽日期，無法列出日期區間',
+  'perf.overall': '總體統計',
+  'perf.monthly': '分月統計',
+  'perf.byVersion': '分模型版本統計',
+  'perf.item': '項目',
+  'perf.wins': '勝',
+  'perf.losses': '敗',
+  'perf.pushes': '平手',
+  'perf.decided': '有效場次',
+  'perf.winRate': '勝率',
+  'perf.spreadAts': '讓分 ATS',
+  'perf.totalOu': '大小分 O/U',
+  'perf.noMonthDates': '已結算紀錄缺少比賽日期，無法依月份分組',
+  'perf.captionOverall': '讓分與大小分總體統計',
+  'perf.captionMonth': '{month} 讓分與大小分統計',
+  'perf.captionVersion': '{version} 讓分與大小分統計',
+  'perf.notesTitle': '資料說明',
+  'perf.source': '本頁統計來源為網站公開的預測紀錄快照。',
+  'perf.versioned':
+    '本頁依公開紀錄中的模型版本欄位分組呈現，並列出分版本的讓分 ATS 與大小分 O/U 統計。',
+  'perf.unversioned': '本頁使用的公開預測紀錄沒有模型版本欄位，因此不分版本呈現。',
+  'perf.coverage':
+    '本頁統計的實際資料區間為 {start} 至 {end}{months}；本頁只列出公開預測紀錄中實際存在的資料。',
+  'perf.coverageMonths': '，涵蓋月份：{months}',
+  'perf.coverageNoRange': '本頁只列出公開預測紀錄中實際存在的資料。',
+  'perf.faqTitle': '常見問題',
+  'perf.faqRateQ': '勝率如何計算？',
+  'perf.faqRateA':
+    '勝率等於勝場除以勝場加敗場，也就是勝÷(勝+敗)。平手（PUSH）不計入勝率分母。有效場次同樣只計入已分出勝負的場次。',
+  'perf.faqRangeQ': '統計涵蓋哪些期間？',
+  'perf.faqRangeEmpty': '目前沒有可統計的已結算預測紀錄，因此沒有可列出的資料區間。',
+  'perf.faqVersionQ': '統計是否分模型版本？',
+  'perf.faqNoVersionQ': '為何沒有分模型版本？',
+  'perf.faqFutureQ': '歷史勝率是否代表未來結果？',
+  'perf.faqFutureA': '否。歷史績效只反映已結算的過往預測紀錄，不代表未來賽事結果。',
+  'perf.faqBetQ': '本頁數據是否構成投注建議？',
+  'perf.faqBetA': '否。本頁數據僅供數據研究與賽事分析參考，不構成任何投注建議。',
+  'perf.disclaimerTitle': '免責聲明',
+  'perf.disclaimer':
+    '本頁數據僅供數據研究與賽事分析參考，不構成任何投注建議。歷史績效不代表未來結果。',
+  'perf.empty': '目前沒有可統計的已結算預測紀錄',
 };
 
 export const catalogs: Record<Locale, Messages> = { en, 'zh-TW': zhTW };
