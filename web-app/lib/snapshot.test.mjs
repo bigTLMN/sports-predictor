@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { latestDate, matchesOnDate, pickForMatch, historyPicks, loadSnapshot } from "./snapshot.mjs";
+import { latestDate, latestTaipeiDate, matchesOnDate, matchesOnTaipeiDate, pickForMatch, historyPicks, loadSnapshot } from "./snapshot.mjs";
 
 const snapshot = {
   teams: [],
@@ -16,6 +16,12 @@ const snapshot = {
 assert.equal(latestDate(snapshot, "2026-10-18"), "2026-10-18");
 assert.equal(latestDate(snapshot, "2026-10-19"), "2026-10-18");
 assert.deepEqual(matchesOnDate(snapshot, "2026-10-17").map((m) => m.id), [1]);
+assert.equal(latestTaipeiDate(snapshot, "2026-10-18"), "2026-10-18");
+assert.deepEqual(matchesOnTaipeiDate(snapshot, "2026-10-18").map((m) => m.id), [1]);
+assert.deepEqual(matchesOnTaipeiDate({
+  ...snapshot,
+  matches: [{ id: 475, date: "2026-12-25", start_time: "2026-12-25T17:00Z" }],
+}, "2026-12-26").map((m) => m.id), [475]);
 assert.equal(pickForMatch(snapshot, "1").match_id, 1);
 assert.equal(pickForMatch(snapshot, "9"), null);
 assert.deepEqual(historyPicks(snapshot).map((p) => p.match_id), [1]);

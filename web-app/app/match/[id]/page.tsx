@@ -14,6 +14,7 @@ import {
   SITE_NAME,
   teamFullName,
 } from '@/lib/seo';
+import { polishPickAnalysisFields } from '@/lib/pickLocalized';
 
 export const revalidate = 0;
 
@@ -105,13 +106,13 @@ export default async function MatchDetail({ params }: PageProps) {
     eventJsonLd.startDate = match.start_time;
   }
 
-  const viewPick = {
+  const viewPick = polishPickAnalysisFields({
     ...pick,
     matches: {
       ...(typeof pick.matches === "object" && pick.matches ? pick.matches : {}),
       ...match,
     },
-  };
+  });
 
   return (
     <>

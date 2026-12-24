@@ -18,13 +18,19 @@ export async function resolve(specifier, context, nextResolve) {
   pathToFileURL("./")
 );
 
-const { catalogs } = await import("./locale-catalog.ts");
+const { catalogs, DEFAULT_LOCALE, resolveSavedLocale } = await import("./locale-catalog.ts");
 
 const REQUIRED_KEYS = [
   "stats.intro",
   "stats.noDailySettled",
   "home.historyLink",
   "home.timesEt",
+  "home.timesTaipei",
+  "home.intro",
+  "home.glossary",
+  "card.tipoffTaipei",
+  "card.watch",
+  "detail.watchPick",
   "card.away",
   "card.home",
   "card.confidence",
@@ -57,6 +63,13 @@ describe("locale catalogs", () => {
     assert.equal(catalogs.en["card.ou.over"], "OVER");
     assert.equal(catalogs.en["card.ou.under"], "UNDER");
     assert.doesNotMatch(catalogs.en["card.totalCoverLine"], /過盤|大分|小分/);
+  });
+
+  it("defaults new visitors to Traditional Chinese and respects a saved preference", () => {
+    assert.equal(DEFAULT_LOCALE, "zh-TW");
+    assert.equal(resolveSavedLocale(null), "zh-TW");
+    assert.equal(resolveSavedLocale("en"), "en");
+    assert.equal(resolveSavedLocale("zh-TW"), "zh-TW");
   });
 
   it("does not put English betting jargon in the Chinese catalog", () => {

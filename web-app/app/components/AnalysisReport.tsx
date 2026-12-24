@@ -137,7 +137,11 @@ export function NumbersCard({
                 sub={t('detail.numbersEdge', { edge: signed(proj?.edge ?? 0), sigma: String(p.sigma_spread ?? '') })}
               />
               {bar(p.cover)}
-              <Row label={t('detail.numbersBreakEven')} value="52.4%" />
+              <Row
+                label={t('detail.numbersBreakEven')}
+                value="52.4%"
+                sub={t('detail.breakEvenPlain')}
+              />
             </>
           ) : null}
           <Row

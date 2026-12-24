@@ -298,6 +298,17 @@ class InsightWriterTest(unittest.TestCase):
         cols = {r["name"] for r in conn.execute("PRAGMA table_info(aggregated_picks)")}
         self.assertIn("analysis_facts", cols)
 
+    def test_cover_probability_sentence_is_grammatical(self):
+        en, zh, _ = iw.build_insight(self._ctx())
+        self.assertNotIn("Converted with measured from", en)
+        self.assertNotIn("Converted with the long-run", en)
+        self.assertTrue(
+            "Using the typical spread of results measured from" in en
+            or "Using the long-run" in en
+        )
+        self.assertNotIn("量得換算", zh)
+        self.assertTrue("典型分差換算" in zh or "標準差換算" in zh)
+
 
 if __name__ == "__main__":
     unittest.main()

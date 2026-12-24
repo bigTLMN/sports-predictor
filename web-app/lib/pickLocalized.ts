@@ -1,3 +1,4 @@
+import { polishAnalysisCopy } from './analysisCopy';
 import type { Locale } from './locale-catalog';
 
 /** DB 有繁中欄位時優先；否則將既有英文範本翻成繁中（舊資料相容）。 */
@@ -10,13 +11,29 @@ export function pickSpreadLogic(pick: any, locale: Locale): string {
   return legacySpreadLogicEnToZh(String(raw)) ?? String(raw);
 }
 
+/** Rewrite stored analysis fields for HTML/display without changing source files. */
+export function polishPickAnalysisFields<T extends Record<string, unknown>>(pick: T): T {
+  if (!pick || typeof pick !== 'object') return pick;
+  const next = { ...pick } as T & {
+    analysis_content?: unknown;
+    analysis_content_zh?: unknown;
+  };
+  if (typeof next.analysis_content === 'string') {
+    next.analysis_content = polishAnalysisCopy(next.analysis_content, 'en');
+  }
+  if (typeof next.analysis_content_zh === 'string') {
+    next.analysis_content_zh = polishAnalysisCopy(next.analysis_content_zh, 'zh-TW');
+  }
+  return next;
+}
+
 export function pickAnalysisContent(pick: any, locale: Locale): string {
   const raw = pick?.analysis_content;
   if (raw == null || raw === '') return '';
-  if (locale !== 'zh-TW') return String(raw);
+  if (locale !== 'zh-TW') return polishAnalysisCopy(String(raw), locale);
   const zh = pick?.analysis_content_zh;
-  if (typeof zh === 'string' && zh.trim() !== '') return zh;
-  return legacyAnalysisEnToZh(String(raw)) ?? String(raw);
+  if (typeof zh === 'string' && zh.trim() !== '') return polishAnalysisCopy(zh, locale);
+  return polishAnalysisCopy(legacyAnalysisEnToZh(String(raw)) ?? String(raw), locale);
 }
 
 function legacySpreadLogicEnToZh(en: string): string | null {

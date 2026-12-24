@@ -6,6 +6,7 @@ import dynamic from 'next/dynamic';
 import { useI18n } from '@/lib/i18n';
 import { resolveDisplayedOutcomes } from '@/lib/pickModelLabels';
 import { dailyRateDisplay } from '@/lib/dailyStats';
+import TermHint from './TermHint';
 
 const TrendChart = dynamic(() => import('./TrendChart'), {
   ssr: false,
@@ -120,6 +121,25 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
     });
   };
 
+  const marketContext = useMemo(() => {
+    const spread = countSpreadLegs(historyPicks);
+    const total = countTotalLegs(historyPicks);
+    const last7 = historyPicks.filter((p) => inRollingCalendarWindow(p, 7));
+    const last30 = historyPicks.filter((p) => inRollingCalendarWindow(p, 30));
+    return {
+      spread: { ...spread, rate: pct(spread.w, spread.l) },
+      total: { ...total, rate: pct(total.w, total.l) },
+      last7: {
+        spread: { ...countSpreadLegs(last7), rate: pct(countSpreadLegs(last7).w, countSpreadLegs(last7).l) },
+        total: { ...countTotalLegs(last7), rate: pct(countTotalLegs(last7).w, countTotalLegs(last7).l) },
+      },
+      last30: {
+        spread: { ...countSpreadLegs(last30), rate: pct(countSpreadLegs(last30).w, countSpreadLegs(last30).l) },
+        total: { ...countTotalLegs(last30), rate: pct(countTotalLegs(last30).w, countTotalLegs(last30).l) },
+      },
+    };
+  }, [historyPicks]);
+
   const rollingSnapshots = useMemo(() => {
     const windows = [7, 30, 90] as const;
     if (!historyPicks?.length) return null;
@@ -212,6 +232,52 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
         {t('stats.intro')}
       </p>
 
+      {hasHistory ? (
+        <div className="mb-6 rounded-xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-700 dark:bg-slate-900/50">
+          <div className="mb-3 text-sm font-black text-slate-800 dark:text-slate-100">
+            {t('stats.contextTitle')}
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <ContextLeg
+              label={t('stats.label.spread')}
+              hint={t('glossary.spreadDef')}
+              rate={marketContext.spread.rate}
+              wins={marketContext.spread.w}
+              losses={marketContext.spread.l}
+              t={t}
+            />
+            <ContextLeg
+              label={t('stats.label.total')}
+              hint={t('glossary.totalDef')}
+              rate={marketContext.total.rate}
+              wins={marketContext.total.w}
+              losses={marketContext.total.l}
+              t={t}
+            />
+          </div>
+          <div className="mt-3 grid gap-2 text-sm text-slate-700 dark:text-slate-200 sm:grid-cols-2">
+            <p>
+              <span className="font-black">{t('stats.recent7')}</span>
+              {' · '}
+              {t('stats.label.spread')} {rateOrDash(marketContext.last7.spread.rate)}
+              {' · '}
+              {t('stats.label.total')} {rateOrDash(marketContext.last7.total.rate)}
+            </p>
+            <p>
+              <span className="font-black">{t('stats.recent30')}</span>
+              {' · '}
+              {t('stats.label.spread')} {rateOrDash(marketContext.last30.spread.rate)}
+              {' · '}
+              {t('stats.label.total')} {rateOrDash(marketContext.last30.total.rate)}
+            </p>
+          </div>
+          <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            {t('stats.breakEvenNote')}
+            <TermHint text={t('glossary.breakEvenDef')} />
+          </p>
+        </div>
+      ) : null}
+
       {/* 數據看板 */}
       <div className="grid grid-cols-2 gap-6 divide-x divide-slate-100 dark:divide-slate-800 mb-6">
         <div className="text-center">
@@ -219,7 +285,7 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
             {t('stats.daily')} {metricLabel}
           </div>
           <div className="flex justify-center items-baseline gap-1.5">
-            <span className="text-3xl font-black text-slate-800 dark:text-white">
+            <span className="text-2xl font-black text-slate-800 dark:text-white">
               {dayDisplay.kind === 'rate' ? `${dayDisplay.rate}%` : '—'}
             </span>
           </div>
@@ -237,7 +303,7 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
             {t('stats.allTime')} {metricLabel}
           </div>
           <div className="flex justify-center items-baseline gap-1.5">
-            <span className={`text-3xl font-black ${seasonRate >= 53 ? 'text-green-600' : 'text-amber-500'}`}>
+            <span className={`text-2xl font-black ${seasonRate >= 53 ? 'text-green-600' : 'text-amber-500'}`}>
               {seasonRate}%
             </span>
           </div>
@@ -326,6 +392,41 @@ type Snapshot = {
   total: Leg;
   combined: Leg;
 };
+
+function rateOrDash(rate: number | null): string {
+  return rate == null ? '—' : `${rate}%`;
+}
+
+function ContextLeg({
+  label,
+  hint,
+  rate,
+  wins,
+  losses,
+  t,
+}: {
+  label: string;
+  hint: string;
+  rate: number | null;
+  wins: number;
+  losses: number;
+  t: (key: string, vars?: Record<string, string | number>) => string;
+}) {
+  return (
+    <div className="rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-[#161b22]">
+      <div className="flex items-center text-sm font-bold text-slate-600 dark:text-slate-300">
+        {label}
+        <TermHint text={hint} />
+      </div>
+      <div className="mt-1 text-xl font-black tabular-nums text-slate-900 dark:text-white">
+        {rateOrDash(rate)}
+      </div>
+      <div className="mt-1 text-sm font-bold">
+        <WinLoss wins={wins} losses={losses} t={t} />
+      </div>
+    </div>
+  );
+}
 
 function WinLoss({
   wins,

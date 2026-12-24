@@ -17,7 +17,9 @@ export default function HomeMarketBoard({
         <div className="h-[1px] flex-1 bg-gradient-to-r from-slate-300 dark:from-slate-800 to-transparent" />
       </div>
       {picks.length > 0 ? (
-        <p className="text-sm font-bold text-slate-600 dark:text-slate-300">{t('home.timesEt')}</p>
+        <p className="text-sm font-bold text-slate-600 dark:text-slate-300">
+          {t('home.timesTaipei')} {t('home.timesEt')}
+        </p>
       ) : null}
 
       {picks.length === 0 ? (

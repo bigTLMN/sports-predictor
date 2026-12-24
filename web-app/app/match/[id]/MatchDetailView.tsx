@@ -23,7 +23,10 @@ import { pickAnalysisContent } from '@/lib/pickLocalized';
 import AppearanceSwitch from '@/app/components/AppearanceSwitch';
 import HistoryLink from '@/app/components/HistoryLink';
 import { AnalysisText, FactsTable, NumbersCard } from '@/app/components/AnalysisReport';
-import { formatMatchTipoffDate } from '@/lib/displayTime';
+import { formatMatchTipoffDate, formatMatchTipoffEt } from '@/lib/displayTime';
+import { pickStance } from '@/lib/pickStance';
+import Glossary from '@/app/components/Glossary';
+import TermHint from '@/app/components/TermHint';
 
 export default function MatchDetailView({ pick }: { pick: any }) {
   const { t, locale } = useI18n();
@@ -74,6 +77,14 @@ export default function MatchDetailView({ pick }: { pick: any }) {
       ? { home: Number(m.home_score), away: Number(m.away_score) }
       : null;
   const { spreadOutcome, totalOutcome } = resolveDisplayedOutcomes(pick);
+  const stance = pickStance(displayConfidence);
+  const pickBadge =
+    !hasSpreadLine
+      ? t('detail.totalAnalysis')
+      : stance === 'watch'
+        ? t('detail.watchPick')
+        : t('detail.officialPick');
+  const etClock = formatMatchTipoffEt(m.start_time, locale);
   const outcomeText = (value: string | null | undefined) => {
     if (value === 'WIN') return t('common.win');
     if (value === 'LOSS') return t('common.loss');
@@ -90,6 +101,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
             <span className="font-bold text-sm tracking-wide uppercase">{t('detail.back')}</span>
           </Link>
           <HistoryLink />
+          <Glossary compact />
         </div>
         <div className="flex max-w-full flex-wrap items-center justify-end gap-2">
           <AppearanceSwitch compact />
@@ -98,7 +110,24 @@ export default function MatchDetailView({ pick }: { pick: any }) {
       </div>
 
       <main className="max-w-4xl mx-auto p-4 sm:p-6 md:p-12">
-        <div className="flex flex-col md:flex-row justify-between items-center mb-16 gap-8 relative">
+        {hasPublishedMarket ? (
+          <div className="mb-6 rounded-2xl border border-blue-500/30 bg-gradient-to-br from-blue-900/40 to-slate-900 p-4 text-white md:hidden">
+            <div className="text-xs font-black tracking-widest text-blue-300">{pickBadge}</div>
+            <div className="mt-1 text-2xl font-black leading-tight">
+              {hasSpreadLine ? spreadPickText : totalCoverText ?? t('detail.noSpreadPick')}
+            </div>
+            {showConfidence ? (
+              <div className="mt-2 text-sm font-bold text-blue-200">
+                {t('detail.confidence')} {displayConfidence}%
+              </div>
+            ) : null}
+            {stance === 'watch' ? (
+              <p className="mt-2 text-sm leading-relaxed text-amber-200">{t('card.watchNote')}</p>
+            ) : null}
+          </div>
+        ) : null}
+
+        <div className="flex flex-col md:flex-row justify-between items-center mb-8 md:mb-16 gap-8 relative">
           <div className="flex flex-col items-center gap-4 flex-1">
             <img
               src={m.away_team.logo_url}
@@ -112,9 +141,12 @@ export default function MatchDetailView({ pick }: { pick: any }) {
           </div>
 
           <div className="flex flex-col items-center justify-center shrink-0 z-10">
-            <div className="text-5xl font-black text-slate-700/30 italic absolute select-none">VS</div>
-            <div className="bg-slate-800 text-slate-300 px-4 py-1 rounded-full text-sm mb-2 border border-slate-700">
+            <div className="pointer-events-none absolute hidden text-5xl font-black italic text-slate-700/30 select-none sm:block">VS</div>
+            <div className="bg-slate-800 text-slate-300 px-4 py-1 rounded-full text-sm mb-2 border border-slate-700 text-center">
               {isFinished ? t('card.final') : formatMatchTipoffDate(m.start_time, locale)}
+              {!isFinished && etClock ? (
+                <div className="text-[11px] font-bold text-slate-400">{etClock}</div>
+              ) : null}
             </div>
             {finishedScores && (
               <div className="text-3xl font-black text-slate-900 dark:text-white tabular-nums mb-2">
@@ -122,7 +154,10 @@ export default function MatchDetailView({ pick }: { pick: any }) {
               </div>
             )}
             <div className="text-center space-y-1">
-              <div className="text-slate-600 dark:text-slate-300 text-sm font-bold tracking-widest uppercase">{t('card.vegas')}</div>
+              <div className="flex items-center justify-center text-slate-600 dark:text-slate-300 text-sm font-bold tracking-widest uppercase">
+                {t('card.vegas')}
+                <TermHint text={t('glossary.spreadDef')} />
+              </div>
               <div className="text-xl font-black text-slate-900 dark:text-white">
                 {m.home_team.code}{' '}
                 {marketSpread !== null ? formatSignedLine(marketSpread) : '—'}
@@ -151,7 +186,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
         <div className="mb-12">
           <div className="bg-gradient-to-br from-blue-900/40 to-slate-900 border border-blue-500/30 rounded-3xl p-8 relative overflow-hidden">
             <div className="absolute top-0 right-0 bg-blue-500 text-white text-sm font-black px-4 py-2 rounded-bl-2xl uppercase tracking-widest">
-              {hasSpreadLine ? t('detail.officialPick') : t('detail.totalAnalysis')}
+              {pickBadge}
             </div>
 
             <div className="relative z-10 flex flex-col md:flex-row gap-8 items-center">
@@ -173,6 +208,11 @@ export default function MatchDetailView({ pick }: { pick: any }) {
                 </div>
               ) : null}
             </div>
+            {stance === 'watch' ? (
+              <p className="relative z-10 mt-4 text-sm leading-relaxed text-amber-200">{t('card.watchNote')}</p>
+            ) : (
+              <p className="relative z-10 mt-4 text-sm leading-relaxed text-blue-100">{t('detail.breakEvenPlain')}</p>
+            )}
           </div>
         </div>
 

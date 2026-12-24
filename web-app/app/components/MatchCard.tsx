@@ -19,7 +19,8 @@ import {
 } from '@/lib/pickModelLabels';
 import { useI18n } from '@/lib/i18n';
 import { pickSpreadLogic } from '@/lib/pickLocalized';
-import { formatMatchTipoff } from '@/lib/displayTime';
+import { formatMatchTipoff, formatMatchTipoffEt } from '@/lib/displayTime';
+import { pickStance } from '@/lib/pickStance';
 
 interface MatchCardProps {
   pick: any;
@@ -76,6 +77,10 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
       : null;
 
   const spreadLogicDisplay = pickSpreadLogic(pick, locale);
+  const stance = pickStance(hasSpreadLine ? pick.confidence_score : pick.ou_confidence ?? pick.confidence_score);
+  const stanceLabel =
+    stance === 'watch' ? t('card.watch') : stance === 'recommend' ? t('card.recommend') : null;
+  const etClock = formatMatchTipoffEt(m.start_time, locale);
 
   const { spreadOutcome: displaySpreadOutcome, totalOutcome: displayTotalOutcome } =
     resolveDisplayedOutcomes(pick);
@@ -113,7 +118,12 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
           )}
 
           <div className="absolute top-0 left-0 bg-slate-900 text-white px-3 py-1.5 rounded-br-xl z-10 shadow-sm">
-            <div className="text-sm font-bold tracking-widest text-slate-400 uppercase mb-0.5">{t('card.vegas')}</div>
+            <div
+              className="text-sm font-bold tracking-widest text-slate-400 uppercase mb-0.5"
+              title={t('glossary.spreadDef')}
+            >
+              {t('card.vegas')}
+            </div>
             <div className="text-base font-black leading-none flex items-center gap-1">
               <span>{m.home_team.code}</span>
               <span className="text-yellow-400">{spreadText}</span>
@@ -153,6 +163,11 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
               ) : (
                 <span className="text-sm font-bold text-slate-800 mt-1 bg-white px-2 py-0.5 rounded border border-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:border-slate-600 text-center">
                   {formatMatchTipoff(m.start_time, locale)}
+                  {etClock ? (
+                    <span className="mt-0.5 block text-[11px] font-bold text-slate-500 dark:text-slate-400">
+                      {etClock}
+                    </span>
+                  ) : null}
                 </span>
               )}
             </div>
@@ -205,6 +220,17 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                       >
                         {t('card.aiAnalysis')}
                       </span>
+                      {stanceLabel ? (
+                        <span
+                          className={
+                            stance === 'watch'
+                              ? 'rounded-full bg-amber-100 px-2 py-0.5 text-xs font-black text-amber-800 dark:bg-amber-950/60 dark:text-amber-200'
+                              : 'rounded-full bg-blue-100 px-2 py-0.5 text-xs font-black text-blue-800 dark:bg-blue-950/60 dark:text-blue-200'
+                          }
+                        >
+                          {stanceLabel}
+                        </span>
+                      ) : null}
                     </div>
 
                     <div className="flex shrink-0 items-center gap-1 text-sm font-black uppercase text-slate-900 bg-white border border-slate-300 px-2 py-1 rounded shadow-sm dark:text-white dark:bg-slate-700 dark:border-slate-500 group-hover:bg-orange-500 group-hover:text-white group-hover:border-orange-500 transition-all">
@@ -232,7 +258,12 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                         <div className={twMerge('text-xl font-black', isHighConfidence ? 'text-blue-600 dark:text-blue-300' : 'text-slate-700 dark:text-slate-100')}>
                           {pick.confidence_score}%
                         </div>
-                        <div className="text-sm font-bold text-slate-500 dark:text-slate-400">{t('card.confidence')}</div>
+                        <div
+                          className="text-sm font-bold text-slate-500 dark:text-slate-400"
+                          title={t('glossary.confidenceDef')}
+                        >
+                          {t('card.confidence')}
+                        </div>
                         <div className="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full mt-1 overflow-hidden">
                           <div
                             className={twMerge(
@@ -276,6 +307,12 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                       </div>
                     </div>
                   )}
+
+                  {stance === 'watch' ? (
+                    <p className="relative z-10 mb-2 text-xs leading-relaxed text-amber-800 dark:text-amber-200">
+                      {t('card.watchNote')}
+                    </p>
+                  ) : null}
 
                   {totalCoverText && (
                     <>

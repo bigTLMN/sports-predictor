@@ -31,8 +31,47 @@ export function matchesOnDate(snapshot, yyyyMmDd) {
     .sort((a, b) => new Date(a.start_time) - new Date(b.start_time));
 }
 
+function taipeiDateKey(startTime, fallbackDate) {
+  if (startTime) {
+    const instant = new Date(startTime);
+    if (!Number.isNaN(instant.getTime())) {
+      return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Taipei",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(instant);
+    }
+  }
+  if (typeof fallbackDate === "string" && fallbackDate.trim()) {
+    return fallbackDate.slice(0, 10);
+  }
+  return null;
+}
+
+export function matchesOnTaipeiDate(snapshot, yyyyMmDd) {
+  return snapshot.matches
+    .filter((m) => taipeiDateKey(m.start_time, m.date) === yyyyMmDd)
+    .sort((a, b) => new Date(a.start_time) - new Date(b.start_time));
+}
+
 export function latestDate(snapshot, today) {
   const dates = [...new Set(snapshot.matches.map((m) => m.date))].sort();
+  const onOrAfter = dates.filter((d) => d >= today);
+  if (onOrAfter.length) return onOrAfter[0];
+  const before = dates.filter((d) => d < today);
+  if (before.length) return before[before.length - 1];
+  return null;
+}
+
+export function latestTaipeiDate(snapshot, today) {
+  const dates = [
+    ...new Set(
+      snapshot.matches
+        .map((m) => taipeiDateKey(m.start_time, m.date))
+        .filter(Boolean)
+    ),
+  ].sort();
   const onOrAfter = dates.filter((d) => d >= today);
   if (onOrAfter.length) return onOrAfter[0];
   const before = dates.filter((d) => d < today);

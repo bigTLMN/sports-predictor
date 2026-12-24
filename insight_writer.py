@@ -531,8 +531,8 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
         else f"the long-run {q['sigma_spread']:.1f}-point spread of NBA results around the line"
     )
     sigma_note_zh = (
-        f"以本季 {q['sigma_n']} 場實際結果量得" if q["sigma_measured"]
-        else f"採 NBA 長期結果相對盤口的 {q['sigma_spread']:.1f} 分標準差"
+        f"依本季 {q['sigma_n']} 場實際結果量得的典型分差" if q["sigma_measured"]
+        else f"依 NBA 長期結果相對盤口的 {q['sigma_spread']:.1f} 分標準差"
     )
 
     en: List[str] = []
@@ -597,8 +597,13 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
                 f"勝率 {_pct(q['p_win_market'])}；模型估 {rec} {_signed(model_rec)}（勝率 {_pct(q['p_win_model'])}），"
                 f"與盤口差 {abs(edge_pts):.1f} 分，{'有利於' if edge_pts > 0 else '不利於'}過盤。"
             )
+            convert_en = (
+                f"Using the typical spread of results {sigma_note_en}"
+                if q["sigma_measured"]
+                else f"Using {sigma_note_en}"
+            )
             en.append(
-                f"Converted with {sigma_note_en}, a {abs(edge_pts):.1f}-point edge is a {_pct(q['p_cover'])} chance of covering; "
+                f"{convert_en}, a {abs(edge_pts):.1f}-point edge is a {_pct(q['p_cover'])} chance of covering; "
                 f"break-even at standard -110 pricing is 52.4%."
             )
             zh.append(

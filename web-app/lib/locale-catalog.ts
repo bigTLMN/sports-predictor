@@ -3,6 +3,12 @@
 export type Locale = 'en' | 'zh-TW';
 
 export const LOCALE_STORAGE_KEY = 'edge-analytics-locale';
+export const DEFAULT_LOCALE: Locale = 'zh-TW';
+
+export function resolveSavedLocale(saved: string | null | undefined): Locale {
+  if (saved === 'en' || saved === 'zh-TW') return saved;
+  return DEFAULT_LOCALE;
+}
 
 type Messages = Record<string, string>;
 
@@ -11,15 +17,20 @@ const en: Messages = {
     'These numbers summarize settled AI picks only. Spread = ATS vs the posted line; Total = over/under vs the line. Combined counts both legs per game. Switch tabs to change what the chart measures.',
   'stats.intro.zhNote': '',
 
-  'stats.tab.spread': 'SPREAD',
-  'stats.tab.total': 'TOTAL',
-  'stats.tab.combined': 'COMBINED',
+  'stats.tab.spread': 'Spread',
+  'stats.tab.total': 'Total',
+  'stats.tab.combined': 'Combined',
   'stats.label.spread': 'Spread',
   'stats.label.total': 'Total',
   'stats.label.combined': 'Combined',
   'stats.daily': 'Daily',
   'stats.allTime': 'All-time',
-  'stats.trendTitle': 'Trend Analysis',
+  'stats.trendTitle': 'Trend analysis',
+  'stats.contextTitle': 'How to read the record',
+  'stats.recent7': 'Last 7 days',
+  'stats.recent30': 'Last 30 days',
+  'stats.breakEvenNote':
+    'At standard -110 odds, a 52.4% win rate is break-even. Below that, the model is not covering the juice. This is context, not a betting tip.',
   'stats.market': 'Market',
   'stats.days': 'days',
   'stats.nDays': '{n}D',
@@ -35,11 +46,21 @@ const en: Messages = {
 
   'trend.dailyRate': '{label} · daily rate (by game day)',
 
-  'home.marketTitle': 'Market Board',
+  'home.marketTitle': "Today's games",
   'home.historyLink': 'Model history',
-  'home.timesEt': 'Tip-off times are Eastern Time, matching the NBA slate date.',
-  'home.noAction': 'No Action',
-  'home.noActionSub': 'Scouting for new edges...',
+  'home.timesTaipei': 'Game times are Taipei time. The date follows the Taipei calendar.',
+  'home.timesEt': 'Eastern Time is shown only as a secondary clock.',
+  'home.intro':
+    'This site is NBA game data analysis and model predictions. It is for reference only and is not betting advice.',
+  'home.howTitle': 'How to read this page',
+  'home.how1': '1. Check the posted line (spread and total).',
+  'home.how2': '2. Check the model side and its confidence.',
+  'home.how3': '3. Compare that with the historical record.',
+  'home.glossary': 'Glossary',
+  'home.badge': 'Data driven',
+  'home.badgeSub': 'Systematic value',
+  'home.noAction': 'No games',
+  'home.noActionSub': 'Waiting for the next slate...',
 
   'footer.title': 'EDGE ANALYTICS',
   'footer.disclaimer':
@@ -62,7 +83,12 @@ const en: Messages = {
   'card.away': 'AWAY',
   'card.home': 'HOME',
   'card.confidence': 'Confidence',
+  'card.tipoffTaipei': 'Taipei time',
   'card.tipoffEt': 'ET',
+  'card.watch': 'Watching',
+  'card.recommend': 'Leaning',
+  'card.watchNote':
+    'Confidence is below the 52.4% needed to break even at -110, so the model edge is small. Not a recommended bet.',
   'card.final': 'FINAL',
   'card.finalTotalAlign': '{pts} pts · line {line} · {edge}',
   'card.finalSpreadAlign': '{edge} vs line',
@@ -88,12 +114,13 @@ const en: Messages = {
   'card.ou.under': 'UNDER',
 
   // Match detail
-  'detail.back': 'Back to Market',
+  'detail.back': 'Back to games',
   'detail.edgePro': 'Edge Analytics Pro',
-  'detail.away': 'AWAY',
-  'detail.home': 'HOME',
-  'detail.vegasSpread': 'Vegas Spread',
-  'detail.officialPick': 'Official Pick',
+  'detail.away': 'Away',
+  'detail.home': 'Home',
+  'detail.vegasSpread': 'Posted spread',
+  'detail.officialPick': 'Model lean',
+  'detail.watchPick': 'Watching',
   'detail.totalAnalysis': 'Total & Analysis',
   'detail.algoProj': 'Algorithm Projection',
   'detail.spreadWithheldLabel': 'Spread withheld',
@@ -117,7 +144,9 @@ const en: Messages = {
   'detail.numbersTitle': 'By the Numbers',
   'detail.numbersCover': '{team} cover probability',
   'detail.numbersEdge': 'Model vs line {edge} pts · outcome spread ±{sigma}',
-  'detail.numbersBreakEven': 'Break-even at -110',
+  'detail.numbersBreakEven': 'Break-even at -110 (52.4%)',
+  'detail.breakEvenPlain':
+    '52.4% is the win rate needed to break even at standard -110 odds. A coin flip is 50%, so a small edge above 50% can still lose money after the sportsbook cut.',
   'detail.numbersWin': '{team} win probability',
   'detail.numbersWinSub': 'Model / market implied',
   'detail.numbersTotal': '{side} probability',
@@ -135,6 +164,32 @@ const en: Messages = {
   'nav.prevDay': 'Previous day',
   'nav.nextDay': 'Next day',
   'nav.pickDate': 'Choose a slate date',
+  'nav.taipeiDate': 'Taipei date',
+
+  'glossary.title': 'Glossary',
+  'glossary.close': 'Close',
+  'glossary.spreadTerm': 'Spread',
+  'glossary.spreadDef':
+    'The posted point handicap. A favorite must win by more than the line; an underdog can lose by fewer points than the line, or win, and still cover.',
+  'glossary.atsTerm': 'ATS (against the spread)',
+  'glossary.atsDef':
+    'Whether a side beat the posted spread. ATS wins and losses are not the same as straight-up game wins and losses.',
+  'glossary.totalTerm': 'Total (O/U)',
+  'glossary.totalDef':
+    'The posted combined score. Over means the two teams score more than the line; under means they score less.',
+  'glossary.minus110Term': '-110',
+  'glossary.minus110Def':
+    'A common sportsbook price. You risk 110 to win 100, so you need to win more than half the time just to break even.',
+  'glossary.coverTerm': 'Cover',
+  'glossary.coverDef':
+    'The pick beats the posted line. For a spread, the team covers if it wins by enough or loses by little enough. For a total, over or under covers if the combined score lands on that side.',
+  'glossary.breakEvenTerm': 'Break-even 52.4%',
+  'glossary.breakEvenDef':
+    'At -110, 52.4% is the win rate that neither makes nor loses money over time. 50% is a coin flip and is still below break-even.',
+  'glossary.confidenceTerm': 'Confidence',
+  'glossary.confidenceDef':
+    'The model’s estimated chance that the published side covers. It is not a guarantee. Below 52.4% the edge is smaller than the -110 break-even.',
+  'term.hint': 'What does this mean?',
 
   'perf.title': 'Model history',
   'perf.home': 'Home',
@@ -193,21 +248,26 @@ const zhTW: Messages = {
   'stats.intro.zhNote': '',
 
   'stats.tab.spread': '讓分',
-  'stats.tab.total': '大小',
+  'stats.tab.total': '大小分',
   'stats.tab.combined': '合併',
   'stats.label.spread': '讓分',
-  'stats.label.total': '大小',
+  'stats.label.total': '大小分',
   'stats.label.combined': '合併',
   'stats.daily': '今日區間',
   'stats.allTime': '累積',
   'stats.trendTitle': '走勢',
+  'stats.contextTitle': '怎麼看這些戰績',
+  'stats.recent7': '近 7 天',
+  'stats.recent30': '近 30 天',
+  'stats.breakEvenNote':
+    '標準 -110 賠率下，打平勝率是 52.4%。低於這個數字，代表長期還付不起莊家抽成。這裡只提供對照，不是投注建議。',
   'stats.market': '盤別',
   'stats.days': '天',
   'stats.nDays': '{n} 天',
   'stats.legWin': '{n}勝',
   'stats.legLoss': '{n}負',
   'stats.row.spread': '讓分',
-  'stats.row.total': '大小',
+  'stats.row.total': '大小分',
   'stats.row.combined': '合併',
   'stats.noDailyResults': '此區間與「{label}」尚無每日已結算資料，可改選 30 天／90 天或待更多場次。',
   'stats.noDailySettled': '尚無已結算場次',
@@ -215,11 +275,20 @@ const zhTW: Messages = {
 
   'trend.dailyRate': '{label} · 依比賽日的每日命中率',
 
-  'home.marketTitle': '盤面',
+  'home.marketTitle': '今日賽事',
   'home.historyLink': '模型歷史績效',
-  'home.timesEt': '開賽時間為美東時間，與 NBA 比賽日一致。',
+  'home.timesTaipei': '開賽時間為台北時間，日期也依台北日曆顯示。',
+  'home.timesEt': '美東時間僅作對照。',
+  'home.intro': '本站提供 NBA 賽事數據分析與模型預測，僅供參考，非投注建議。',
+  'home.howTitle': '如何閱讀本頁',
+  'home.how1': '1. 看盤口：先看讓分與大小分。',
+  'home.how2': '2. 看模型方向與信心。',
+  'home.how3': '3. 對照歷史績效。',
+  'home.glossary': '名詞解釋',
+  'home.badge': '數據驅動',
+  'home.badgeSub': '系統化分析',
   'home.noAction': '本日無賽事',
-  'home.noActionSub': '等待新邊際…',
+  'home.noActionSub': '等待下一輪賽程…',
 
   'footer.title': 'EDGE ANALYTICS',
   'footer.disclaimer':
@@ -236,12 +305,16 @@ const zhTW: Messages = {
 
   'card.highValue': '高價值',
   'card.vegas': '盤口',
-  'card.vegasTotal': '大小',
+  'card.vegasTotal': '大小分',
   'card.at': '開賽',
   'card.away': '客隊',
   'card.home': '主隊',
-  'card.confidence': '信心',
+  'card.confidence': '信心值',
+  'card.tipoffTaipei': '台北時間',
   'card.tipoffEt': '美東',
+  'card.watch': '觀察中',
+  'card.recommend': '推薦',
+  'card.watchNote': '信心低於打平所需的 52.4%，代表模型優勢很小。不建議下注。',
   'card.final': '完賽',
   'card.finalTotalAlign': '總分 {pts}（盤 {line}）· 對盤 {edge}',
   'card.finalSpreadAlign': '對盤 {edge}',
@@ -256,7 +329,7 @@ const zhTW: Messages = {
   'card.aiPending': 'AI 分析準備中',
   'card.waitingData': '等待資料…',
   'card.spreadFooter': '讓分',
-  'card.totalFooter': '大小',
+  'card.totalFooter': '大小分',
   'card.spreadWithheld': '本場不發佈讓分建議。',
   'card.pk': '平盤',
   'card.modelWinBy': '模型預測 {code} 贏 {pts} 分',
@@ -266,17 +339,18 @@ const zhTW: Messages = {
   'card.ou.over': '大分',
   'card.ou.under': '小分',
 
-  'detail.back': '返回盤面',
+  'detail.back': '返回今日賽事',
   'detail.edgePro': '進階分析',
   'detail.away': '客隊',
   'detail.home': '主隊',
   'detail.vegasSpread': '盤口讓分',
-  'detail.officialPick': '正式讓分',
+  'detail.officialPick': '推薦',
+  'detail.watchPick': '觀察中',
   'detail.totalAnalysis': '大小分與分析',
   'detail.algoProj': '模型預測',
   'detail.spreadWithheldLabel': '讓分未發佈',
   'detail.noSpreadPick': '無讓分建議',
-  'detail.confidence': '信心',
+  'detail.confidence': '信心值',
   'detail.systemAnalysis': '系統分析',
   'detail.marketIntel': '盤面資訊',
   'detail.totalLine': '大小分盤口',
@@ -295,7 +369,9 @@ const zhTW: Messages = {
   'detail.numbersTitle': '量化指標',
   'detail.numbersCover': '{team} 過盤機率',
   'detail.numbersEdge': '模型與盤口差 {edge} 分・結果分佈 ±{sigma}',
-  'detail.numbersBreakEven': '-110 賠率損益兩平',
+  'detail.numbersBreakEven': '打平勝率 52.4%（-110）',
+  'detail.breakEvenPlain':
+    '52.4% 是標準 -110 賠率下剛好打平所需的勝率。五五波是 50%，即使略高於 50%，扣掉莊家抽成後仍可能虧損。',
   'detail.numbersWin': '{team} 勝率',
   'detail.numbersWinSub': '模型／市場隱含',
   'detail.numbersTotal': '{side}機率',
@@ -313,6 +389,32 @@ const zhTW: Messages = {
   'nav.prevDay': '前一天',
   'nav.nextDay': '後一天',
   'nav.pickDate': '選擇比賽日',
+  'nav.taipeiDate': '台北日期',
+
+  'glossary.title': '名詞解釋',
+  'glossary.close': '關閉',
+  'glossary.spreadTerm': '讓分（Spread）',
+  'glossary.spreadDef':
+    '盤口給的讓分。讓分方要贏超過這個分數才算過盤；受讓方即使輸球，只要輸的分數少於盤口，也算過盤。',
+  'glossary.atsTerm': 'ATS 讓分盤勝負',
+  'glossary.atsDef':
+    '看有沒有打贏讓分盤，不是看單純輸贏球。讓分盤的勝敗和比賽本身的勝敗不是同一件事。',
+  'glossary.totalTerm': '大小分（O/U）',
+  'glossary.totalDef':
+    '兩隊總得分的盤口。大分代表總分高於盤口，小分代表總分低於盤口。',
+  'glossary.minus110Term': '-110',
+  'glossary.minus110Def':
+    '常見賠率：押 110 才能贏 100。所以勝率必須高於一半，長期才打得平。',
+  'glossary.coverTerm': '過盤（cover）',
+  'glossary.coverDef':
+    '預測方向打贏盤口。讓分是球隊過盤，大小分是總分落在大分或小分那一邊。',
+  'glossary.breakEvenTerm': '打平勝率 52.4%',
+  'glossary.breakEvenDef':
+    '在 -110 賠率下，52.4% 是長期不賺不賠的勝率。50% 只是五五波，仍低於打平所需。',
+  'glossary.confidenceTerm': '信心值',
+  'glossary.confidenceDef':
+    '模型估計這次公布方向能過盤的機會，不是保證。低於 52.4% 代表優勢小於 -110 的打平門檻。',
+  'term.hint': '這是什麼意思？',
 
   'perf.title': '模型歷史績效',
   'perf.home': '首頁',
@@ -329,8 +431,8 @@ const zhTW: Messages = {
   'perf.pushes': '平手',
   'perf.decided': '有效場次',
   'perf.winRate': '勝率',
-  'perf.spreadAts': '讓分 ATS',
-  'perf.totalOu': '大小分 O/U',
+  'perf.spreadAts': '讓分盤勝負',
+  'perf.totalOu': '大小分',
   'perf.noMonthDates': '已結算紀錄缺少比賽日期，無法依月份分組',
   'perf.captionOverall': '讓分與大小分總體統計',
   'perf.captionMonth': '{month} 讓分與大小分統計',
@@ -338,7 +440,7 @@ const zhTW: Messages = {
   'perf.notesTitle': '資料說明',
   'perf.source': '本頁統計來源為網站公開的預測紀錄快照。',
   'perf.versioned':
-    '本頁依公開紀錄中的模型版本欄位分組呈現，並列出分版本的讓分 ATS 與大小分 O/U 統計。',
+    '本頁依公開紀錄中的模型版本欄位分組呈現，並列出分版本的讓分盤勝負與大小分統計。',
   'perf.unversioned': '本頁使用的公開預測紀錄沒有模型版本欄位，因此不分版本呈現。',
   'perf.coverage':
     '本頁統計的實際資料區間為 {start} 至 {end}{months}；本頁只列出公開預測紀錄中實際存在的資料。',
@@ -347,7 +449,7 @@ const zhTW: Messages = {
   'perf.faqTitle': '常見問題',
   'perf.faqRateQ': '勝率如何計算？',
   'perf.faqRateA':
-    '勝率等於勝場除以勝場加敗場，也就是勝÷(勝+敗)。平手（PUSH）不計入勝率分母。有效場次同樣只計入已分出勝負的場次。',
+    '勝率等於勝場除以勝場加敗場，也就是勝÷(勝+敗)。平手不計入勝率分母。有效場次同樣只計入已分出勝負的場次。',
   'perf.faqRangeQ': '統計涵蓋哪些期間？',
   'perf.faqRangeEmpty': '目前沒有可統計的已結算預測紀錄，因此沒有可列出的資料區間。',
   'perf.faqVersionQ': '統計是否分模型版本？',

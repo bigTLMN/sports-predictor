@@ -11,8 +11,10 @@ import {
 } from 'react';
 import {
   catalogs,
+  DEFAULT_LOCALE,
   interpolate,
   LOCALE_STORAGE_KEY,
+  resolveSavedLocale,
   type Locale,
 } from './locale-catalog';
 
@@ -27,15 +29,15 @@ type I18nContextValue = {
 const I18nContext = createContext<I18nContextValue | null>(null);
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>('en');
+  const [locale, setLocaleState] = useState<Locale>(DEFAULT_LOCALE);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem(LOCALE_STORAGE_KEY) as Locale | null;
-      if (saved === 'zh-TW' || saved === 'en') setLocaleState(saved);
+      const saved = localStorage.getItem(LOCALE_STORAGE_KEY);
+      setLocaleState(resolveSavedLocale(saved));
     } catch {
-      /* ignore */
+      setLocaleState(DEFAULT_LOCALE);
     }
     setReady(true);
   }, []);

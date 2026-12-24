@@ -76,6 +76,9 @@ export default function DateNavigator({ currentDate: currentDateProp }: { curren
           {formatNavDate(currentDateStr, locale)}
           <svg className="w-4 h-4 text-slate-500 group-hover:text-orange-500 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
         </div>
+        <div className="mt-1 text-xs font-bold text-slate-500 dark:text-slate-400">
+          {t('nav.taipeiDate')}
+        </div>
 
         <input
           ref={dateInputRef}

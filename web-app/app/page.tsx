@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import {
   loadSnapshot,
-  latestDate,
-  matchesOnDate,
+  latestTaipeiDate,
+  matchesOnTaipeiDate,
   historyPicks,
 } from '@/lib/snapshot.mjs';
 import DateNavigator from './components/DateNavigator';
@@ -11,9 +11,11 @@ import HomeMarketBoard from './components/HomeMarketBoard';
 import Footer from './components/Footer';
 import AppearanceSwitch from './components/AppearanceSwitch';
 import HistoryLink from './components/HistoryLink';
-import { format } from 'date-fns';
-import { toZonedTime } from 'date-fns-tz';
+import HomeIntro from './components/HomeIntro';
+import HomeHeroCopy from './components/HomeHeroCopy';
+import { formatInTimeZone } from 'date-fns-tz';
 import { jsonLdString, SITE_NAME, SITE_URL } from '@/lib/seo';
+import { polishPickAnalysisFields } from '@/lib/pickLocalized';
 
 // 強制動態渲染，確保每次進來都會重新跑邏輯
 export const dynamic = 'force-dynamic';
@@ -32,10 +34,8 @@ export default async function Home({
 }) {
   const params = await searchParams;
 
-  const timeZone = 'America/New_York';
   const now = new Date();
-  const zonedDate = toZonedTime(now, timeZone);
-  const todayStr = format(zonedDate, 'yyyy-MM-dd');
+  const todayStr = formatInTimeZone(now, 'Asia/Taipei', 'yyyy-MM-dd');
 
   const snapshot = await loadSnapshot();
 
@@ -44,9 +44,9 @@ export default async function Home({
     : typeof params.date === 'string'
       ? params.date
       : undefined;
-  const targetDate = dateParam || latestDate(snapshot, todayStr) || todayStr;
+  const targetDate = dateParam || latestTaipeiDate(snapshot, todayStr) || todayStr;
 
-  const matches = matchesOnDate(snapshot, targetDate);
+  const matches = matchesOnTaipeiDate(snapshot, targetDate);
   const matchIds = matches.map((m) => m.id);
 
   let picksMap = new Map();
@@ -60,10 +60,10 @@ export default async function Home({
 
   const picks = matches.map((match: any) => {
     const prediction = picksMap.get(match.id) || {};
-    return { ...prediction, matches: match, match_id: match.id };
+    return polishPickAnalysisFields({ ...prediction, matches: match, match_id: match.id });
   });
 
-  const allHistoryData = historyPicks(snapshot);
+  const allHistoryData = historyPicks(snapshot).map((pick) => polishPickAnalysisFields(pick));
 
   const websiteJsonLd = {
     "@context": "https://schema.org",
@@ -85,31 +85,21 @@ export default async function Home({
         <div className="w-full max-w-3xl mx-auto">
           
           {/* Hero Banner */}
-          <div className="relative mb-8 overflow-hidden rounded-2xl border-t-2 border-white/40 shadow-[0_0_40px_rgba(223,189,105,0.3)] [animation:aurora_4s_ease-in-out_infinite]">
+          <div className="relative mb-8 overflow-hidden rounded-2xl border-t-2 border-white/40 bg-[#0D1117] shadow-[0_0_40px_rgba(223,189,105,0.3)] [animation:aurora_4s_ease-in-out_infinite]">
             <img
               src="/cover.png"
-              className="absolute inset-0 w-full h-full object-cover mix-blend-color-burn opacity-50 saturate-150 sepia-[.50]"
+              className="absolute inset-0 hidden h-full w-full object-cover mix-blend-color-burn opacity-50 saturate-150 sepia-[.50] sm:block"
               alt=""
             />
             <div className="relative z-10 flex min-h-48 flex-col p-4 pt-3 md:min-h-60 md:p-10">
               <div className="flex justify-end">
                 <AppearanceSwitch compact />
               </div>
-              <a href="/" className="group mt-3 flex flex-1 flex-col justify-end">
-                <h1 className="text-4xl sm:text-5xl md:text-7xl font-black tracking-tight leading-none uppercase text-white group-hover:text-orange-100 transition-colors">
-                  EDGE <span className="text-orange-400 group-hover:text-orange-300">ANALYTICS</span>
-                </h1>
-                <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2">
-                  <p className="bg-orange-500 text-black font-black px-3 py-1 text-sm uppercase tracking-tighter group-hover:bg-orange-400 transition-colors">
-                    Data Driven
-                  </p>
-                  <p className="text-slate-300 font-bold text-sm tracking-widest uppercase sm:border-l sm:border-slate-700 sm:pl-3 group-hover:text-slate-200 transition-colors">
-                    Systematic Value
-                  </p>
-                </div>
-              </a>
+              <HomeHeroCopy />
             </div>
           </div>
+
+          <HomeIntro />
 
           <div className="mb-8 ">
             <div className="bg-white rounded-xl p-1 border-2 border-slate-200 dark:bg-[#0D1117] dark:border-slate-200/20">

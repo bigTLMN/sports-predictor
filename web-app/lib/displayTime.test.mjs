@@ -18,17 +18,24 @@ export async function resolve(specifier, context, nextResolve) {
   pathToFileURL("./")
 );
 
-const { formatMatchTipoff, formatNavDate, formatNavWeekday } = await import("./displayTime.ts");
+const { formatMatchTipoff, formatMatchTipoffDate, formatNavDate, formatNavWeekday, taipeiDateKey } = await import("./displayTime.ts");
 
 describe("formatMatchTipoff", () => {
-  it("shows Eastern Time for a Christmas afternoon tip, not the visitor clock", () => {
-    assert.equal(formatMatchTipoff("2026-12-25T17:00Z", "en"), "12:00 PM ET");
-    assert.equal(formatMatchTipoff("2026-12-25T17:00Z", "zh-TW"), "12:00 美東");
+  it("shows Taipei time as the primary labeled clock", () => {
+    assert.equal(formatMatchTipoff("2026-12-25T17:00Z", "en"), "1:00 AM Taipei time");
+    assert.equal(formatMatchTipoff("2026-12-25T17:00Z", "zh-TW"), "01:00 台北時間");
   });
 
   it("returns an em dash when the start time is missing or invalid", () => {
     assert.equal(formatMatchTipoff(null, "en"), "—");
     assert.equal(formatMatchTipoff("not-a-date", "en"), "—");
+  });
+});
+
+describe("formatMatchTipoffDate", () => {
+  it("uses the Taipei calendar date so homepage and match page agree", () => {
+    assert.equal(formatMatchTipoffDate("2026-12-25T17:00Z", "zh-TW"), "12月26日 • 01:00 台北時間");
+    assert.equal(taipeiDateKey("2026-12-25T17:00Z"), "2026-12-26");
   });
 });
 

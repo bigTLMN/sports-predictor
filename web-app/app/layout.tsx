@@ -57,7 +57,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('edge-analytics-theme');if(t!=='light')document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}document.documentElement.style.fontSize='';document.documentElement.style.removeProperty('--type-px');try{localStorage.removeItem('edge-analytics-font')}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('edge-analytics-theme');if(t!=='light')document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}try{var l=localStorage.getItem('edge-analytics-locale');document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){document.documentElement.lang='zh-Hant'}document.documentElement.style.fontSize='';document.documentElement.style.removeProperty('--type-px');try{localStorage.removeItem('edge-analytics-font')}catch(e){}})();`,
           }}
         />
       </head>
