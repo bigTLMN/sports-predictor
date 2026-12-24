@@ -225,12 +225,12 @@ export default function MatchDetailView({ pick }: { pick: any }) {
 
             <div className="bg-white border border-slate-200 dark:bg-[#161b22] dark:border-slate-800 rounded-2xl p-5 sm:p-8 shadow-xl">
               {analysisDisplay ? (
-                <AnalysisText text={analysisDisplay} />
+                <AnalysisText text={analysisDisplay} facts={facts} matchDate={m.date} />
               ) : (
                 <p className="text-slate-500 italic">{t('detail.generating')}</p>
               )}
             </div>
-            {facts ? <FactsTable facts={facts} recCode={recCode} oppCode={oppCode} /> : null}
+            {facts ? <FactsTable facts={facts} recCode={recCode} oppCode={oppCode} matchDate={m.date} /> : null}
           </div>
 
           <div className="space-y-6">

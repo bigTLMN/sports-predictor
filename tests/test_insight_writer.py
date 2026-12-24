@@ -23,10 +23,29 @@ def _logs():
                      "steals": 8, "blocks": 5, "turnovers": 12, "plusMinusPoints": 11, "pointsInThePaint": 52,
                      "pointsFastBreak": 16, "pointsFromTurnovers": 18, "pointsSecondChance": 14, "benchPoints": 36})
         rows.append({"gameDateTimeEst": day, "teamId": OPP, "opponentTeamId": REC if i % 5 == 0 else 1,
-                     "home": 0, "win": 0, "teamScore": 106, "opponentScore": 110,
+                     "home": 0, "win": 0, "teamScore": 104, "opponentScore": 115,
                      "fieldGoalsPercentage": 0.44, "threePointersAttempted": 34, "threePointersPercentage": 0.34,
                      "freeThrowsPercentage": 0.81, "reboundsTotal": 42, "reboundsOffensive": 9, "assists": 24,
-                     "steals": 7, "blocks": 4, "turnovers": 15, "plusMinusPoints": -4, "pointsInThePaint": 44,
+                     "steals": 7, "blocks": 4, "turnovers": 15, "plusMinusPoints": -11, "pointsInThePaint": 44,
+                     "pointsFastBreak": 12, "pointsFromTurnovers": 14, "pointsSecondChance": 12, "benchPoints": 30})
+    return pd.DataFrame(rows).sort_values(["teamId", "gameDateTimeEst"])
+
+
+def _old_season_logs():
+    rows = []
+    for i in range(10):
+        day = pd.Timestamp("2026-06-04") + pd.Timedelta(days=i)
+        rows.append({"gameDateTimeEst": day, "teamId": REC, "opponentTeamId": OPP,
+                     "home": 1, "win": 1, "teamScore": 115, "opponentScore": 104,
+                     "fieldGoalsPercentage": 0.49, "threePointersAttempted": 38, "threePointersPercentage": 0.39,
+                     "freeThrowsPercentage": 0.75, "reboundsTotal": 46, "reboundsOffensive": 11, "assists": 28,
+                     "steals": 8, "blocks": 5, "turnovers": 12, "plusMinusPoints": 11, "pointsInThePaint": 52,
+                     "pointsFastBreak": 16, "pointsFromTurnovers": 18, "pointsSecondChance": 14, "benchPoints": 36})
+        rows.append({"gameDateTimeEst": day, "teamId": OPP, "opponentTeamId": REC,
+                     "home": 0, "win": 0, "teamScore": 104, "opponentScore": 115,
+                     "fieldGoalsPercentage": 0.44, "threePointersAttempted": 34, "threePointersPercentage": 0.34,
+                     "freeThrowsPercentage": 0.81, "reboundsTotal": 42, "reboundsOffensive": 9, "assists": 24,
+                     "steals": 7, "blocks": 4, "turnovers": 15, "plusMinusPoints": -11, "pointsInThePaint": 44,
                      "pointsFastBreak": 12, "pointsFromTurnovers": 14, "pointsSecondChance": 12, "benchPoints": 30})
     return pd.DataFrame(rows).sort_values(["teamId", "gameDateTimeEst"])
 
@@ -57,9 +76,12 @@ class InsightWriterTest(unittest.TestCase):
             "pred_margin_rec": 2.3, "raw_margin_rec": 4.1, "pred_total": 229.8, "ou_pick": "OVER",
             "confidence": 71, "ou_confidence": 59, "withhold_spread": False,
             "rec_form": rec_form, "opp_form": opp_form,
-            "rec_profile": iw.team_profile(self.logs, REC), "opp_profile": iw.team_profile(self.logs, OPP),
+            "rec_profile": iw.team_profile(self.logs, REC, as_of_date="2026-10-23"),
+            "opp_profile": iw.team_profile(self.logs, OPP, as_of_date="2026-10-23"),
             "rec_rest": iw.rest_days(rec_form, "2026-10-23"), "opp_rest": iw.rest_days(opp_form, "2026-10-23"),
             "h2h": iw.head_to_head(self.logs, REC, OPP),
+            "rec_nba": REC, "opp_nba": OPP, "rec_db_id": self.rec, "opp_db_id": self.opp,
+            "league": {"profile": iw.league_context(self.logs, as_of_date="2026-10-23")},
         }
         ctx.update(over)
         return ctx
@@ -88,6 +110,15 @@ class InsightWriterTest(unittest.TestCase):
         self.assertNotIn("UNDER", zh)
         self.assertNotIn("•", en.split("## Statistical Profile")[0])
         self.assertEqual(facts["projection"]["edge"], round(2.3 - 6.5, 1))
+        self.assertEqual(
+            round(facts["projection"]["model_margin"] - facts["projection"]["market_margin"], 1),
+            facts["projection"]["edge"],
+        )
+        self.assertEqual(facts["projection"]["market_line"], -6.5)
+        self.assertEqual(facts["projection"]["model_line"], -2.3)
+        self.assertIn("同口徑淨勝差", zh)
+        self.assertIn("same-convention margin edge", en)
+        self.assertNotIn("與盤口差", zh)
         self.assertTrue(any(r["key"] == "fg" for r in facts["rows"]))
         self.assertEqual(facts["form"]["rec"]["wins"], 2)
 
@@ -185,7 +216,7 @@ class InsightWriterTest(unittest.TestCase):
 
     def test_quantified_layer_probabilities_ranks_and_effects(self):
         league = {
-            "profile": iw.league_context(self.logs),
+            "profile": iw.league_context(self.logs, as_of_date="2026-10-23"),
             "effects": iw.historical_effects(self.logs),
             "season": iw.season_ranks(self.conn, "2026-10-23"),
             "sigmas": iw.line_sigmas(self.conn, "2026-10-23"),
@@ -308,6 +339,144 @@ class InsightWriterTest(unittest.TestCase):
         )
         self.assertNotIn("量得換算", zh)
         self.assertTrue("典型分差換算" in zh or "標準差換算" in zh)
+
+    def test_same_convention_plus_line_and_negative_model_margin(self):
+        en, zh, facts = iw.build_insight(self._ctx(
+            rec_code="NY", opp_code="SA", rec_is_home=True, home_code="NY",
+            vegas_spread=4.5, pred_margin_rec=-4.4, raw_margin_rec=-4.4,
+        ))
+        self.assertIn("市場開 NY +4.5", zh)
+        self.assertIn("市場隱含淨勝 -4.5 分", zh)
+        self.assertIn("模型預測 NY 淨勝 -4.4 分", zh)
+        self.assertIn("換算盤口 +4.4", zh)
+        self.assertIn("同口徑淨勝差 +0.1 分", zh)
+        self.assertIn("-4.4 − (-4.5)", zh)
+        self.assertIn("有利於過盤", zh)
+        self.assertNotIn("模型估 NY -4.4", zh)
+        self.assertNotIn("與盤口差 0.1 分", zh)
+        self.assertIn("The market has NY at +4.5", en)
+        self.assertIn("implied margin -4.5", en)
+        self.assertIn("projects a -4.4 margin for NY", en)
+        self.assertIn("equivalent line +4.4", en)
+        self.assertIn("same-convention margin edge of +0.1 points", en)
+        self.assertIn("-4.4 - (-4.5)", en)
+        self.assertEqual(facts["projection"]["market_line"], 4.5)
+        self.assertEqual(facts["projection"]["model_line"], 4.4)
+        self.assertEqual(facts["projection"]["market_margin"], -4.5)
+        self.assertEqual(facts["projection"]["model_margin"], -4.4)
+        self.assertEqual(facts["projection"]["edge"], 0.1)
+        self.assertEqual(
+            round(facts["projection"]["model_margin"] - facts["projection"]["market_margin"], 1),
+            facts["projection"]["edge"],
+        )
+        self.assertLessEqual(
+            abs((facts["projection"]["model_margin"] - facts["projection"]["market_margin"]) - facts["projection"]["edge"]),
+            0.11,
+        )
+
+    def test_zero_edge_does_not_claim_cover_direction(self):
+        en, zh, facts = iw.build_insight(self._ctx(
+            rec_code="NY", rec_is_home=True, home_code="NY",
+            vegas_spread=4.5, pred_margin_rec=-4.5, raw_margin_rec=-4.5,
+        ))
+        self.assertEqual(facts["projection"]["edge"], 0.0)
+        self.assertIn("同口徑淨勝差 0.0 分，與盤口幾乎無差距。", zh)
+        self.assertIn("0.0 分的差距等於", zh)
+        self.assertNotIn("有利於過盤", zh)
+        self.assertNotIn("不利於過盤", zh)
+        self.assertNotIn("分的優勢等於", zh)
+        self.assertIn("virtually no edge over the line", en)
+
+    def test_old_season_box_scores_are_excluded_from_current_window(self):
+        mixed = pd.concat([_old_season_logs(), self.logs], ignore_index=True)
+        filtered = iw.filter_current_season_logs(mixed, "2026-10-23")
+        self.assertTrue((filtered["gameDateTimeEst"] >= pd.Timestamp("2026-10-01")).all())
+        self.assertTrue((filtered["gameDateTimeEst"] < pd.Timestamp("2026-10-23")).all())
+        self.assertIsNone(iw.team_profile(_old_season_logs(), REC, as_of_date="2026-12-25"))
+        stale_league = iw.league_context(_old_season_logs(), as_of_date="2026-12-25")
+        self.assertEqual(stale_league["teams"], 0)
+        current = iw.team_profile(mixed, REC, as_of_date="2026-10-23")
+        self.assertIsNotNone(current)
+        self.assertGreaterEqual(current["last_date"].isoformat(), "2026-10-01")
+
+    def test_stale_profile_omits_statistical_section(self):
+        stale_prof = iw.team_profile(_old_season_logs(), REC)
+        stale_opp = iw.team_profile(_old_season_logs(), OPP)
+        en, zh, facts = iw.build_insight(self._ctx(
+            date="2026-12-25",
+            rec_profile=stale_prof, opp_profile=stale_opp,
+            league={"profile": {"teams": 30, "avg": {"net": -4.7}, "rank": {}}},
+        ))
+        self.assertNotIn("## Statistical Profile", en)
+        self.assertNotIn("## 數據體質", zh)
+        self.assertNotIn("2026-06-13", zh)
+        self.assertNotIn("聯盟平均 -4.7", zh)
+        self.assertNotIn("下方的數據體質佔較大比重", zh)
+        self.assertEqual(facts["rows"], [])
+        self.assertIsNone(facts["profile_through"])
+        self.assertEqual(facts["profile_games"], 0)
+        self.assertEqual(facts["league_teams"], 0)
+
+    def test_season_start_date_uses_october_boundary(self):
+        self.assertEqual(iw.season_start_date("2026-10-23").isoformat(), "2026-10-01")
+        self.assertEqual(iw.season_start_date("2026-12-25").isoformat(), "2026-10-01")
+        self.assertEqual(iw.season_start_date("2026-06-13").isoformat(), "2025-10-01")
+        self.assertEqual(iw.season_start_date("2027-01-05").isoformat(), "2026-10-01")
+
+    def test_head_to_head_excludes_match_day_and_future_games(self):
+        extra = []
+        for day, rec_score, opp_score in (
+            ("2026-10-23", 120, 100),
+            ("2026-10-30", 90, 110),
+        ):
+            extra.append({
+                "gameDateTimeEst": pd.Timestamp(day), "teamId": REC, "opponentTeamId": OPP,
+                "home": 1, "win": int(rec_score > opp_score), "teamScore": rec_score, "opponentScore": opp_score,
+                "fieldGoalsPercentage": 0.49, "threePointersAttempted": 38, "threePointersPercentage": 0.39,
+                "freeThrowsPercentage": 0.75, "reboundsTotal": 46, "reboundsOffensive": 11, "assists": 28,
+                "steals": 8, "blocks": 5, "turnovers": 12, "plusMinusPoints": rec_score - opp_score,
+                "pointsInThePaint": 52, "pointsFastBreak": 16, "pointsFromTurnovers": 18,
+                "pointsSecondChance": 14, "benchPoints": 36,
+            })
+        logs = pd.concat([self.logs, pd.DataFrame(extra)], ignore_index=True)
+        rows = iw.head_to_head(logs, REC, OPP, games=3, before_date="2026-10-23")
+        self.assertEqual([row["date"] for row in rows], ["2026-10-01", "2026-10-06"])
+        self.assertTrue(all(row["date"] < "2026-10-23" for row in rows))
+
+    def test_historical_effects_before_date_excludes_match_day_and_future_games(self):
+        past = []
+        for day, home_margin in (("2026-10-01", 10), ("2026-10-10", 8)):
+            past.append({
+                "gameDateTimeEst": pd.Timestamp(day), "teamId": REC, "opponentTeamId": OPP,
+                "home": 1, "win": 1, "teamScore": 110 + home_margin, "opponentScore": 110,
+                "gameType": "Regular Season",
+            })
+            past.append({
+                "gameDateTimeEst": pd.Timestamp(day), "teamId": OPP, "opponentTeamId": REC,
+                "home": 0, "win": 0, "teamScore": 110, "opponentScore": 110 + home_margin,
+                "gameType": "Regular Season",
+            })
+        future = []
+        for day in ("2026-10-23", "2026-10-30"):
+            future.append({
+                "gameDateTimeEst": pd.Timestamp(day), "teamId": REC, "opponentTeamId": OPP,
+                "home": 1, "win": 1, "teamScore": 160, "opponentScore": 100,
+                "gameType": "Regular Season",
+            })
+            future.append({
+                "gameDateTimeEst": pd.Timestamp(day), "teamId": OPP, "opponentTeamId": REC,
+                "home": 0, "win": 0, "teamScore": 100, "opponentScore": 160,
+                "gameType": "Regular Season",
+            })
+        logs = pd.DataFrame(past + future)
+        leaked = iw.historical_effects(logs)
+        bounded = iw.historical_effects(logs, before_date="2026-10-23")
+        self.assertEqual(leaked["home_n"], 4)
+        self.assertEqual(bounded["home_n"], 2)
+        self.assertAlmostEqual(bounded["home_margin"], 9.0)
+        self.assertEqual(bounded["since"], "2023-10-11")
+        self.assertNotEqual(leaked["home_margin"], bounded["home_margin"])
+        self.assertNotEqual(leaked["since"], bounded["since"])
 
 
 if __name__ == "__main__":

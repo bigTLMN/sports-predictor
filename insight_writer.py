@@ -21,6 +21,7 @@ from pipeline_rules import historical_default_total, historical_missing_spread
 
 FINISHED = ("STATUS_FINISHED", "STATUS_FINAL", "Final")
 PROFILE_GAMES = 10
+LEAGUE_NET_MARGIN_TOLERANCE = 0.5
 # Standard deviation of NBA outcomes around the closing line. Used only when this
 # season does not yet have enough graded games with lines to measure its own.
 DEFAULT_SIGMA_SPREAD = 12.5
@@ -139,10 +140,53 @@ def _nba_only(logs: pd.DataFrame) -> pd.DataFrame:
     return logs[mask]
 
 
-def team_profile(logs: pd.DataFrame, nba_team_id: int, games: int = PROFILE_GAMES) -> Optional[dict]:
+def season_start_date(match_date: str) -> date_type:
+    """NBA season starts 1 Oct: Oct–Dec use that year, Jan–Sep use the previous year."""
+    parsed = date_type.fromisoformat(str(match_date)[:10])
+    year = parsed.year if parsed.month >= 10 else parsed.year - 1
+    return date_type(year, 10, 1)
+
+
+def filter_current_season_logs(logs: pd.DataFrame, as_of_date: Optional[str]) -> pd.DataFrame:
+    """Keep NBA games in the current season window: season_start <= date < as_of_date."""
+    if logs is None or logs.empty:
+        return logs
+    filtered = _nba_only(logs)
+    if not as_of_date:
+        return filtered
+    start = pd.Timestamp(season_start_date(as_of_date))
+    cutoff = pd.Timestamp(str(as_of_date)[:10])
+    return filtered[(filtered["gameDateTimeEst"] >= start) & (filtered["gameDateTimeEst"] < cutoff)]
+
+
+def _profile_last_date(prof: Optional[dict]) -> Optional[date_type]:
+    if not prof:
+        return None
+    last = prof.get("last_date")
+    if last is None:
+        return None
+    if isinstance(last, date_type) and not isinstance(last, datetime):
+        return last
+    if hasattr(last, "date"):
+        try:
+            return last.date()
+        except Exception:
+            pass
+    try:
+        return date_type.fromisoformat(str(last)[:10])
+    except ValueError:
+        return None
+
+
+def team_profile(
+    logs: pd.DataFrame, nba_team_id: int, games: int = PROFILE_GAMES, as_of_date: Optional[str] = None
+) -> Optional[dict]:
     if logs is None or logs.empty:
         return None
-    sub = _nba_only(logs[logs["teamId"] == int(nba_team_id)]).tail(games)
+    window = filter_current_season_logs(logs, as_of_date) if as_of_date else logs
+    if window is None or window.empty:
+        return None
+    sub = _nba_only(window[window["teamId"] == int(nba_team_id)]).tail(games)
     if sub.empty:
         return None
     out = {"games": int(len(sub)), "last_date": sub["gameDateTimeEst"].max().date()}
@@ -156,11 +200,14 @@ def team_profile(logs: pd.DataFrame, nba_team_id: int, games: int = PROFILE_GAME
     return out
 
 
-def league_context(logs: pd.DataFrame, games: int = PROFILE_GAMES) -> dict:
+def league_context(logs: pd.DataFrame, games: int = PROFILE_GAMES, as_of_date: Optional[str] = None) -> dict:
     """League averages and per-team ranks over each team's last `games` box scores."""
+    empty = {"teams": 0, "avg": {}, "rank": {}}
     if logs is None or logs.empty:
-        return {"teams": 0, "avg": {}, "rank": {}}
-    logs = _nba_only(logs)
+        return empty
+    logs = filter_current_season_logs(logs, as_of_date) if as_of_date else _nba_only(logs)
+    if logs is None or logs.empty:
+        return empty
     profiles = {}
     for team_id in logs["teamId"].unique():
         prof = team_profile(logs, int(team_id), games)
@@ -176,15 +223,23 @@ def league_context(logs: pd.DataFrame, games: int = PROFILE_GAMES) -> dict:
         ordered = sorted(values, key=lambda t: t[1], reverse=reverse)
         for position, (tid, _v) in enumerate(ordered, start=1):
             rank[tid][key] = position
+    if len(profiles) == 0 or ("net" in avg and abs(avg["net"]) > LEAGUE_NET_MARGIN_TOLERANCE):
+        return empty
     return {"teams": len(profiles), "avg": avg, "rank": rank}
 
 
-def historical_effects(logs: pd.DataFrame, years: int = EFFECT_YEARS) -> dict:
+def historical_effects(
+    logs: pd.DataFrame, years: int = EFFECT_YEARS, before_date: Optional[str] = None
+) -> dict:
     """Home-court and back-to-back effects measured from the box-score history."""
     out = {}
     if logs is None or logs.empty:
         return out
     df = _nba_only(logs)
+    if before_date:
+        df = df[df["gameDateTimeEst"] < pd.Timestamp(str(before_date)[:10])]
+    if df.empty:
+        return out
     cutoff = df["gameDateTimeEst"].max() - pd.Timedelta(days=365 * years)
     df = df[df["gameDateTimeEst"] >= cutoff].copy()
     if df.empty:
@@ -290,10 +345,16 @@ def line_sigmas(conn, before_date: str) -> dict:
     return out
 
 
-def head_to_head(logs: pd.DataFrame, rec_nba: int, opp_nba: int, games: int = 3) -> List[dict]:
+def head_to_head(
+    logs: pd.DataFrame, rec_nba: int, opp_nba: int, games: int = 3, before_date: Optional[str] = None
+) -> List[dict]:
     if logs is None or logs.empty or "opponentTeamId" not in logs.columns:
         return []
-    sub = logs[(logs["teamId"] == int(rec_nba)) & (logs["opponentTeamId"] == int(opp_nba))].tail(games)
+    sub = logs[(logs["teamId"] == int(rec_nba)) & (logs["opponentTeamId"] == int(opp_nba))]
+    if before_date:
+        cutoff = pd.Timestamp(str(before_date)[:10])
+        sub = sub[sub["gameDateTimeEst"] < cutoff]
+    sub = sub.sort_values("gameDateTimeEst").tail(games)
     rows = []
     for _, r in sub.iterrows():
         rows.append({
@@ -492,7 +553,12 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     model_rec = float(ctx["pred_margin_rec"])
     raw_rec = float(ctx.get("raw_margin_rec", model_rec))
     market_rec = -rec_line if rec_line is not None else 0.0
-    edge_pts = model_rec - market_rec
+    market_m = round(market_rec, 1)
+    model_m = round(model_rec, 1)
+    edge_m = round(model_m - market_m, 1)
+    market_line = round(rec_line, 1) if rec_line is not None else None
+    model_line = round(-model_rec, 1)
+    edge_pts = edge_m
 
     total_line = ctx.get("vegas_total")
     total_default = bool(ctx.get("total_is_default"))
@@ -510,17 +576,36 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     rec_prof, opp_prof = ctx.get("rec_profile"), ctx.get("opp_profile")
     rec_rest, opp_rest = ctx.get("rec_rest"), ctx.get("opp_rest")
     h2h = ctx.get("h2h") or []
-    plus, minus = ranked_edges(rec_prof, opp_prof)
 
     league = ctx.get("league") or {}
     lg_prof = league.get("profile") or {"teams": 0, "avg": {}, "rank": {}}
+    match_date = str(ctx.get("date") or "")[:10]
+    season_start = None
+    try:
+        season_start = season_start_date(match_date) if match_date else None
+    except ValueError:
+        season_start = None
+    rec_last = _profile_last_date(rec_prof)
+    opp_last = _profile_last_date(opp_prof)
+    lg_net = (lg_prof.get("avg") or {}).get("net")
+    profile_valid = bool(
+        rec_prof and opp_prof and season_start
+        and rec_last is not None and rec_last >= season_start
+        and opp_last is not None and opp_last >= season_start
+        and lg_prof.get("teams", 0) > 0
+        and (lg_net is None or abs(float(lg_net)) <= LEAGUE_NET_MARGIN_TOLERANCE)
+    )
+    if not profile_valid:
+        rec_prof, opp_prof = None, None
+        lg_prof = {"teams": 0, "avg": {}, "rank": {}}
+    plus, minus = ranked_edges(rec_prof, opp_prof)
     lg_season = league.get("season") or {"teams": 0, "values": {}, "rank": {}}
     effects = league.get("effects") or {}
     record = league.get("record") or {}
     rec_nba, opp_nba = ctx.get("rec_nba"), ctx.get("opp_nba")
     rec_db, opp_db = ctx.get("rec_db_id"), ctx.get("opp_db_id")
-    rec_rank = lg_prof["rank"].get(rec_nba, {}) if rec_nba is not None else {}
-    opp_rank = lg_prof["rank"].get(opp_nba, {}) if opp_nba is not None else {}
+    rec_rank = (lg_prof.get("rank") or {}).get(rec_nba, {}) if rec_nba is not None else {}
+    opp_rank = (lg_prof.get("rank") or {}).get(opp_nba, {}) if opp_nba is not None else {}
     n_prof = lg_prof.get("teams", 0)
     rec_srank = lg_season["rank"].get(rec_db, {}) if rec_db is not None else {}
     opp_srank = lg_season["rank"].get(opp_db, {}) if opp_db is not None else {}
@@ -585,31 +670,64 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
         en.append(rng.choice(openers_en))
         zh.append(rng.choice(openers_zh))
         if has_spread:
-            article = "an" if f"{abs(market_rec):.1f}"[0] == "8" or f"{abs(market_rec):.1f}".startswith(("11", "18")) else "a"
-            en.append(
-                f"The market has {rec} at {_line(rec_line)}, which implies {article} {abs(market_rec):.1f}-point "
-                f"{'win' if market_rec > 0 else 'loss'} and a {_pct(q['p_win_market'])} win probability. "
-                f"Our projection is {_signed(model_rec)} for {rec} ({_pct(q['p_win_model'])} to win), "
-                f"a gap of {abs(edge_pts):.1f} points {'in favour of' if edge_pts > 0 else 'against'} the cover."
-            )
-            zh.append(
-                f"市場開 {rec} {_line(rec_line)}，等於預期{'贏' if market_rec > 0 else '輸'} {abs(market_rec):.1f} 分、"
-                f"勝率 {_pct(q['p_win_market'])}；模型估 {rec} {_signed(model_rec)}（勝率 {_pct(q['p_win_model'])}），"
-                f"與盤口差 {abs(edge_pts):.1f} 分，{'有利於' if edge_pts > 0 else '不利於'}過盤。"
-            )
+            if abs(edge_m) < 0.05:
+                edge_dir_en = "virtually no edge over the line"
+                edge_dir_zh = "與盤口幾乎無差距"
+            elif edge_m > 0:
+                edge_dir_en = "in favour of the cover"
+                edge_dir_zh = "有利於過盤"
+            else:
+                edge_dir_en = "against the cover"
+                edge_dir_zh = "不利於過盤"
+            if abs(edge_m) < 0.05:
+                en.append(
+                    f"The market has {rec} at {_line(market_line)} (implied margin {_signed(market_m)}, "
+                    f"{_pct(q['p_win_market'])} win probability). Our model projects a {_signed(model_m)} margin "
+                    f"for {rec} (equivalent line {_line(model_line)}, {_pct(q['p_win_model'])} to win), "
+                    f"a same-convention margin edge of {_signed(edge_m)} points "
+                    f"({_signed(model_m)} - ({_signed(market_m)})), {edge_dir_en}."
+                )
+                zh.append(
+                    f"市場開 {rec} {_line(market_line)}（市場隱含淨勝 {_signed(market_m)} 分、勝率 {_pct(q['p_win_market'])}）；"
+                    f"模型預測 {rec} 淨勝 {_signed(model_m)} 分（換算盤口 {_line(model_line)}、勝率 {_pct(q['p_win_model'])}），"
+                    f"同口徑淨勝差 0.0 分，與盤口幾乎無差距。"
+                )
+            else:
+                en.append(
+                    f"The market has {rec} at {_line(market_line)} (implied margin {_signed(market_m)}, "
+                    f"{_pct(q['p_win_market'])} win probability). Our model projects a {_signed(model_m)} margin "
+                    f"for {rec} (equivalent line {_line(model_line)}, {_pct(q['p_win_model'])} to win), "
+                    f"a same-convention margin edge of {_signed(edge_m)} points "
+                    f"({_signed(model_m)} - ({_signed(market_m)})), {edge_dir_en}."
+                )
+                zh.append(
+                    f"市場開 {rec} {_line(market_line)}（市場隱含淨勝 {_signed(market_m)} 分、勝率 {_pct(q['p_win_market'])}）；"
+                    f"模型預測 {rec} 淨勝 {_signed(model_m)} 分（換算盤口 {_line(model_line)}、勝率 {_pct(q['p_win_model'])}），"
+                    f"同口徑淨勝差 {_signed(edge_m)} 分（{_signed(model_m)} − ({_signed(market_m)})），{edge_dir_zh}。"
+                )
             convert_en = (
                 f"Using the typical spread of results {sigma_note_en}"
                 if q["sigma_measured"]
                 else f"Using {sigma_note_en}"
             )
-            en.append(
-                f"{convert_en}, a {abs(edge_pts):.1f}-point edge is a {_pct(q['p_cover'])} chance of covering; "
-                f"break-even at standard -110 pricing is 52.4%."
-            )
-            zh.append(
-                f"{sigma_note_zh}換算，{abs(edge_pts):.1f} 分的優勢等於 {_pct(q['p_cover'])} 的過盤機率；"
-                f"一般 -110 賠率的損益兩平點是 52.4%。"
-            )
+            if abs(edge_m) < 0.05:
+                en.append(
+                    f"{convert_en}, a 0.0-point gap is a {_pct(q['p_cover'])} chance of covering; "
+                    f"break-even at standard -110 pricing is 52.4%."
+                )
+                zh.append(
+                    f"{sigma_note_zh}換算，0.0 分的差距等於 {_pct(q['p_cover'])} 的過盤機率；"
+                    f"一般 -110 賠率的損益兩平點是 52.4%。"
+                )
+            else:
+                en.append(
+                    f"{convert_en}, a {abs(edge_m):.1f}-point edge is a {_pct(q['p_cover'])} chance of covering; "
+                    f"break-even at standard -110 pricing is 52.4%."
+                )
+                zh.append(
+                    f"{sigma_note_zh}換算，{abs(edge_m):.1f} 分的優勢等於 {_pct(q['p_cover'])} 的過盤機率；"
+                    f"一般 -110 賠率的損益兩平點是 52.4%。"
+                )
         elif spread_home is None:
             en.append(
                 f"No spread was posted when this ran, so this is a straight call on the winner: the model has {rec} by "
@@ -684,14 +802,22 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
                 en.append(f"{code} has played {form['games']} ({_record(form)}): {_last_results_en(form)}.")
                 zh.append(f"{code} 已打 {form['games']} 場（{_record(form)}）：{_last_results_zh(form)}。")
             else:
-                en.append(f"{code} has not played yet this season, so its profile below carries more weight.")
-                zh.append(f"{code} 本季尚未出賽，下方的數據體質佔較大比重。")
+                if profile_valid:
+                    en.append(f"{code} has not played yet this season, so its profile below carries more weight.")
+                    zh.append(f"{code} 本季尚未出賽，下方的數據體質佔較大比重。")
+                else:
+                    en.append(f"{code} has not played yet this season.")
+                    zh.append(f"{code} 本季尚未出賽。")
     else:
-        en.append(
-            "Neither team has a completed game on the books yet, so this read leans on the statistical profile "
-            "each side brings into the season rather than current results."
-        )
-        zh.append("兩隊本季都還沒有完賽紀錄，這份判讀主要靠雙方帶進本季的數據體質，而不是當下戰績。")
+        if profile_valid:
+            en.append(
+                "Neither team has a completed game on the books yet, so this read leans on the statistical profile "
+                "each side brings into the season rather than current results."
+            )
+            zh.append("兩隊本季都還沒有完賽紀錄，這份判讀主要靠雙方帶進本季的數據體質，而不是當下戰績。")
+        else:
+            en.append("Neither team has a completed game on the books yet.")
+            zh.append("兩隊本季都還沒有完賽紀錄。")
 
     if h2h:
         wins = sum(1 for g in h2h if g["won"])
@@ -707,9 +833,10 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
         )
 
     # ---- 3. Statistical profile
-    en.append("## Statistical Profile")
-    zh.append("## 數據體質")
-    if rec_prof and opp_prof:
+    if profile_valid:
+        en.append("## Statistical Profile")
+        zh.append("## 數據體質")
+    if profile_valid and rec_prof and opp_prof:
         stale_en = stale_zh = ""
         today = ctx.get("date")
         try:
@@ -785,7 +912,7 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
                 f"穩定度：這段期間 {rec} 單場分差的標準差是 ±{rec_prof['margin_sd']:.1f} 分，{opp} 是 ±{opp_prof['margin_sd']:.1f} 分；"
                 f"{rec} 的表現{'較穩' if rec_prof['margin_sd'] < opp_prof['margin_sd'] else '起伏較大'}。"
             )
-    else:
+    elif profile_valid:
         en.append("Box-score profiles are not available for both teams, so this section is skipped.")
         zh.append("兩隊的技術統計不齊，這一段略過。")
 
@@ -968,16 +1095,18 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
     zh.append("坦白說：" + "；".join(risks_zh) + "。")
 
     facts = _facts(ctx, rec_prof, opp_prof, rec_form, opp_form, rec_rest, opp_rest, h2h,
-                   model_rec, raw_rec, market_rec, pred_total, total_line, total_default,
-                   q, lg_prof, rec_rank, opp_rank, rec_srank, opp_srank, n_season, effects, record)
+                   model_m, raw_rec, market_m, pred_total, total_line, total_default,
+                   q, lg_prof, rec_rank, opp_rank, rec_srank, opp_srank, n_season, effects, record,
+                   edge_m, market_line, model_line, profile_valid)
     return "\n".join(en), "\n".join(zh), facts
 
 
 def _facts(ctx, rec_prof, opp_prof, rec_form, opp_form, rec_rest, opp_rest, h2h,
            model_rec, raw_rec, market_rec, pred_total, total_line, total_default,
-           q, lg_prof, rec_rank, opp_rank, rec_srank, opp_srank, n_season, effects, record) -> dict:
+           q, lg_prof, rec_rank, opp_rank, rec_srank, opp_srank, n_season, effects, record,
+           edge_m=None, market_line=None, model_line=None, profile_valid=True) -> dict:
     rows = []
-    if rec_prof and opp_prof:
+    if profile_valid and rec_prof and opp_prof:
         for key, _col, label_en, label_zh, better, _scale, fmt in STAT_ROWS:
             rv, ov = rec_prof.get(key), opp_prof.get(key)
             if rv is None or ov is None or np.isnan(rv) or np.isnan(ov):
@@ -1007,22 +1136,24 @@ def _facts(ctx, rec_prof, opp_prof, rec_form, opp_form, rec_rest, opp_rest, h2h,
 
     sp, tt = record.get("spread") or {}, record.get("total") or {}
     return {
-        "profile_games": rec_prof["games"] if rec_prof else 0,
-        "profile_through": rec_prof["last_date"].isoformat() if rec_prof else None,
-        "league_teams": lg_prof.get("teams", 0),
+        "profile_games": rec_prof["games"] if profile_valid and rec_prof else 0,
+        "profile_through": rec_prof["last_date"].isoformat() if profile_valid and rec_prof else None,
+        "league_teams": lg_prof.get("teams", 0) if profile_valid else 0,
         "season_teams": n_season,
         "rows": rows,
         "form": {"rec": form_public(rec_form, rec_rest, rec_srank), "opp": form_public(opp_form, opp_rest, opp_srank)},
         "volatility": {
-            "rec": round(rec_prof["margin_sd"], 1) if rec_prof and rec_prof.get("margin_sd") is not None else None,
-            "opp": round(opp_prof["margin_sd"], 1) if opp_prof and opp_prof.get("margin_sd") is not None else None,
+            "rec": round(rec_prof["margin_sd"], 1) if profile_valid and rec_prof and rec_prof.get("margin_sd") is not None else None,
+            "opp": round(opp_prof["margin_sd"], 1) if profile_valid and opp_prof and opp_prof.get("margin_sd") is not None else None,
         },
         "h2h": h2h,
         "projection": {
-            "model_margin": round(model_rec, 1),
+            "model_margin": model_rec,
             "raw_margin": round(raw_rec, 1),
-            "market_margin": round(market_rec, 1),
-            "edge": round(model_rec - market_rec, 1),
+            "market_margin": market_rec,
+            "edge": edge_m if edge_m is not None else round(model_rec - market_rec, 1),
+            "market_line": market_line,
+            "model_line": model_line,
             "pred_total": round(pred_total, 1),
             "total_line": float(total_line) if total_line is not None else None,
             "total_edge": round(pred_total - float(total_line), 1) if total_line is not None else None,

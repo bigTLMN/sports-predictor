@@ -685,8 +685,8 @@ def run():
     today_iso = now.strftime("%Y-%m-%d")
     try:
         league_ctx = {
-            "profile": insight_writer.league_context(team_logs),
-            "effects": insight_writer.historical_effects(team_logs),
+            "profile": insight_writer.league_context(team_logs, as_of_date=today_iso),
+            "effects": insight_writer.historical_effects(team_logs, before_date=today_iso),
             "season": insight_writer.season_ranks(conn, today_iso),
             "sigmas": insight_writer.line_sigmas(conn, today_iso),
         }
@@ -887,11 +887,11 @@ def run():
                     "withhold_spread": withhold_spread,
                     "missing_spread": not spread_fields["has_spread_line"],
                     "rec_form": rec_form, "opp_form": opp_form,
-                    "rec_profile": insight_writer.team_profile(team_logs, rec_nba),
-                    "opp_profile": insight_writer.team_profile(team_logs, opp_nba),
+                    "rec_profile": insight_writer.team_profile(team_logs, rec_nba, as_of_date=match_date),
+                    "opp_profile": insight_writer.team_profile(team_logs, opp_nba, as_of_date=match_date),
                     "rec_rest": insight_writer.rest_days(rec_form, match_date),
                     "opp_rest": insight_writer.rest_days(opp_form, match_date),
-                    "h2h": insight_writer.head_to_head(team_logs, rec_nba, opp_nba),
+                    "h2h": insight_writer.head_to_head(team_logs, rec_nba, opp_nba, before_date=match_date),
                 })
             except Exception as e:
                 print(f"⚠️ Insight writer failed for match {m['id']} ({e}); using legacy text.")

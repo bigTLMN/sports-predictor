@@ -1,6 +1,11 @@
 'use client';
 
 import { useI18n } from '@/lib/i18n';
+import {
+  guardAnalysisText,
+  isProfileCurrentSeason,
+  isProjectionEdgeConsistent,
+} from '@/lib/analysisGuard';
 
 type FactRow = {
   key: string;
@@ -44,6 +49,8 @@ export type AnalysisFacts = {
     raw_margin?: number;
     market_margin?: number;
     edge?: number;
+    market_line?: number | null;
+    model_line?: number | null;
     pred_total?: number;
     total_line?: number | null;
     total_edge?: number | null;
@@ -100,6 +107,7 @@ export function NumbersCard({
   const totalN = rec?.total ? rec.total[0] + rec.total[1] : 0;
   const bandN = rec?.spread_at_conf ? rec.spread_at_conf[0] + rec.spread_at_conf[1] : 0;
   const ouLabel = ouPick === 'OVER' ? t('card.ou.over') : ouPick === 'UNDER' ? t('card.ou.under') : '';
+  const edgeOk = isProjectionEdgeConsistent(facts);
 
   const Row = ({ label, value, strong = false, sub }: { label: string; value: string; strong?: boolean; sub?: string }) => (
     <div className="flex items-baseline justify-between gap-3 border-t border-slate-200 py-2 first:border-t-0 dark:border-slate-800">
@@ -128,13 +136,17 @@ export function NumbersCard({
       <div className="mb-3 text-sm font-black uppercase tracking-widest text-slate-700 dark:text-slate-200">{t('detail.numbersTitle')}</div>
       {p ? (
         <div>
-          {!withheld && proj?.market_margin !== undefined ? (
+          {!withheld && edgeOk && proj?.market_margin !== undefined ? (
             <>
               <Row
                 label={t('detail.numbersCover', { team: recCode })}
                 value={pct(p.cover)}
                 strong
-                sub={t('detail.numbersEdge', { edge: signed(proj?.edge ?? 0), sigma: String(p.sigma_spread ?? '') })}
+                sub={
+                  edgeOk
+                    ? t('detail.numbersEdge', { edge: signed(proj?.edge ?? 0), sigma: String(p.sigma_spread ?? '') })
+                    : undefined
+                }
               />
               {bar(p.cover)}
               <Row
@@ -216,8 +228,17 @@ function fmt(v: number, key: string, unit: string): string {
 }
 
 /** Renders the research write-up: `## ` headings, `• **label** ...` bullets, plain paragraphs. */
-export function AnalysisText({ text }: { text: string }) {
-  const lines = text.split('\n').filter((l) => l.trim() !== '');
+export function AnalysisText({
+  text,
+  facts,
+  matchDate,
+}: {
+  text: string;
+  facts?: AnalysisFacts | null;
+  matchDate?: string | null;
+}) {
+  const guarded = guardAnalysisText(text, facts, matchDate);
+  const lines = guarded.split('\n').filter((l) => l.trim() !== '');
   return (
     <div className="space-y-3">
       {lines.map((line, i) => {
@@ -262,12 +283,15 @@ export function FactsTable({
   facts,
   recCode,
   oppCode,
+  matchDate,
 }: {
   facts: AnalysisFacts;
   recCode: string;
   oppCode: string;
+  matchDate?: string | null;
 }) {
   const { t, locale } = useI18n();
+  if (!isProfileCurrentSeason(facts, matchDate)) return null;
   const rows = (facts.rows ?? []).filter((r) => SHOWN_ROWS.includes(r.key));
   if (rows.length === 0) return null;
   const zh = locale === 'zh-TW';
