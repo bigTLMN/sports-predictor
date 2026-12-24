@@ -60,6 +60,8 @@ export default function RootLayout({
             __html: `(function(){try{var t=localStorage.getItem('edge-analytics-theme');if(t!=='light')document.documentElement.classList.add('dark')}catch(e){document.documentElement.classList.add('dark')}try{var l=localStorage.getItem('edge-analytics-locale');document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){document.documentElement.lang='zh-Hant'}document.documentElement.style.fontSize='';document.documentElement.style.removeProperty('--type-px');try{localStorage.removeItem('edge-analytics-font')}catch(e){}})();`,
           }}
         />
+        <link rel="stylesheet" href="/_member/member.css?v=2" />
+        <script src="/_member/member.js?v=2" defer data-site="sports"></script>
       </head>
       <body className="antialiased font-sans bg-slate-100 dark:bg-slate-950">
         <Providers>{children}</Providers>

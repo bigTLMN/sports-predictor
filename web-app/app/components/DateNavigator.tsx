@@ -53,7 +53,7 @@ export default function DateNavigator({ currentDate: currentDateProp }: { curren
   };
 
   return (
-    <div className="flex items-center justify-between px-4 py-4 bg-white rounded-xl border border-slate-200 dark:bg-[#0D1117] dark:border-slate-800 relative">
+    <div className="flex items-center justify-between px-3 py-2 bg-white rounded-xl border border-slate-200 dark:bg-[#0D1117] dark:border-slate-800 relative">
       <button
         type="button"
         onClick={() => handleNavigation('prev')}

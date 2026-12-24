@@ -61,6 +61,44 @@ const en: Messages = {
   'home.badgeSub': 'Systematic value',
   'home.noAction': 'No games',
   'home.noActionSub': 'Waiting for the next slate...',
+  'home.methodologyLink': 'Methods and sources',
+  'home.quickPerformance': 'History',
+  'home.quickMethodology': 'Methods',
+  'home.stripTitle': 'Public record',
+  'home.stripSpread': 'Spread {wins}-{losses} · {rate}',
+  'home.stripTotal': 'Total {wins}-{losses} · {rate}',
+  'home.stripRange': '{start} to {end}',
+  'home.stripEmpty': 'No settled public picks yet',
+  'home.stripOpen': 'View full history',
+
+  'cta.title': 'Follow the daily model slate',
+  'cta.body':
+    'Create a free account or sign in to follow daily pregame model picks and unlock advanced member features.',
+  'cta.register': 'Free sign-up',
+  'cta.login': 'Member login',
+  'cta.performance': 'Check the public track record',
+  'cta.methodology': 'Read line sources and model methods',
+
+  'method.title': 'Methods and sources',
+  'method.home': 'Home',
+  'method.performance': 'History',
+  'method.lead':
+    'This page describes where the posted lines, schedule, and injuries come from, how often the board updates, and how the B+ model builds pregame features.',
+  'method.sourcesTitle': 'Lines, schedule, and source data',
+  'method.sourcesBody':
+    'Schedule, period scores, and posted Vegas spreads and totals come from the ESPN NBA Scoreboard API (site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard). Each run pulls games from three days ago through three days ahead. Pregame injuries come from the official NBA injury-report PDFs (ak-static.cms.nba.com/referee/injury/). Historical box-score stats come from the Kaggle NBA dataset files TeamStatistics.csv and Games.csv.',
+  'method.scheduleTitle': 'Fetch and update schedule (Taipei time, UTC+8)',
+  'method.scheduleBody':
+    'Every 30 minutes the pipeline refreshes the full schedule, posted lines, grading, model picks, and the public snapshot. Every 5 minutes it updates live scores and finished-game grading. At 22:00 Taipei time each day it refreshes source data and retrains the model. Picks freeze 15 minutes before tip-off (DEFAULT_LOCK_MINUTES = 15) so late line moves cannot rewrite a published side after the fact.',
+  'method.modelTitle': 'Model architecture and pregame features (B+ / bplus_r31b_v1)',
+  'method.modelBody':
+    'Every feature is built strictly before tip-off. Spreads use a Ridge Regression residual model versus the posted home line, with 7 features: elo_m (Elo gap; starting rating 1500, home-court advantage 65), diff_m10 (last-10 margin gap), diff_b2b (back-to-back schedule gap), diff_out_gs / diff_q_gs / diff_ret_gs (out / questionable / returning-starter impact gaps), and vegas_spread (posted spread). The publish trigger is 1.0 point. Totals use a Logistic Regression classifier with 6 features: sum_t10 (average of each team’s last-10 average total), sum_b2b (back-to-back sum), sum_out_pts / sum_q_pts / sum_ret_pts (injury scoring-impact sums), and vegas_total (posted total). The publish trigger is 0.50.',
+  'method.confidenceTitle': 'Confidence and same-convention margin',
+  'method.confidenceBody':
+    'Confidence reflects the statistical gap between the model projection and the posted line. The B+ model maps residual size or classifier probability into a score. The fallback formula is min(50 + int(abs(pred_margin - cutoff) * 4), 95). Same-convention margin edge is always model projected margin minus the line-implied margin threshold. A positive value is a cover edge; a negative value is a disadvantage versus the cover.',
+  'method.disclaimerTitle': 'Disclaimer',
+  'method.disclaimer':
+    'These notes are for data research and game analysis only. They are not betting advice.',
 
   'footer.title': 'EDGE ANALYTICS',
   'footer.disclaimer':
@@ -225,7 +263,8 @@ const en: Messages = {
   'perf.faqTitle': 'FAQ',
   'perf.faqRateQ': 'How is win rate calculated?',
   'perf.faqRateA':
-    'Win rate is wins divided by wins plus losses. Pushes are left out of the denominator. Decided games likewise count only settled wins and losses.',
+    'Win rate is wins divided by wins plus losses. Tied results are left out of the denominator. Decided games count only settled wins and losses. Spread and total are counted separately.',
+  'perf.methodology': 'Methods and sources',
   'perf.faqRangeQ': 'Which dates are included?',
   'perf.faqRangeEmpty': 'There are no settled prediction records, so no date range can be listed.',
   'perf.faqVersionQ': 'Are results split by model version?',
@@ -289,6 +328,42 @@ const zhTW: Messages = {
   'home.badgeSub': '系統化分析',
   'home.noAction': '本日無賽事',
   'home.noActionSub': '等待下一輪賽程…',
+  'home.methodologyLink': '方法與來源',
+  'home.quickPerformance': '歷史績效',
+  'home.quickMethodology': '方法說明',
+  'home.stripTitle': '公開績效',
+  'home.stripSpread': '讓分 {wins}勝{losses}敗 · {rate}',
+  'home.stripTotal': '大小分 {wins}勝{losses}敗 · {rate}',
+  'home.stripRange': '{start} 至 {end}',
+  'home.stripEmpty': '尚無已結算的公開預測',
+  'home.stripOpen': '查看完整績效',
+
+  'cta.title': '追蹤每日賽前模型預測',
+  'cta.body': '免費註冊或登入會員，即可追蹤每日賽前 AI 模型預測，並解鎖進階功能。',
+  'cta.register': '免費註冊',
+  'cta.login': '會員登入',
+  'cta.performance': '驗證歷史公開績效',
+  'cta.methodology': '檢視盤口來源與模型方法論',
+
+  'method.title': '方法與資料來源',
+  'method.home': '首頁',
+  'method.performance': '歷史績效',
+  'method.lead':
+    '本頁說明盤口、賽程與傷兵從哪裡來、資料多久更新一次，以及 B+ 模型如何在賽前建立特徵。',
+  'method.sourcesTitle': '盤口、賽程與資料來源',
+  'method.sourcesBody':
+    '賽程、各節比分與 Vegas 讓分／大小分盤口取自 ESPN NBA Scoreboard API（site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard），每次抓取過去 3 天至未來 3 天的賽事。賽前傷兵取自 NBA 官方傷兵報告 PDF（ak-static.cms.nba.com/referee/injury/）。歷史基礎統計取自 Kaggle NBA 賽事統計資料集（TeamStatistics.csv / Games.csv）。',
+  'method.scheduleTitle': '抓取與更新排程（台北時間 UTC+8）',
+  'method.scheduleBody':
+    '每 30 分鐘執行完整賽程、盤口、結算、模型預測與公開快照匯出。每 5 分鐘更新即時比分與完賽結算。每日台北時間 22:00 執行資料更新與模型重訓。開賽前 15 分鐘凍結預測（DEFAULT_LOCK_MINUTES = 15），避免臨場變動造成回溯偏差。',
+  'method.modelTitle': '模型架構與輸入特徵（B+ / bplus_r31b_v1）',
+  'method.modelBody':
+    '所有特徵都嚴格在賽前建立。讓分採 Ridge Regression 殘差模型（相對 Vegas 主隊盤口），共 7 項特徵：elo_m（Elo 分差，初值 1500、主場優勢 65）、diff_m10（近 10 場淨勝分差）、diff_b2b（背靠背賽程差）、diff_out_gs / diff_q_gs / diff_ret_gs（傷兵缺陣／出戰成疑／回歸先發影響差）、vegas_spread（盤口讓分），觸發門檻 1.0 分。大小分採 Logistic Regression 分類器，共 6 項特徵：sum_t10（兩隊近 10 場總分均值的平均）、sum_b2b（背靠背總和）、sum_out_pts / sum_q_pts / sum_ret_pts（傷兵得分影響和）、vegas_total（盤口大小分），門檻 0.50。',
+  'method.confidenceTitle': '信心分數與同口徑淨勝差',
+  'method.confidenceBody':
+    '信心分數反映模型預測與盤口之間的統計差距。B+ 模型依殘差或機率映射成分數；後備公式為 min(50 + int(abs(pred_margin - cutoff) * 4), 95)。同口徑淨勝差統一以「模型預估淨勝分 − 盤口隱含淨勝門檻」計算，正值為過盤優勢，負值為不利於過盤的劣勢。',
+  'method.disclaimerTitle': '免責聲明',
+  'method.disclaimer': '本頁內容僅供數據研究與賽事分析參考，不構成投注建議。',
 
   'footer.title': 'EDGE ANALYTICS',
   'footer.disclaimer':
@@ -449,7 +524,8 @@ const zhTW: Messages = {
   'perf.faqTitle': '常見問題',
   'perf.faqRateQ': '勝率如何計算？',
   'perf.faqRateA':
-    '勝率等於勝場除以勝場加敗場，也就是勝÷(勝+敗)。平手不計入勝率分母。有效場次同樣只計入已分出勝負的場次。',
+    '勝率是勝場除以勝場加敗場。平手不計入分母。有效場次同樣只計入已經分出勝負的場次。讓分與大小分各自獨立計算。',
+  'perf.methodology': '方法與來源',
   'perf.faqRangeQ': '統計涵蓋哪些期間？',
   'perf.faqRangeEmpty': '目前沒有可統計的已結算預測紀錄，因此沒有可列出的資料區間。',
   'perf.faqVersionQ': '統計是否分模型版本？',

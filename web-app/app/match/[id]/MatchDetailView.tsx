@@ -21,12 +21,15 @@ import {
 } from '@/lib/pickModelLabels';
 import { pickAnalysisContent } from '@/lib/pickLocalized';
 import AppearanceSwitch from '@/app/components/AppearanceSwitch';
+import MemberSlot from '@/app/components/MemberSlot';
 import HistoryLink from '@/app/components/HistoryLink';
 import { AnalysisText, FactsTable, NumbersCard } from '@/app/components/AnalysisReport';
 import { formatMatchTipoffDate, formatMatchTipoffEt } from '@/lib/displayTime';
 import { pickStance } from '@/lib/pickStance';
 import Glossary from '@/app/components/Glossary';
 import TermHint from '@/app/components/TermHint';
+import RetentionCta from '@/app/components/RetentionCta';
+import Footer from '@/app/components/Footer';
 
 export default function MatchDetailView({ pick }: { pick: any }) {
   const { t, locale } = useI18n();
@@ -93,7 +96,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
   };
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-slate-100 text-slate-900 dark:bg-[#030712] dark:text-white font-sans selection:bg-orange-500/30">
+    <div className="min-h-screen overflow-x-hidden bg-slate-100 text-slate-900 dark:bg-[#030712] dark:text-white font-sans selection:bg-orange-500/30 flex flex-col">
       <div className="p-4 md:p-6 border-b border-slate-200 dark:border-white/10 flex flex-wrap items-center justify-between gap-3 bg-white dark:bg-[#0D1117]">
         <div className="flex flex-wrap items-center gap-3">
           <Link href="/" className="flex items-center gap-2 text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors group">
@@ -103,13 +106,14 @@ export default function MatchDetailView({ pick }: { pick: any }) {
           <HistoryLink />
           <Glossary compact />
         </div>
-        <div className="flex max-w-full flex-wrap items-center justify-end gap-2">
+        <div className="flex max-w-full flex-nowrap items-center justify-end gap-2">
           <AppearanceSwitch compact />
-          <div className="text-orange-500 font-black tracking-tighter uppercase">{t('detail.edgePro')}</div>
+          <div className="shrink-0 text-orange-500 font-black tracking-tighter uppercase whitespace-nowrap">{t('detail.edgePro')}</div>
+          <MemberSlot />
         </div>
       </div>
 
-      <main className="max-w-4xl mx-auto p-4 sm:p-6 md:p-12">
+      <main className="max-w-4xl mx-auto p-4 sm:p-6 md:p-12 flex-1 w-full">
         {hasPublishedMarket ? (
           <div className="mb-6 rounded-2xl border border-blue-500/30 bg-gradient-to-br from-blue-900/40 to-slate-900 p-4 text-white md:hidden">
             <div className="text-xs font-black tracking-widest text-blue-300">{pickBadge}</div>
@@ -276,7 +280,10 @@ export default function MatchDetailView({ pick }: { pick: any }) {
             )}
           </div>
         </div>
+
+        <RetentionCta />
       </main>
+      <Footer />
     </div>
   );
 }

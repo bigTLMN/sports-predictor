@@ -7,6 +7,7 @@ export const dynamic = "force-dynamic";
 const BASE_ENTRIES: MetadataRoute.Sitemap = [
   { url: `${SITE_URL}/` },
   { url: `${SITE_URL}/performance` },
+  { url: `${SITE_URL}/methodology` },
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

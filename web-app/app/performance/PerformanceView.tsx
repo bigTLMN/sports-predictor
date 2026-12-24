@@ -2,9 +2,15 @@
 
 import Link from 'next/link';
 import AppearanceSwitch from '@/app/components/AppearanceSwitch';
+import MemberSlot from '@/app/components/MemberSlot';
 import Footer from '@/app/components/Footer';
+import RetentionCta from '@/app/components/RetentionCta';
 import { useI18n } from '@/lib/i18n';
 import type { PerformanceLeg, PerformanceResult } from '@/lib/performance';
+import {
+  buildPerformanceFaq,
+  performanceFaqInputFromResult,
+} from '@/lib/performanceFaq';
 
 function formatWinRate(rate: number | null): string {
   if (rate == null || !Number.isFinite(rate)) return '—';
@@ -92,19 +98,7 @@ export default function PerformanceView({
     : t('perf.rangeEmpty');
   const versionNote = hasModelVersionStats ? t('perf.versioned') : t('perf.unversioned');
 
-  const faqItems = [
-    { question: t('perf.faqRateQ'), answer: t('perf.faqRateA') },
-    {
-      question: t('perf.faqRangeQ'),
-      answer: hasSettled ? coverageNote : t('perf.faqRangeEmpty'),
-    },
-    {
-      question: hasModelVersionStats ? t('perf.faqVersionQ') : t('perf.faqNoVersionQ'),
-      answer: versionNote,
-    },
-    { question: t('perf.faqFutureQ'), answer: t('perf.faqFutureA') },
-    { question: t('perf.faqBetQ'), answer: t('perf.faqBetA') },
-  ];
+  const faqItems = buildPerformanceFaq(performanceFaqInputFromResult(performance), locale);
 
   return (
     <div className="min-h-screen overflow-x-hidden bg-slate-100 text-slate-900 dark:bg-gradient-to-b dark:from-[#1F2937] dark:to-[#030712] dark:text-white font-sans flex flex-col tracking-tight font-medium">
@@ -113,19 +107,26 @@ export default function PerformanceView({
       <main className="flex-1 p-4 md:p-8">
         <div className="w-full max-w-3xl mx-auto space-y-8">
           <div className="flex items-start justify-between gap-3">
-            <div>
-              <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
-                <Link href="/" className="hover:text-orange-500 transition-colors">
+            <div className="min-w-0 flex-1">
+              <p className="flex flex-wrap items-center gap-2 text-sm font-bold text-slate-500 dark:text-slate-400">
+                <Link href="/" className="whitespace-nowrap hover:text-orange-500 transition-colors">
                   {t('perf.home')}
                 </Link>
-                <span className="mx-2">/</span>
-                <span>{t('perf.title')}</span>
+                <span>/</span>
+                <span className="whitespace-nowrap">{t('perf.title')}</span>
+                <span>/</span>
+                <Link href="/methodology" className="whitespace-nowrap hover:text-orange-500 transition-colors">
+                  {t('perf.methodology')}
+                </Link>
               </p>
               <h1 className="mt-3 text-3xl sm:text-4xl font-black tracking-tight">
                 {t('perf.title')}
               </h1>
             </div>
-            <AppearanceSwitch compact />
+            <div className="flex shrink-0 flex-nowrap items-center justify-end gap-2">
+              <AppearanceSwitch compact />
+              <MemberSlot />
+            </div>
           </div>
 
           <section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-[#161b22] space-y-3">
@@ -222,6 +223,8 @@ export default function PerformanceView({
               {t('perf.disclaimer')}
             </p>
           </section>
+
+          <RetentionCta />
         </div>
       </main>
       <Footer />
