@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import {
   loadSnapshot,
   latestDate,
@@ -11,6 +10,7 @@ import StatsDashboard from './components/StatsDashboard';
 import HomeMarketBoard from './components/HomeMarketBoard';
 import Footer from './components/Footer';
 import AppearanceSwitch from './components/AppearanceSwitch';
+import HistoryLink from './components/HistoryLink';
 import { format } from 'date-fns';
 import { toZonedTime } from 'date-fns-tz';
 import { jsonLdString, SITE_NAME, SITE_URL } from '@/lib/seo';
@@ -123,12 +123,7 @@ export default async function Home({
               <StatsDashboard dailyPicks={picks} historyPicks={allHistoryData || []} />
             </div>
             <p className="mt-3 text-center">
-              <Link
-                href="/performance"
-                className="inline-flex items-center text-sm font-black tracking-wide text-orange-600 hover:text-orange-500 dark:text-orange-400 dark:hover:text-orange-300"
-              >
-                模型歷史績效
-              </Link>
+              <HistoryLink />
             </p>
           </div>
 

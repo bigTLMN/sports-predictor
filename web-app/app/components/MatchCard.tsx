@@ -1,7 +1,6 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { format } from 'date-fns';
 import { twMerge } from 'tailwind-merge';
 import Link from 'next/link';
 import {
@@ -20,6 +19,7 @@ import {
 } from '@/lib/pickModelLabels';
 import { useI18n } from '@/lib/i18n';
 import { pickSpreadLogic } from '@/lib/pickLocalized';
+import { formatMatchTipoff } from '@/lib/displayTime';
 
 interface MatchCardProps {
   pick: any;
@@ -125,41 +125,53 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
             )}
           </div>
 
-          <div className={`${marketTotalText ? 'pt-20' : 'pt-14'} pb-4 px-4 flex justify-between items-center bg-gradient-to-b from-slate-50 to-white dark:from-[#161b22] dark:to-[#161b22]`}>
+          <div className={`${marketTotalText ? 'pt-20' : 'pt-14'} pb-4 px-4 flex justify-between items-start bg-gradient-to-b from-slate-50 to-white dark:from-[#161b22] dark:to-[#161b22]`}>
             <div className="flex flex-col items-center w-1/3 relative">
+              <span className="mb-1 text-sm font-black uppercase tracking-widest text-slate-500 dark:text-slate-400">{t('card.away')}</span>
               <div className="w-14 h-14 p-2 bg-white dark:bg-slate-900 rounded-full shadow-sm border border-slate-100 dark:border-slate-700 mb-2 flex items-center justify-center transition-transform duration-300">
                 <img
                   src={m.away_team.logo_url || '/placeholder.png'}
                   className="w-full h-full object-contain"
-                  alt={m.away_team.code}
+                  alt={m.away_team.full_name || m.away_team.code}
                 />
               </div>
               <span className="text-lg font-bold text-slate-700 dark:text-slate-100">{m.away_team.code}</span>
+              {m.away_team.full_name ? (
+                <span className="mt-0.5 px-1 text-center text-sm font-bold leading-tight text-slate-600 dark:text-slate-300">
+                  {m.away_team.full_name}
+                </span>
+              ) : null}
               {isFinished && <span className="text-xl font-black text-slate-900 dark:text-white mt-1">{m.away_score}</span>}
             </div>
 
-            <div className="flex flex-col items-center w-1/3">
+            <div className="flex flex-col items-center w-1/3 pt-6">
               <span className="text-sm font-black text-slate-500 dark:text-slate-300 tracking-widest">{t('card.at')}</span>
               {isFinished ? (
                 <span className="text-sm font-bold bg-white text-slate-800 px-2 py-0.5 rounded border border-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:border-slate-600 mt-1">
                   {t('card.final')}
                 </span>
               ) : (
-                <span className="text-sm font-bold text-slate-800 mt-1 bg-white px-2 py-0.5 rounded border border-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:border-slate-600">
-                  {format(new Date(m.start_time), 'HH:mm')}
+                <span className="text-sm font-bold text-slate-800 mt-1 bg-white px-2 py-0.5 rounded border border-slate-300 dark:bg-slate-800 dark:text-slate-100 dark:border-slate-600 text-center">
+                  {formatMatchTipoff(m.start_time, locale)}
                 </span>
               )}
             </div>
 
             <div className="flex flex-col items-center w-1/3 relative">
+              <span className="mb-1 text-sm font-black uppercase tracking-widest text-slate-500 dark:text-slate-400">{t('card.home')}</span>
               <div className="w-14 h-14 p-2 bg-white dark:bg-slate-900 rounded-full shadow-sm border border-slate-100 dark:border-slate-700 mb-2 flex items-center justify-center transition-transform duration-300">
                 <img
                   src={m.home_team.logo_url || '/placeholder.png'}
                   className="w-full h-full object-contain"
-                  alt={m.home_team.code}
+                  alt={m.home_team.full_name || m.home_team.code}
                 />
               </div>
               <span className="text-lg font-bold text-slate-700 dark:text-slate-100">{m.home_team.code}</span>
+              {m.home_team.full_name ? (
+                <span className="mt-0.5 px-1 text-center text-sm font-bold leading-tight text-slate-600 dark:text-slate-300">
+                  {m.home_team.full_name}
+                </span>
+              ) : null}
               {isFinished && <span className="text-xl font-black text-slate-900 dark:text-white mt-1">{m.home_score}</span>}
             </div>
           </div>
@@ -207,7 +219,7 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                     <div className="flex justify-between items-start gap-3 mb-3 relative z-10">
                       <div className="flex items-center gap-3 min-w-0">
                         {recLogo ? (
-                          <img src={recLogo} className="w-8 h-8 shrink-0 object-contain drop-shadow-sm" />
+                          <img src={recLogo} alt="" className="w-8 h-8 shrink-0 object-contain drop-shadow-sm" />
                         ) : null}
                         <div className="min-w-0">
                           <div className="text-lg font-black text-slate-800 dark:text-white leading-snug flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5">
@@ -216,10 +228,11 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                         </div>
                       </div>
 
-                      <div className="flex shrink-0 flex-col items-end w-16 sm:w-20">
+                      <div className="flex shrink-0 flex-col items-end w-24">
                         <div className={twMerge('text-xl font-black', isHighConfidence ? 'text-blue-600 dark:text-blue-300' : 'text-slate-700 dark:text-slate-100')}>
                           {pick.confidence_score}%
                         </div>
+                        <div className="text-sm font-bold text-slate-500 dark:text-slate-400">{t('card.confidence')}</div>
                         <div className="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full mt-1 overflow-hidden">
                           <div
                             className={twMerge(
@@ -237,7 +250,7 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                         {spreadLogicDisplay || t('card.spreadWithheld')}
                       </p>
                       <div className="flex justify-end w-full">
-                        <div className="flex shrink-0 flex-col items-end w-16 sm:w-20">
+                        <div className="flex shrink-0 flex-col items-end w-24">
                           <span className="text-sm font-bold text-slate-400 uppercase tracking-wider">
                             {t('card.confTotal')}
                           </span>
@@ -249,6 +262,7 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
                           >
                             {pick.confidence_score}%
                           </div>
+                          <div className="text-sm font-bold text-slate-500 dark:text-slate-400">{t('card.confidence')}</div>
                           <div className="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full mt-1 overflow-hidden">
                             <div
                               className={twMerge(

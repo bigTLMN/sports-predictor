@@ -21,7 +21,9 @@ import {
 } from '@/lib/pickModelLabels';
 import { pickAnalysisContent } from '@/lib/pickLocalized';
 import AppearanceSwitch from '@/app/components/AppearanceSwitch';
+import HistoryLink from '@/app/components/HistoryLink';
 import { AnalysisText, FactsTable, NumbersCard } from '@/app/components/AnalysisReport';
+import { formatMatchTipoffDate } from '@/lib/displayTime';
 
 export default function MatchDetailView({ pick }: { pick: any }) {
   const { t, locale } = useI18n();
@@ -87,12 +89,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
             <span className="group-hover:-translate-x-1 transition-transform">←</span>
             <span className="font-bold text-sm tracking-wide uppercase">{t('detail.back')}</span>
           </Link>
-          <Link
-            href="/performance"
-            className="text-sm font-black tracking-wide text-orange-600 hover:text-orange-500 dark:text-orange-400 dark:hover:text-orange-300"
-          >
-            模型歷史績效
-          </Link>
+          <HistoryLink />
         </div>
         <div className="flex max-w-full flex-wrap items-center justify-end gap-2">
           <AppearanceSwitch compact />
@@ -110,14 +107,14 @@ export default function MatchDetailView({ pick }: { pick: any }) {
             />
             <div className="text-center">
               <h2 className="text-2xl sm:text-3xl font-black tracking-tight break-words">{m.away_team.full_name}</h2>
-              <p className="text-slate-500 text-sm">{t('detail.away')}</p>
+              <p className="text-slate-500 dark:text-slate-400 text-sm">{t('detail.away')}</p>
             </div>
           </div>
 
           <div className="flex flex-col items-center justify-center shrink-0 z-10">
             <div className="text-5xl font-black text-slate-700/30 italic absolute select-none">VS</div>
             <div className="bg-slate-800 text-slate-300 px-4 py-1 rounded-full text-sm mb-2 border border-slate-700">
-              {isFinished ? t('card.final') : format(new Date(m.start_time), 'MMM dd • HH:mm')}
+              {isFinished ? t('card.final') : formatMatchTipoffDate(m.start_time, locale)}
             </div>
             {finishedScores && (
               <div className="text-3xl font-black text-slate-900 dark:text-white tabular-nums mb-2">
@@ -146,7 +143,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
             />
             <div className="text-center">
               <h2 className="text-2xl sm:text-3xl font-black tracking-tight break-words">{m.home_team.full_name}</h2>
-              <p className="text-slate-500 text-sm">{t('detail.home')}</p>
+              <p className="text-slate-500 dark:text-slate-400 text-sm">{t('detail.home')}</p>
             </div>
           </div>
         </div>
@@ -202,21 +199,25 @@ export default function MatchDetailView({ pick }: { pick: any }) {
               <h3 className="text-xl font-black uppercase tracking-tight text-slate-700 dark:text-slate-200">{t('detail.marketIntel')}</h3>
             </div>
             <div className="bg-white border border-slate-200 dark:bg-[#161b22] dark:border-slate-800 rounded-2xl p-6">
-              <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-800">
+              <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-200 dark:border-slate-800">
                 <span className="text-slate-600 dark:text-slate-300 text-sm font-bold uppercase">{t('detail.totalLine')}</span>
                 <div className="text-right">
                   <span className="text-slate-900 dark:text-white font-bold tabular-nums">{marketTotalText ?? m.vegas_total}</span>
                 </div>
               </div>
-              <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-800">
+              <div className="flex justify-between items-center mb-4 pb-4 border-b border-slate-200 dark:border-slate-800">
                 <span className="text-slate-600 dark:text-slate-300 text-sm font-bold uppercase">{t('detail.aiTotal')}</span>
                 <span
-                  className={`font-bold tabular-nums ${pick.ou_pick === 'OVER' ? 'text-red-400' : 'text-blue-400'}`}
+                  className={`font-bold tabular-nums ${
+                    pick.ou_pick === 'OVER'
+                      ? 'text-red-600 dark:text-red-400'
+                      : 'text-blue-700 dark:text-blue-300'
+                  }`}
                 >
                   {totalCoverText ?? '—'}
                 </span>
               </div>
-              <div className="text-sm text-slate-600 text-center mt-4">
+              <div className="text-sm text-slate-600 dark:text-slate-400 text-center mt-4">
                 {t('detail.updatedUtc', { time: format(new Date(pick.created_at), 'HH:mm') })}
               </div>
             </div>

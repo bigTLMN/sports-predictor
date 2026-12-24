@@ -5,6 +5,7 @@ import { differenceInCalendarDays, parseISO } from 'date-fns';
 import dynamic from 'next/dynamic';
 import { useI18n } from '@/lib/i18n';
 import { resolveDisplayedOutcomes } from '@/lib/pickModelLabels';
+import { dailyRateDisplay } from '@/lib/dailyStats';
 
 const TrendChart = dynamic(() => import('./TrendChart'), {
   ssr: false,
@@ -176,7 +177,7 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
     };
   }, [dailyPicks, historyPicks, activeTab, daysRange]);
 
-  const dayRate = statsData.day.total > 0 ? Math.round((statsData.day.wins / statsData.day.total) * 100) : 0;
+  const dayDisplay = dailyRateDisplay(statsData.day.wins, statsData.day.total);
   const seasonRate =
     statsData.season.total > 0 ? Math.round((statsData.season.wins / statsData.season.total) * 100) : 0;
 
@@ -207,6 +208,10 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
         ))}
       </div>
 
+      <p className="mb-5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+        {t('stats.intro')}
+      </p>
+
       {/* 數據看板 */}
       <div className="grid grid-cols-2 gap-6 divide-x divide-slate-100 dark:divide-slate-800 mb-6">
         <div className="text-center">
@@ -214,10 +219,16 @@ export default function StatsDashboard({ dailyPicks, historyPicks }: StatsDashbo
             {t('stats.daily')} {metricLabel}
           </div>
           <div className="flex justify-center items-baseline gap-1.5">
-            <span className="text-3xl font-black text-slate-800 dark:text-white">{dayRate}%</span>
+            <span className="text-3xl font-black text-slate-800 dark:text-white">
+              {dayDisplay.kind === 'rate' ? `${dayDisplay.rate}%` : '—'}
+            </span>
           </div>
           <div className="text-sm font-bold mt-1 bg-slate-100 dark:bg-slate-800 inline-block px-2 py-0.5 rounded">
-            <WinLoss wins={statsData.day.wins} losses={statsData.day.total - statsData.day.wins} t={t} />
+            {dayDisplay.kind === 'rate' ? (
+              <WinLoss wins={dayDisplay.wins} losses={dayDisplay.losses} t={t} />
+            ) : (
+              <span className="text-slate-600 dark:text-slate-300">{t('stats.noDailySettled')}</span>
+            )}
           </div>
         </div>
 
