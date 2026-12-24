@@ -18189,20 +18189,20 @@
       "home_team_id": 13,
       "away_team_id": 8,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 99,
-      "away_score": 125,
+      "home_score": 102,
+      "away_score": 132,
       "period_scores": {
         "home": [
           37,
           21,
           24,
-          17
+          20
         ],
         "away": [
           41,
           30,
           36,
-          18
+          25
         ]
       },
       "vegas_spread": -2.5,
@@ -18227,20 +18227,20 @@
       "home_team_id": 23,
       "away_team_id": 7,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 101,
-      "away_score": 106,
+      "home_score": 105,
+      "away_score": 110,
       "period_scores": {
         "home": [
           21,
           38,
           30,
-          12
+          16
         ],
         "away": [
           31,
           31,
           28,
-          16
+          20
         ]
       },
       "vegas_spread": 7.5,
@@ -18265,18 +18265,20 @@
       "home_team_id": 12,
       "away_team_id": 26,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 89,
-      "away_score": 72,
+      "home_score": 94,
+      "away_score": 77,
       "period_scores": {
         "home": [
           30,
           28,
-          31
+          31,
+          5
         ],
         "away": [
           22,
           24,
-          26
+          26,
+          8
         ]
       },
       "vegas_spread": 5.5,
@@ -18305,7 +18307,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 3.5,
-      "vegas_total": 214.5,
+      "vegas_total": 215.5,
       "home_team": {
         "code": "NY",
         "full_name": "New York Knicks",
@@ -18354,8 +18356,8 @@
       "home_score": 0,
       "away_score": 0,
       "period_scores": null,
-      "vegas_spread": -5.5,
-      "vegas_total": 225.5,
+      "vegas_spread": -3.5,
+      "vegas_total": 223.5,
       "home_team": {
         "code": "LAL",
         "full_name": "Los Angeles Lakers",
@@ -18405,7 +18407,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 1.5,
-      "vegas_total": 234.5,
+      "vegas_total": 236.5,
       "home_team": {
         "code": "GS",
         "full_name": "Golden State Warriors",
@@ -184209,18 +184211,20 @@
         "home_team_id": 12,
         "away_team_id": 26,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 89,
-        "away_score": 72,
+        "home_score": 94,
+        "away_score": 77,
         "period_scores": {
           "home": [
             30,
             28,
-            31
+            31,
+            5
           ],
           "away": [
             22,
             24,
-            26
+            26,
+            8
           ]
         },
         "vegas_spread": 5.5,
@@ -184606,20 +184610,20 @@
         "home_team_id": 13,
         "away_team_id": 8,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 99,
-        "away_score": 125,
+        "home_score": 102,
+        "away_score": 132,
         "period_scores": {
           "home": [
             37,
             21,
             24,
-            17
+            20
           ],
           "away": [
             41,
             30,
             36,
-            18
+            25
           ]
         },
         "vegas_spread": -2.5,
@@ -187447,20 +187451,20 @@
         "home_team_id": 23,
         "away_team_id": 7,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 101,
-        "away_score": 106,
+        "home_score": 105,
+        "away_score": 110,
         "period_scores": {
           "home": [
             21,
             38,
             30,
-            12
+            16
           ],
           "away": [
             31,
             31,
             28,
-            16
+            20
           ]
         },
         "vegas_spread": 7.5,
@@ -188725,7 +188729,7 @@
       "predicted_total": 227.03,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T05:00:24.261792",
+      "created_at": "2026-12-24T05:30:24.391427",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -189049,7 +189053,7 @@
             82
           ]
         },
-        "generated_at": "2026-12-24T05:00:24",
+        "generated_at": "2026-12-24T05:30:24",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -189095,20 +189099,20 @@
       "id": 455,
       "match_id": 477,
       "recommended_team_id": 13,
-      "confidence_score": 51.0,
-      "spread_logic": "AI projects LAL to win by 5.8 pts",
-      "spread_logic_zh": "AI 預測 LAL 贏 5.8 分",
-      "line_info": "-5.5",
+      "confidence_score": 52.0,
+      "spread_logic": "AI projects LAL to win by 3.8 pts",
+      "spread_logic_zh": "AI 預測 LAL 贏 3.8 分",
+      "line_info": "-3.5",
       "ou_pick": "UNDER",
-      "ou_line": 225.5,
+      "ou_line": 223.5,
       "ou_confidence": 52.0,
-      "analysis_content": "## The Call\nLAL at home is the side.\nThe market has LAL at -5.5, which implies a 5.5-point win and a 65% win probability. Our projection is +5.8 for LAL (66% to win), a gap of 0.3 points in favour of the cover.\nConverted with measured from 436 games this season, a 0.3-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nLAL is 23-7 (10-4 home, 13-3 away), scoring 117.0 (3rd of 30) and allowing 112.0 (13th of 30) for a +5.0 margin (6th of 30), currently on a W5 run. Last out: W 131-116 at MIN, W 114-106 at DEN, W 109-108 vs IND.\nPHI is 19-12, scoring 110.6 (22nd of 30) and allowing 112.8 (15th of 30) for a -2.2 margin (22nd of 30), on a L2 run. Last out: W 111-108 vs DAL, L 96-107 at CHA, L 97-124 vs HOU.\nAgainst the number: LAL 18-10 against the spread (64%); 16 over / 12 under; PHI 12-17 against the spread (41%); 13 over / 16 under.\nHead to head, LAL is 2-1 in the last 3 meetings with an average margin of -2.0 (most recent 2026-02-05: W 119-115).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-05-11), LAL's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Paint points** — LAL produces 45.0 paint points to 38.6 (league avg 47.4; LAL 18th vs PHI 28th of 30).\n• **3P%** — LAL hits 38.5% from three against 34.7% (league avg 34.9%; LAL 5th vs PHI 13th of 30).\n• **Points allowed** — LAL gives up 107.1 to 112.0 (league avg 115.8; LAL 7th vs PHI 12th of 30).\n• **Assists** — LAL records 23.8 assists to 21.4 (league avg 25.0; LAL 20th vs PHI 28th of 30).\nWhere PHI pushes back:\n• **Turnovers** — PHI holds the better number, 11.1 to LAL's 17.0 (league avg 13.6; LAL 29th vs PHI 2nd of 30).\n• **FT%** — PHI holds the better number, 78.8% to LAL's 76.3% (league avg 77.5%; LAL 19th vs PHI 9th of 30).\nConsistency check: LAL's game margins over this stretch vary by ±13.8 points (one standard deviation) against ±19.6 for PHI; the steadier side is LAL.\n## Schedule & Rest\nLAL comes in with 3 days of rest; PHI has one day off.\nThe rest edge belongs to LAL.\nLAL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 225.5\nTempo check: this season the two offences combine for 227.6 points and the two defences concede 224.8; on record they attempt 61 threes between them (league pair average 73) with 20 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 225.2 total points against a line of 225.5, 0.3 points below the number. With totals spreading ±18.0 points around the line, that is a 51% probability of the under; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 69-82 (46%); at 51%+ confidence they are 64-81; totals are 81-76 (52%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.3 points (51% cover probability), inside normal line noise; PHI's edge in Turnovers (11.1 vs 17.0) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 LAL。\n市場開 LAL -5.5，等於預期贏 5.5 分、勝率 65%；模型估 LAL +5.8（勝率 66%），與盤口差 0.3 分，有利於過盤。\n以本季 436 場實際結果量得換算，0.3 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nLAL 戰績 23-7（主 10-4、客 13-3），場均得 117.0（30 隊中第 3）、失 112.0（30 隊中第 13），淨勝 +5.0（30 隊中第 6），目前 W5。近況：客場勝 MIN 131-116、客場勝 DEN 114-106、主場勝 IND 109-108。\nPHI 戰績 19-12，場均得 110.6（30 隊中第 22）、失 112.8（30 隊中第 15），淨勝 -2.2（30 隊中第 22），目前 L2。近況：主場勝 DAL 111-108、客場負 CHA 96-107、主場負 HOU 97-124。\n對盤口表現：LAL 讓分 18 勝 10 負 (64%)；大分 16 次、小分 12 次；PHI 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次。\n近 3 次交手 LAL 2 勝 1 負，平均分差 -2.0（最近一次 2026-02-05：勝 119-115）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-11），LAL 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **禁區得分**：LAL 禁區拿 45.0 分，對手 38.6（聯盟平均 47.4；LAL 第 18、PHI 第 28／30 隊）。\n• **三分命中率**：LAL 三分命中 38.5%，對手 34.7%（聯盟平均 34.9%；LAL 第 5、PHI 第 13／30 隊）。\n• **失分**：LAL 場均失 107.1 分，對手 112.0（聯盟平均 115.8；LAL 第 7、PHI 第 12／30 隊）。\n• **助攻**：LAL 助攻 23.8 次，對手 21.4（聯盟平均 25.0；LAL 第 20、PHI 第 28／30 隊）。\nPHI 能反擊的地方：\n• **失誤**：PHI 這項較好，11.1 對 LAL 的 17.0（聯盟平均 13.6；LAL 第 29、PHI 第 2／30 隊）。\n• **罰球命中率**：PHI 這項較好，78.8% 對 LAL 的 76.3%（聯盟平均 77.5%；LAL 第 19、PHI 第 9／30 隊）。\n穩定度：這段期間 LAL 單場分差的標準差是 ±13.8 分，PHI 是 ±19.6 分；LAL 的表現較穩。\n## 賽程與休息\nLAL 休了 3 天；PHI 休一天。\n體能上 LAL 較佔便宜。\nLAL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 225.5\n節奏觀察：本季兩隊進攻合計 227.6 分，防守合計失 224.8 分；近況合計每場出手 61 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 225.2，盤口 225.5，低於盤口 0.3 分。以總分相對盤口 ±18.0 分的分佈換算，小分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 69 勝 82 負（46%）；信心 51% 以上的場次 64 勝 81 負；大小分 81 勝 76 負（52%）。\n## 風險\n坦白說：優勢只有 0.3 分（過盤機率 51%），落在盤口正常波動範圍內；PHI 在失誤上的優勢（11.1 對 17.0）是翻掉這份判讀最直接的路徑。",
-      "predicted_margin": 5.79,
-      "predicted_total": 225.24,
+      "analysis_content": "## The Call\nLAL at home is the side.\nThe market has LAL at -3.5, which implies a 3.5-point win and a 60% win probability. Our projection is +3.8 for LAL (61% to win), a gap of 0.3 points in favour of the cover.\nConverted with measured from 436 games this season, a 0.3-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nLAL is 23-7 (10-4 home, 13-3 away), scoring 117.0 (3rd of 30) and allowing 112.0 (13th of 30) for a +5.0 margin (6th of 30), currently on a W5 run. Last out: W 131-116 at MIN, W 114-106 at DEN, W 109-108 vs IND.\nPHI is 19-12, scoring 110.6 (22nd of 30) and allowing 112.8 (15th of 30) for a -2.2 margin (22nd of 30), on a L2 run. Last out: W 111-108 vs DAL, L 96-107 at CHA, L 97-124 vs HOU.\nAgainst the number: LAL 18-10 against the spread (64%); 16 over / 12 under; PHI 12-17 against the spread (41%); 13 over / 16 under.\nHead to head, LAL is 2-1 in the last 3 meetings with an average margin of -2.0 (most recent 2026-02-05: W 119-115).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-05-11), LAL's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Paint points** — LAL produces 45.0 paint points to 38.6 (league avg 47.4; LAL 18th vs PHI 28th of 30).\n• **3P%** — LAL hits 38.5% from three against 34.7% (league avg 34.9%; LAL 5th vs PHI 13th of 30).\n• **Points allowed** — LAL gives up 107.1 to 112.0 (league avg 115.8; LAL 7th vs PHI 12th of 30).\n• **Assists** — LAL records 23.8 assists to 21.4 (league avg 25.0; LAL 20th vs PHI 28th of 30).\nWhere PHI pushes back:\n• **Turnovers** — PHI holds the better number, 11.1 to LAL's 17.0 (league avg 13.6; LAL 29th vs PHI 2nd of 30).\n• **FT%** — PHI holds the better number, 78.8% to LAL's 76.3% (league avg 77.5%; LAL 19th vs PHI 9th of 30).\nConsistency check: LAL's game margins over this stretch vary by ±13.8 points (one standard deviation) against ±19.6 for PHI; the steadier side is LAL.\n## Schedule & Rest\nLAL comes in with 3 days of rest; PHI has one day off.\nThe rest edge belongs to LAL.\nLAL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 223.5\nTempo check: this season the two offences combine for 227.6 points and the two defences concede 224.8; on record they attempt 61 threes between them (league pair average 73) with 20 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 223.2 total points against a line of 223.5, 0.3 points below the number. With totals spreading ±18.0 points around the line, that is a 51% probability of the under; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 69-82 (46%); at 52%+ confidence they are 58-75; totals are 81-76 (52%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.3 points (51% cover probability), inside normal line noise; PHI's edge in Turnovers (11.1 vs 17.0) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 LAL。\n市場開 LAL -3.5，等於預期贏 3.5 分、勝率 60%；模型估 LAL +3.8（勝率 61%），與盤口差 0.3 分，有利於過盤。\n以本季 436 場實際結果量得換算，0.3 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nLAL 戰績 23-7（主 10-4、客 13-3），場均得 117.0（30 隊中第 3）、失 112.0（30 隊中第 13），淨勝 +5.0（30 隊中第 6），目前 W5。近況：客場勝 MIN 131-116、客場勝 DEN 114-106、主場勝 IND 109-108。\nPHI 戰績 19-12，場均得 110.6（30 隊中第 22）、失 112.8（30 隊中第 15），淨勝 -2.2（30 隊中第 22），目前 L2。近況：主場勝 DAL 111-108、客場負 CHA 96-107、主場負 HOU 97-124。\n對盤口表現：LAL 讓分 18 勝 10 負 (64%)；大分 16 次、小分 12 次；PHI 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次。\n近 3 次交手 LAL 2 勝 1 負，平均分差 -2.0（最近一次 2026-02-05：勝 119-115）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-05-11），LAL 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **禁區得分**：LAL 禁區拿 45.0 分，對手 38.6（聯盟平均 47.4；LAL 第 18、PHI 第 28／30 隊）。\n• **三分命中率**：LAL 三分命中 38.5%，對手 34.7%（聯盟平均 34.9%；LAL 第 5、PHI 第 13／30 隊）。\n• **失分**：LAL 場均失 107.1 分，對手 112.0（聯盟平均 115.8；LAL 第 7、PHI 第 12／30 隊）。\n• **助攻**：LAL 助攻 23.8 次，對手 21.4（聯盟平均 25.0；LAL 第 20、PHI 第 28／30 隊）。\nPHI 能反擊的地方：\n• **失誤**：PHI 這項較好，11.1 對 LAL 的 17.0（聯盟平均 13.6；LAL 第 29、PHI 第 2／30 隊）。\n• **罰球命中率**：PHI 這項較好，78.8% 對 LAL 的 76.3%（聯盟平均 77.5%；LAL 第 19、PHI 第 9／30 隊）。\n穩定度：這段期間 LAL 單場分差的標準差是 ±13.8 分，PHI 是 ±19.6 分；LAL 的表現較穩。\n## 賽程與休息\nLAL 休了 3 天；PHI 休一天。\n體能上 LAL 較佔便宜。\nLAL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 223.5\n節奏觀察：本季兩隊進攻合計 227.6 分，防守合計失 224.8 分；近況合計每場出手 61 記三分（聯盟兩隊平均 73）、快攻 20 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 223.2，盤口 223.5，低於盤口 0.3 分。以總分相對盤口 ±18.0 分的分佈換算，小分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 69 勝 82 負（46%）；信心 52% 以上的場次 58 勝 75 負；大小分 81 勝 76 負（52%）。\n## 風險\n坦白說：優勢只有 0.3 分（過盤機率 51%），落在盤口正常波動範圍內；PHI 在失誤上的優勢（11.1 對 17.0）是翻掉這份判讀最直接的路徑。",
+      "predicted_margin": 3.82,
+      "predicted_total": 223.24,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T05:00:30.314553",
+      "created_at": "2026-12-24T05:30:30.015063",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -189389,19 +189393,19 @@
           }
         ],
         "projection": {
-          "model_margin": 5.8,
-          "raw_margin": 5.8,
-          "market_margin": 5.5,
+          "model_margin": 3.8,
+          "raw_margin": 3.8,
+          "market_margin": 3.5,
           "edge": 0.3,
-          "pred_total": 225.2,
-          "total_line": 225.5,
+          "pred_total": 223.2,
+          "total_line": 223.5,
           "total_edge": -0.3,
           "total_is_default": false
         },
         "probability": {
-          "cover": 0.508,
-          "win_model": 0.662,
-          "win_market": 0.654,
+          "cover": 0.509,
+          "win_model": 0.609,
+          "win_market": 0.6,
           "total": 0.506,
           "sigma_spread": 13.9,
           "sigma_total": 18.0,
@@ -189428,11 +189432,11 @@
             76
           ],
           "spread_at_conf": [
-            64,
-            81
+            58,
+            75
           ]
         },
-        "generated_at": "2026-12-24T05:00:30",
+        "generated_at": "2026-12-24T05:30:30",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -189454,8 +189458,8 @@
         "home_score": 0,
         "away_score": 0,
         "period_scores": null,
-        "vegas_spread": -5.5,
-        "vegas_total": 225.5,
+        "vegas_spread": -3.5,
+        "vegas_total": 223.5,
         "home_team": {
           "code": "LAL",
           "full_name": "Los Angeles Lakers",
@@ -189491,7 +189495,7 @@
       "predicted_total": 226.06,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T05:00:36.261658",
+      "created_at": "2026-12-24T05:30:35.649136",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -189815,7 +189819,7 @@
             81
           ]
         },
-        "generated_at": "2026-12-24T05:00:36",
+        "generated_at": "2026-12-24T05:30:35",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -189866,15 +189870,15 @@
       "spread_logic_zh": "AI 預測 GS 輸 1.3 分",
       "line_info": "1.5",
       "ou_pick": "UNDER",
-      "ou_line": 234.5,
+      "ou_line": 236.5,
       "ou_confidence": 54.0,
-      "analysis_content": "## The Call\nThe number says GS, at home.\nThe market has GS at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is -1.3 for GS (46% to win), a gap of 0.2 points in favour of the cover.\nConverted with measured from 436 games this season, a 0.2-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nGS is 16-14 (11-3 home, 5-11 away), scoring 113.9 (12th of 30) and allowing 113.9 (18th of 30) for a +0.0 margin (17th of 30), currently on a L1 run. Last out: L 112-115 at TOR, W 116-101 at MIL, L 118-128 vs DAL.\nDEN is 16-13, scoring 115.5 (5th of 30) and allowing 115.0 (21st of 30) for a +0.6 margin (16th of 30), on a W1 run. Last out: L 115-122 vs ATL, L 106-114 vs LAL, W 126-88 at LAC.\nAgainst the number: GS 13-15 against the spread (46%); 14 over / 14 under; DEN 11-16 against the spread (41%); 10 over / 17 under.\nHead to head, GS is 1-2 in the last 3 meetings with an average margin of -12.3 (most recent 2026-03-29: L 93-116).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-04-17), here is where GS separates from DEN. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — GS gets 43.6 from the bench to 34.2 (league avg 35.3; GS 7th vs DEN 18th of 30).\n• **Points off turnovers** — GS turns mistakes into 18.3 points to 15.9 (league avg 17.5; GS 11th vs DEN 21st of 30).\n• **3P%** — GS hits 35.7% from three against 34.2% (league avg 34.9%; GS 11th vs DEN 18th of 30).\n• **Off. rebounds** — GS grabs 10.6 offensive boards to 9.7 (league avg 11.1; GS 20th vs DEN 26th of 30).\nWhere DEN pushes back:\n• **Net margin** — DEN holds the better number, +2.5 to GS's -7.7 (league avg -4.7; GS 20th vs DEN 6th of 30).\n• **Turnovers** — DEN holds the better number, 12.1 to GS's 14.9 (league avg 13.6; GS 25th vs DEN 6th of 30).\n• **Points** — DEN holds the better number, 117.3 to GS's 109.6 (league avg 111.1; GS 18th vs DEN 4th of 30).\nConsistency check: GS's game margins over this stretch vary by ±8.8 points (one standard deviation) against ±13.2 for DEN; the steadier side is GS.\n## Schedule & Rest\nGS comes in with 2 days of rest; DEN comes in with 3 days of rest.\nThe rest edge belongs to DEN.\nGS has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 234.5\nTempo check: this season the two offences combine for 229.4 points and the two defences concede 228.8; on record they attempt 72 threes between them (league pair average 73) with 24 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 233.9 total points against a line of 234.5, 0.6 points below the number. With totals spreading ±18.0 points around the line, that is a 51% probability of the under; published confidence is 54%.\n## Model Track Record\nThis season, published spread picks are 69-82 (46%); at 51%+ confidence they are 64-81; totals are 81-76 (52%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (51% cover probability), inside normal line noise; DEN's edge in Net margin (+2.5 vs -7.7) is the cleanest path to an upset of this read.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 GS。\n市場開 GS +1.5，等於預期輸 1.5 分、勝率 46%；模型估 GS -1.3（勝率 46%），與盤口差 0.2 分，有利於過盤。\n以本季 436 場實際結果量得換算，0.2 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nGS 戰績 16-14（主 11-3、客 5-11），場均得 113.9（30 隊中第 12）、失 113.9（30 隊中第 18），淨勝 +0.0（30 隊中第 17），目前 L1。近況：客場負 TOR 112-115、客場勝 MIL 116-101、主場負 DAL 118-128。\nDEN 戰績 16-13，場均得 115.5（30 隊中第 5）、失 115.0（30 隊中第 21），淨勝 +0.6（30 隊中第 16），目前 W1。近況：主場負 ATL 115-122、主場負 LAL 106-114、客場勝 LAC 126-88。\n對盤口表現：GS 讓分 13 勝 15 負 (46%)；大分 14 次、小分 14 次；DEN 讓分 11 勝 16 負 (41%)；大分 10 次、小分 17 次。\n近 3 次交手 GS 1 勝 2 負，平均分差 -12.3（最近一次 2026-03-29：負 93-116）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-17）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：GS 板凳貢獻 43.6 分，對手 34.2（聯盟平均 35.3；GS 第 7、DEN 第 18／30 隊）。\n• **失誤轉換得分**：GS 失誤轉換得 18.3 分，對手 15.9（聯盟平均 17.5；GS 第 11、DEN 第 21／30 隊）。\n• **三分命中率**：GS 三分命中 35.7%，對手 34.2%（聯盟平均 34.9%；GS 第 11、DEN 第 18／30 隊）。\n• **進攻籃板**：GS 進攻籃板 10.6 個，對手 9.7（聯盟平均 11.1；GS 第 20、DEN 第 26／30 隊）。\nDEN 能反擊的地方：\n• **淨勝分**：DEN 這項較好，+2.5 對 GS 的 -7.7（聯盟平均 -4.7；GS 第 20、DEN 第 6／30 隊）。\n• **失誤**：DEN 這項較好，12.1 對 GS 的 14.9（聯盟平均 13.6；GS 第 25、DEN 第 6／30 隊）。\n• **得分**：DEN 這項較好，117.3 對 GS 的 109.6（聯盟平均 111.1；GS 第 18、DEN 第 4／30 隊）。\n穩定度：這段期間 GS 單場分差的標準差是 ±8.8 分，DEN 是 ±13.2 分；GS 的表現較穩。\n## 賽程與休息\nGS 休了 2 天；DEN 休了 3 天。\n體能上 DEN 較佔便宜。\nGS 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 234.5\n節奏觀察：本季兩隊進攻合計 229.4 分，防守合計失 228.8 分；近況合計每場出手 72 記三分（聯盟兩隊平均 73）、快攻 24 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 233.9，盤口 234.5，低於盤口 0.6 分。以總分相對盤口 ±18.0 分的分佈換算，小分機率 51%；公布信心 54%。\n## 模型本季戰績\n本季至今，已發佈讓分 69 勝 82 負（46%）；信心 51% 以上的場次 64 勝 81 負；大小分 81 勝 76 負（52%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 51%），落在盤口正常波動範圍內；DEN 在淨勝分上的優勢（+2.5 對 -7.7）是翻掉這份判讀最直接的路徑。",
+      "analysis_content": "## The Call\nThe number says GS, at home.\nThe market has GS at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is -1.3 for GS (46% to win), a gap of 0.2 points in favour of the cover.\nConverted with measured from 436 games this season, a 0.2-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nGS is 16-14 (11-3 home, 5-11 away), scoring 113.9 (12th of 30) and allowing 113.9 (18th of 30) for a +0.0 margin (17th of 30), currently on a L1 run. Last out: L 112-115 at TOR, W 116-101 at MIL, L 118-128 vs DAL.\nDEN is 16-13, scoring 115.5 (5th of 30) and allowing 115.0 (21st of 30) for a +0.6 margin (16th of 30), on a W1 run. Last out: L 115-122 vs ATL, L 106-114 vs LAL, W 126-88 at LAC.\nAgainst the number: GS 13-15 against the spread (46%); 14 over / 14 under; DEN 11-16 against the spread (41%); 10 over / 17 under.\nHead to head, GS is 1-2 in the last 3 meetings with an average margin of -12.3 (most recent 2026-03-29: L 93-116).\n## Statistical Profile\nAcross the last 10 box scores (box scores on record through 2026-04-17), here is where GS separates from DEN. League averages and ranks across 30 teams are given for scale.\n• **Bench points** — GS gets 43.6 from the bench to 34.2 (league avg 35.3; GS 7th vs DEN 18th of 30).\n• **Points off turnovers** — GS turns mistakes into 18.3 points to 15.9 (league avg 17.5; GS 11th vs DEN 21st of 30).\n• **3P%** — GS hits 35.7% from three against 34.2% (league avg 34.9%; GS 11th vs DEN 18th of 30).\n• **Off. rebounds** — GS grabs 10.6 offensive boards to 9.7 (league avg 11.1; GS 20th vs DEN 26th of 30).\nWhere DEN pushes back:\n• **Net margin** — DEN holds the better number, +2.5 to GS's -7.7 (league avg -4.7; GS 20th vs DEN 6th of 30).\n• **Turnovers** — DEN holds the better number, 12.1 to GS's 14.9 (league avg 13.6; GS 25th vs DEN 6th of 30).\n• **Points** — DEN holds the better number, 117.3 to GS's 109.6 (league avg 111.1; GS 18th vs DEN 4th of 30).\nConsistency check: GS's game margins over this stretch vary by ±8.8 points (one standard deviation) against ±13.2 for DEN; the steadier side is GS.\n## Schedule & Rest\nGS comes in with 2 days of rest; DEN comes in with 3 days of rest.\nThe rest edge belongs to DEN.\nGS has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 236.5\nTempo check: this season the two offences combine for 229.4 points and the two defences concede 228.8; on record they attempt 72 threes between them (league pair average 73) with 24 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 235.9 total points against a line of 236.5, 0.6 points below the number. With totals spreading ±18.0 points around the line, that is a 51% probability of the under; published confidence is 54%.\n## Model Track Record\nThis season, published spread picks are 69-82 (46%); at 51%+ confidence they are 64-81; totals are 81-76 (52%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (51% cover probability), inside normal line noise; DEN's edge in Net margin (+2.5 vs -7.7) is the cleanest path to an upset of this read.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 GS。\n市場開 GS +1.5，等於預期輸 1.5 分、勝率 46%；模型估 GS -1.3（勝率 46%），與盤口差 0.2 分，有利於過盤。\n以本季 436 場實際結果量得換算，0.2 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nGS 戰績 16-14（主 11-3、客 5-11），場均得 113.9（30 隊中第 12）、失 113.9（30 隊中第 18），淨勝 +0.0（30 隊中第 17），目前 L1。近況：客場負 TOR 112-115、客場勝 MIL 116-101、主場負 DAL 118-128。\nDEN 戰績 16-13，場均得 115.5（30 隊中第 5）、失 115.0（30 隊中第 21），淨勝 +0.6（30 隊中第 16），目前 W1。近況：主場負 ATL 115-122、主場負 LAL 106-114、客場勝 LAC 126-88。\n對盤口表現：GS 讓分 13 勝 15 負 (46%)；大分 14 次、小分 14 次；DEN 讓分 11 勝 16 負 (41%)；大分 10 次、小分 17 次。\n近 3 次交手 GS 1 勝 2 負，平均分差 -12.3（最近一次 2026-03-29：負 93-116）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-17）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **板凳得分**：GS 板凳貢獻 43.6 分，對手 34.2（聯盟平均 35.3；GS 第 7、DEN 第 18／30 隊）。\n• **失誤轉換得分**：GS 失誤轉換得 18.3 分，對手 15.9（聯盟平均 17.5；GS 第 11、DEN 第 21／30 隊）。\n• **三分命中率**：GS 三分命中 35.7%，對手 34.2%（聯盟平均 34.9%；GS 第 11、DEN 第 18／30 隊）。\n• **進攻籃板**：GS 進攻籃板 10.6 個，對手 9.7（聯盟平均 11.1；GS 第 20、DEN 第 26／30 隊）。\nDEN 能反擊的地方：\n• **淨勝分**：DEN 這項較好，+2.5 對 GS 的 -7.7（聯盟平均 -4.7；GS 第 20、DEN 第 6／30 隊）。\n• **失誤**：DEN 這項較好，12.1 對 GS 的 14.9（聯盟平均 13.6；GS 第 25、DEN 第 6／30 隊）。\n• **得分**：DEN 這項較好，117.3 對 GS 的 109.6（聯盟平均 111.1；GS 第 18、DEN 第 4／30 隊）。\n穩定度：這段期間 GS 單場分差的標準差是 ±8.8 分，DEN 是 ±13.2 分；GS 的表現較穩。\n## 賽程與休息\nGS 休了 2 天；DEN 休了 3 天。\n體能上 DEN 較佔便宜。\nGS 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 236.5\n節奏觀察：本季兩隊進攻合計 229.4 分，防守合計失 228.8 分；近況合計每場出手 72 記三分（聯盟兩隊平均 73）、快攻 24 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 235.9，盤口 236.5，低於盤口 0.6 分。以總分相對盤口 ±18.0 分的分佈換算，小分機率 51%；公布信心 54%。\n## 模型本季戰績\n本季至今，已發佈讓分 69 勝 82 負（46%）；信心 51% 以上的場次 64 勝 81 負；大小分 81 勝 76 負（52%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 51%），落在盤口正常波動範圍內；DEN 在淨勝分上的優勢（+2.5 對 -7.7）是翻掉這份判讀最直接的路徑。",
       "predicted_margin": -1.25,
-      "predicted_total": 233.92,
+      "predicted_total": 235.93,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T05:00:41.926061",
+      "created_at": "2026-12-24T05:30:41.333477",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -190159,8 +190163,8 @@
           "raw_margin": -1.3,
           "market_margin": -1.5,
           "edge": 0.2,
-          "pred_total": 233.9,
-          "total_line": 234.5,
+          "pred_total": 235.9,
+          "total_line": 236.5,
           "total_edge": -0.6,
           "total_is_default": false
         },
@@ -190198,7 +190202,7 @@
             81
           ]
         },
-        "generated_at": "2026-12-24T05:00:41",
+        "generated_at": "2026-12-24T05:30:41",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -190221,7 +190225,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 1.5,
-        "vegas_total": 234.5,
+        "vegas_total": 236.5,
         "home_team": {
           "code": "GS",
           "full_name": "Golden State Warriors",
@@ -190249,15 +190253,15 @@
       "spread_logic_zh": "AI 預測 NY 輸 3.4 分",
       "line_info": "3.5",
       "ou_pick": "UNDER",
-      "ou_line": 214.5,
+      "ou_line": 215.5,
       "ou_confidence": 51.0,
-      "analysis_content": "## The Call\nNY at home is the side.\nThe market has NY at +3.5, which implies a 3.5-point loss and a 40% win probability. Our projection is -3.4 for NY (40% to win), a gap of 0.1 points in favour of the cover.\nConverted with measured from 436 games this season, a 0.1-point edge is a 50% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 50%.\n## Season So Far\nNY is 16-15 (8-7 home, 8-8 away), scoring 109.6 (25th of 30) and allowing 107.7 (3rd of 30) for a +1.9 margin (10th of 30), currently on a L3 run. Last out: L 105-108 at WSH, L 100-107 at CLE, L 114-127 vs UTAH.\nSA is 28-7, scoring 115.2 (9th of 30) and allowing 105.0 (2nd of 30) for a +10.2 margin (1st of 30), on a W3 run. Last out: W 109-96 at NO, W 118-103 vs MIL, W 94-90 at BKN.\nAgainst the number: NY 12-17 against the spread (41%); 13 over / 16 under; SA 14-18 against the spread (44%); 12 over / 20 under.\nHead to head, NY is 2-1 in the last 3 meetings with an average margin of +0.3 (most recent 2026-06-13: W 94-90).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-06-13) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Net margin** — NY outscores opponents by +11.9 per game against +1.6 (league avg -4.7; NY 1st vs SA 9th of 30).\n• **FG%** — NY shoots 46.8% from the floor to 42.4% (league avg 45.8%; NY 11th vs SA 29th of 30).\n• **3P%** — NY hits 39.2% from three against 33.8% (league avg 34.9%; NY 3rd vs SA 19th of 30).\n• **Points** — NY scores 114.1 a night to 106.4 (league avg 111.1; NY 9th vs SA 25th of 30).\nWhere SA pushes back:\n• **FT%** — SA holds the better number, 77.9% to NY's 74.9% (league avg 77.5%; NY 22nd vs SA 13th of 30).\nConsistency check: NY's game margins over this stretch vary by ±12.4 points (one standard deviation) against ±13.2 for SA; the steadier side is NY.\n## Schedule & Rest\nNY has one day off; SA has one day off.\nNY has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 214.5\nTempo check: this season the two offences combine for 224.8 points and the two defences concede 212.7; on record they attempt 74 threes between them (league pair average 73) with 32 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 214.4 total points against a line of 214.5, 0.1 points below the number. With totals spreading ±18.0 points around the line, that is a 50% probability of the under; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 69-82 (46%); at 50%+ confidence they are 69-82; totals are 81-76 (52%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.1 points (50% cover probability), inside normal line noise; SA's edge in FT% (77.9% vs 74.9%) is the cleanest path to an upset of this read; NY is on a L3 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +3.5，等於預期輸 3.5 分、勝率 40%；模型估 NY -3.4（勝率 40%），與盤口差 0.1 分，有利於過盤。\n以本季 436 場實際結果量得換算，0.1 分的優勢等於 50% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（50%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-06-13），NY 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **淨勝分**：NY 場均淨勝 +11.9 分，對手 +1.6（聯盟平均 -4.7；NY 第 1、SA 第 9／30 隊）。\n• **命中率**：NY 命中率 46.8%，對手 42.4%（聯盟平均 45.8%；NY 第 11、SA 第 29／30 隊）。\n• **三分命中率**：NY 三分命中 39.2%，對手 33.8%（聯盟平均 34.9%；NY 第 3、SA 第 19／30 隊）。\n• **得分**：NY 場均得 114.1 分，對手 106.4（聯盟平均 111.1；NY 第 9、SA 第 25／30 隊）。\nSA 能反擊的地方：\n• **罰球命中率**：SA 這項較好，77.9% 對 NY 的 74.9%（聯盟平均 77.5%；NY 第 22、SA 第 13／30 隊）。\n穩定度：這段期間 NY 單場分差的標準差是 ±12.4 分，SA 是 ±13.2 分；NY 的表現較穩。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 214.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近況合計每場出手 74 記三分（聯盟兩隊平均 73）、快攻 32 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 214.4，盤口 214.5，低於盤口 0.1 分。以總分相對盤口 ±18.0 分的分佈換算，小分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 69 勝 82 負（46%）；信心 50% 以上的場次 69 勝 82 負；大小分 81 勝 76 負（52%）。\n## 風險\n坦白說：優勢只有 0.1 分（過盤機率 50%），落在盤口正常波動範圍內；SA 在罰球命中率上的優勢（77.9% 對 74.9%）是翻掉這份判讀最直接的路徑；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
+      "analysis_content": "## The Call\nNY at home is the side.\nThe market has NY at +3.5, which implies a 3.5-point loss and a 40% win probability. Our projection is -3.4 for NY (40% to win), a gap of 0.1 points in favour of the cover.\nConverted with measured from 436 games this season, a 0.1-point edge is a 50% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 50%.\n## Season So Far\nNY is 16-15 (8-7 home, 8-8 away), scoring 109.6 (25th of 30) and allowing 107.7 (3rd of 30) for a +1.9 margin (10th of 30), currently on a L3 run. Last out: L 105-108 at WSH, L 100-107 at CLE, L 114-127 vs UTAH.\nSA is 28-7, scoring 115.2 (9th of 30) and allowing 105.0 (2nd of 30) for a +10.2 margin (1st of 30), on a W3 run. Last out: W 109-96 at NO, W 118-103 vs MIL, W 94-90 at BKN.\nAgainst the number: NY 12-17 against the spread (41%); 13 over / 16 under; SA 14-18 against the spread (44%); 12 over / 20 under.\nHead to head, NY is 2-1 in the last 3 meetings with an average margin of +0.3 (most recent 2026-06-13: W 94-90).\n## Statistical Profile\nThe 10-game profile (box scores on record through 2026-06-13) explains most of the projection. League averages and ranks across 30 teams are given for scale.\n• **Net margin** — NY outscores opponents by +11.9 per game against +1.6 (league avg -4.7; NY 1st vs SA 9th of 30).\n• **FG%** — NY shoots 46.8% from the floor to 42.4% (league avg 45.8%; NY 11th vs SA 29th of 30).\n• **3P%** — NY hits 39.2% from three against 33.8% (league avg 34.9%; NY 3rd vs SA 19th of 30).\n• **Points** — NY scores 114.1 a night to 106.4 (league avg 111.1; NY 9th vs SA 25th of 30).\nWhere SA pushes back:\n• **FT%** — SA holds the better number, 77.9% to NY's 74.9% (league avg 77.5%; NY 22nd vs SA 13th of 30).\nConsistency check: NY's game margins over this stretch vary by ±12.4 points (one standard deviation) against ±13.2 for SA; the steadier side is NY.\n## Schedule & Rest\nNY has one day off; SA has one day off.\nNY has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 215.5\nTempo check: this season the two offences combine for 224.8 points and the two defences concede 212.7; on record they attempt 74 threes between them (league pair average 73) with 32 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 215.4 total points against a line of 215.5, 0.1 points below the number. With totals spreading ±18.0 points around the line, that is a 50% probability of the under; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 69-82 (46%); at 50%+ confidence they are 69-82; totals are 81-76 (52%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.1 points (50% cover probability), inside normal line noise; SA's edge in FT% (77.9% vs 74.9%) is the cleanest path to an upset of this read; NY is on a L3 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +3.5，等於預期輸 3.5 分、勝率 40%；模型估 NY -3.4（勝率 40%），與盤口差 0.1 分，有利於過盤。\n以本季 436 場實際結果量得換算，0.1 分的優勢等於 50% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（50%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-06-13），NY 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **淨勝分**：NY 場均淨勝 +11.9 分，對手 +1.6（聯盟平均 -4.7；NY 第 1、SA 第 9／30 隊）。\n• **命中率**：NY 命中率 46.8%，對手 42.4%（聯盟平均 45.8%；NY 第 11、SA 第 29／30 隊）。\n• **三分命中率**：NY 三分命中 39.2%，對手 33.8%（聯盟平均 34.9%；NY 第 3、SA 第 19／30 隊）。\n• **得分**：NY 場均得 114.1 分，對手 106.4（聯盟平均 111.1；NY 第 9、SA 第 25／30 隊）。\nSA 能反擊的地方：\n• **罰球命中率**：SA 這項較好，77.9% 對 NY 的 74.9%（聯盟平均 77.5%；NY 第 22、SA 第 13／30 隊）。\n穩定度：這段期間 NY 單場分差的標準差是 ±12.4 分，SA 是 ±13.2 分；NY 的表現較穩。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 215.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近況合計每場出手 74 記三分（聯盟兩隊平均 73）、快攻 32 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 215.4，盤口 215.5，低於盤口 0.1 分。以總分相對盤口 ±18.0 分的分佈換算，小分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 69 勝 82 負（46%）；信心 50% 以上的場次 69 勝 82 負；大小分 81 勝 76 負（52%）。\n## 風險\n坦白說：優勢只有 0.1 分（過盤機率 50%），落在盤口正常波動範圍內；SA 在罰球命中率上的優勢（77.9% 對 74.9%）是翻掉這份判讀最直接的路徑；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": -3.44,
-      "predicted_total": 214.38,
+      "predicted_total": 215.38,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T05:00:47.758226",
+      "created_at": "2026-12-24T05:30:47.082134",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -190542,8 +190546,8 @@
           "raw_margin": -3.4,
           "market_margin": -3.5,
           "edge": 0.1,
-          "pred_total": 214.4,
-          "total_line": 214.5,
+          "pred_total": 215.4,
+          "total_line": 215.5,
           "total_edge": -0.1,
           "total_is_default": false
         },
@@ -190581,7 +190585,7 @@
             82
           ]
         },
-        "generated_at": "2026-12-24T05:00:47",
+        "generated_at": "2026-12-24T05:30:47",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -190604,7 +190608,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 3.5,
-        "vegas_total": 214.5,
+        "vegas_total": 215.5,
         "home_team": {
           "code": "NY",
           "full_name": "New York Knicks",
