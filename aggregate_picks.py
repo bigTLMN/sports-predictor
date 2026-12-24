@@ -663,6 +663,25 @@ def _attach_bplus_facts(analysis_facts, meta):
     return facts
 
 
+EMPTY_LEAGUE_PROFILE = {"teams": 0, "avg": {}, "rank": {}}
+
+
+def league_profile_for_match(team_logs, match_date, cache=None):
+    """League ranks as of this match's date. A failure stays local to the match."""
+    if cache is not None and match_date in cache:
+        return cache[match_date]
+    try:
+        profile = insight_writer.league_context(team_logs, as_of_date=match_date)
+    except Exception as e:
+        print(f"⚠️ League profile failed for {match_date} ({e}); omitting league ranks.")
+        profile = dict(EMPTY_LEAGUE_PROFILE)
+    if not isinstance(profile, dict):
+        profile = dict(EMPTY_LEAGUE_PROFILE)
+    if cache is not None:
+        cache[match_date] = profile
+    return profile
+
+
 def run():
     conn = sqlite_store.connect()
     stats = get_latest_stats()
@@ -685,7 +704,6 @@ def run():
     today_iso = now.strftime("%Y-%m-%d")
     try:
         league_ctx = {
-            "profile": insight_writer.league_context(team_logs, as_of_date=today_iso),
             "effects": insight_writer.historical_effects(team_logs, before_date=today_iso),
             "season": insight_writer.season_ranks(conn, today_iso),
             "sigmas": insight_writer.line_sigmas(conn, today_iso),
@@ -694,6 +712,7 @@ def run():
     except Exception as e:
         print(f"⚠️ League context failed ({e}); analysis omits league ranks.")
         league_ctx, base_record = {}, {}
+    league_profile_cache = {}
     start_date, end_date = pipeline_rules.candidate_date_bounds(now, PREDICT_DAYS)
     lock_mins = pipeline_rules.lock_minutes()
 
@@ -871,12 +890,13 @@ def run():
                         "spread": base_record["spread"], "total": base_record["total"],
                         "spread_at_conf": base_record["tally"](base_record["_spread"], conf),
                     }
+                profile = league_profile_for_match(team_logs, match_date, league_profile_cache)
                 analysis_text_en, analysis_text_zh, analysis_facts = insight_writer.build_insight({
                     "match_id": m["id"], "date": match_date,
                     "rec_code": rec_code, "opp_code": opp_code,
                     "rec_nba": rec_nba, "opp_nba": opp_nba,
                     "rec_db_id": rec_id, "opp_db_id": opp_id,
-                    "league": dict(league_ctx, record=record),
+                    "league": dict(league_ctx, profile=profile, record=record),
                     "rec_is_home": is_rec_home, "home_code": m['home_team']['code'],
                     "vegas_spread": spread_line, "vegas_total": insight_total,
                     "total_is_default": total_is_default,

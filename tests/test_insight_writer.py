@@ -387,6 +387,45 @@ class InsightWriterTest(unittest.TestCase):
         self.assertNotIn("分的優勢等於", zh)
         self.assertIn("virtually no edge over the line", en)
 
+    def test_positive_edge_conversion_keeps_advantage_wording(self):
+        en, zh, facts = iw.build_insight(self._ctx(
+            rec_is_home=False, vegas_spread=6.5, pred_margin_rec=10.0, raw_margin_rec=10.0,
+        ))
+        self.assertEqual(facts["projection"]["edge"], 3.5)
+        call_zh = zh.split("## 本季至今")[0]
+        call_en = en.split("## Season So Far")[0]
+        self.assertIn("有利於過盤", call_zh)
+        self.assertIn("3.5 分的優勢等於", call_zh)
+        self.assertNotIn("分的劣勢", call_zh)
+        self.assertIn("a 3.5-point edge is", call_en)
+        self.assertNotIn("deficit", call_en)
+
+    def test_negative_edge_conversion_uses_deficit_wording(self):
+        en, zh, facts = iw.build_insight(self._ctx())
+        self.assertEqual(facts["projection"]["edge"], -4.2)
+        call_zh = zh.split("## 本季至今")[0]
+        call_en = en.split("## Season So Far")[0]
+        self.assertIn("不利於過盤", call_zh)
+        self.assertIn("4.2 分的劣勢等於", call_zh)
+        self.assertNotIn("分的優勢", call_zh)
+        self.assertIn("a 4.2-point deficit against the line is", call_en)
+        self.assertNotIn("4.2-point edge", call_en)
+
+    def test_zero_edge_conversion_keeps_gap_wording(self):
+        en, zh, facts = iw.build_insight(self._ctx(
+            rec_code="NY", rec_is_home=True, home_code="NY",
+            vegas_spread=4.5, pred_margin_rec=-4.5, raw_margin_rec=-4.5,
+        ))
+        self.assertEqual(facts["projection"]["edge"], 0.0)
+        call_zh = zh.split("## 本季至今")[0]
+        call_en = en.split("## Season So Far")[0]
+        self.assertIn("0.0 分的差距等於", call_zh)
+        self.assertNotIn("分的優勢", call_zh)
+        self.assertNotIn("分的劣勢", call_zh)
+        self.assertIn("a 0.0-point gap is", call_en)
+        self.assertNotIn("0.0-point edge", call_en)
+        self.assertNotIn("0.0-point deficit", call_en)
+
     def test_old_season_box_scores_are_excluded_from_current_window(self):
         mixed = pd.concat([_old_season_logs(), self.logs], ignore_index=True)
         filtered = iw.filter_current_season_logs(mixed, "2026-10-23")

@@ -719,13 +719,22 @@ def build_insight(ctx: dict) -> Tuple[str, str, dict]:
                     f"{sigma_note_zh}換算，0.0 分的差距等於 {_pct(q['p_cover'])} 的過盤機率；"
                     f"一般 -110 賠率的損益兩平點是 52.4%。"
                 )
-            else:
+            elif edge_m > 0:
                 en.append(
                     f"{convert_en}, a {abs(edge_m):.1f}-point edge is a {_pct(q['p_cover'])} chance of covering; "
                     f"break-even at standard -110 pricing is 52.4%."
                 )
                 zh.append(
                     f"{sigma_note_zh}換算，{abs(edge_m):.1f} 分的優勢等於 {_pct(q['p_cover'])} 的過盤機率；"
+                    f"一般 -110 賠率的損益兩平點是 52.4%。"
+                )
+            else:
+                en.append(
+                    f"{convert_en}, a {abs(edge_m):.1f}-point deficit against the line is a {_pct(q['p_cover'])} chance of covering; "
+                    f"break-even at standard -110 pricing is 52.4%."
+                )
+                zh.append(
+                    f"{sigma_note_zh}換算，{abs(edge_m):.1f} 分的劣勢等於 {_pct(q['p_cover'])} 的過盤機率；"
                     f"一般 -110 賠率的損益兩平點是 52.4%。"
                 )
         elif spread_home is None:
