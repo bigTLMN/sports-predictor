@@ -17731,16 +17731,16 @@
       "home_team_id": 1,
       "away_team_id": 9,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 70,
-      "away_score": 57,
+      "home_score": 77,
+      "away_score": 63,
       "period_scores": {
         "home": [
           39,
-          31
+          38
         ],
         "away": [
           36,
-          21
+          27
         ]
       },
       "vegas_spread": -2.5,
@@ -17765,16 +17765,16 @@
       "home_team_id": 19,
       "away_team_id": 4,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 47,
-      "away_score": 48,
+      "home_score": 51,
+      "away_score": 54,
       "period_scores": {
         "home": [
           30,
-          17
+          21
         ],
         "away": [
           34,
-          14
+          20
         ]
       },
       "vegas_spread": -3.5,
@@ -17799,16 +17799,16 @@
       "home_team_id": 25,
       "away_team_id": 6,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 52,
-      "away_score": 50,
+      "home_score": 57,
+      "away_score": 61,
       "period_scores": {
         "home": [
           25,
-          27
+          32
         ],
         "away": [
           40,
-          8
+          21
         ]
       },
       "vegas_spread": 9.5,
@@ -17833,14 +17833,14 @@
       "home_team_id": 2,
       "away_team_id": 22,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 17,
-      "away_score": 22,
+      "home_score": 24,
+      "away_score": 29,
       "period_scores": {
         "home": [
-          17
+          24
         ],
         "away": [
-          22
+          29
         ]
       },
       "vegas_spread": -10.5,
@@ -17865,11 +17865,11 @@
       "home_team_id": 3,
       "away_team_id": 29,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 10,
+      "home_score": 19,
       "away_score": 5,
       "period_scores": {
         "home": [
-          10
+          19
         ],
         "away": [
           5
@@ -17897,14 +17897,14 @@
       "home_team_id": 15,
       "away_team_id": 5,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 10,
-      "away_score": 14,
+      "home_score": 19,
+      "away_score": 15,
       "period_scores": {
         "home": [
-          10
+          19
         ],
         "away": [
-          14
+          15
         ]
       },
       "vegas_spread": -8.5,
@@ -17929,14 +17929,14 @@
       "home_team_id": 28,
       "away_team_id": 30,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 19,
-      "away_score": 15,
+      "home_score": 21,
+      "away_score": 21,
       "period_scores": {
         "home": [
-          19
+          21
         ],
         "away": [
-          15
+          21
         ]
       },
       "vegas_spread": -8.5,
@@ -17961,14 +17961,14 @@
       "home_team_id": 20,
       "away_team_id": 10,
       "status": "STATUS_IN_PROGRESS",
-      "home_score": 8,
-      "away_score": 11,
+      "home_score": 10,
+      "away_score": 19,
       "period_scores": {
         "home": [
-          8
+          10
         ],
         "away": [
-          11
+          19
         ]
       },
       "vegas_spread": 6.5,
@@ -18022,7 +18022,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 11.5,
-      "vegas_total": 226.5,
+      "vegas_total": 227.5,
       "home_team": {
         "code": "MIL",
         "full_name": "Milwaukee Bucks",
@@ -182862,16 +182862,16 @@
         "home_team_id": 1,
         "away_team_id": 9,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 70,
-        "away_score": 57,
+        "home_score": 77,
+        "away_score": 63,
         "period_scores": {
           "home": [
             39,
-            31
+            38
           ],
           "away": [
             36,
-            21
+            27
           ]
         },
         "vegas_spread": -2.5,
@@ -183262,14 +183262,14 @@
         "home_team_id": 2,
         "away_team_id": 22,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 17,
-        "away_score": 22,
+        "home_score": 24,
+        "away_score": 29,
         "period_scores": {
           "home": [
-            17
+            24
           ],
           "away": [
-            22
+            29
           ]
         },
         "vegas_spread": -10.5,
@@ -183658,11 +183658,11 @@
         "home_team_id": 3,
         "away_team_id": 29,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 10,
+        "home_score": 19,
         "away_score": 5,
         "period_scores": {
           "home": [
-            10
+            19
           ],
           "away": [
             5
@@ -183705,7 +183705,7 @@
       "predicted_total": 229.22,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:30:25.208462",
+      "created_at": "2026-12-24T01:00:36.986726",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-15",
@@ -184029,7 +184029,7 @@
             71
           ]
         },
-        "generated_at": "2026-12-24T00:30:25",
+        "generated_at": "2026-12-24T01:00:36",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -184098,7 +184098,7 @@
       "predicted_total": 233.12,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:30:30.553110",
+      "created_at": "2026-12-24T01:00:44.311670",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-30",
@@ -184422,7 +184422,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-24T00:30:30",
+        "generated_at": "2026-12-24T01:00:44",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -185228,14 +185228,14 @@
         "home_team_id": 15,
         "away_team_id": 5,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 10,
-        "away_score": 14,
+        "home_score": 19,
+        "away_score": 15,
         "period_scores": {
           "home": [
-            10
+            19
           ],
           "away": [
-            14
+            15
           ]
         },
         "vegas_spread": -8.5,
@@ -185633,7 +185633,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 11.5,
-        "vegas_total": 226.5,
+        "vegas_total": 227.5,
         "home_team": {
           "code": "MIL",
           "full_name": "Milwaukee Bucks",
@@ -186023,16 +186023,16 @@
         "home_team_id": 19,
         "away_team_id": 4,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 47,
-        "away_score": 48,
+        "home_score": 51,
+        "away_score": 54,
         "period_scores": {
           "home": [
             30,
-            17
+            21
           ],
           "away": [
             34,
-            14
+            20
           ]
         },
         "vegas_spread": -3.5,
@@ -186421,14 +186421,14 @@
         "home_team_id": 20,
         "away_team_id": 10,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 8,
-        "away_score": 11,
+        "home_score": 10,
+        "away_score": 19,
         "period_scores": {
           "home": [
-            8
+            10
           ],
           "away": [
-            11
+            19
           ]
         },
         "vegas_spread": 6.5,
@@ -186454,24 +186454,24 @@
     {
       "id": 449,
       "match_id": 471,
-      "recommended_team_id": 11,
-      "confidence_score": 53.0,
-      "spread_logic": "AI projects IND to lose by 1.0 pts",
-      "spread_logic_zh": "AI 預測 IND 輸 1.0 分",
+      "recommended_team_id": 21,
+      "confidence_score": 56.0,
+      "spread_logic": "AI projects PHX to win by 2.8 pts",
+      "spread_logic_zh": "AI 預測 PHX 贏 2.8 分",
       "line_info": "-1.5",
       "ou_pick": "OVER",
       "ou_line": 224.5,
-      "ou_confidence": 65.0,
-      "analysis_content": "## The Call\nThe number says IND, on the road.\nThe market has IND at +1.5, which implies a 1.5-point loss and a 46% win probability. Our projection is -1.0 for IND (47% to win), a gap of 0.5 points in favour of the cover.\nConverted with measured from 424 games this season, a 0.5-point edge is a 52% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 53%.\n## Season So Far\nIND is 12-18 (6-9 home, 6-9 away), scoring 114.3 (11th of 30) and allowing 114.2 (19th of 30) for a +0.1 margin (16th of 30), currently on a L1 run. Last out: L 100-108 vs POR, W 132-124 at LAC, L 108-109 at LAL.\nPHX is 15-16, scoring 112.8 (16th of 30) and allowing 114.2 (18th of 30) for a -1.3 margin (19th of 30), on a W5 run. Last out: W 119-113 at MIL, W 105-96 at MEM, W 119-113 at MIN.\nAgainst the number: IND 16-12 against the spread (57%); 12 over / 16 under; PHX 12-16 against the spread (43%); 16 over / 12 under.\nHead to head, IND is 1-2 in the last 3 meetings with an average margin of -10.7 (most recent 2026-03-12: L 108-123).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-12), IND's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Assists** — IND records 33.4 assists to 21.1 (league avg 25.0; IND 1st vs PHX 29th of 30).\n• **Bench points** — IND gets 47.9 from the bench to 25.6 (league avg 35.3; IND 3rd vs PHX 25th of 30).\n• **Fast-break points** — IND runs for 20.0 fast-break points to 9.7 (league avg 14.2; IND 4th vs PHX 28th of 30).\n• **Points** — IND scores 118.1 a night to 106.8 (league avg 111.1; IND 3rd vs PHX 23rd of 30).\nWhere PHX pushes back:\n• **Off. rebounds** — PHX holds the better number, 11.9 to IND's 8.6 (league avg 11.1; IND 28th vs PHX 9th of 30).\n• **Points allowed** — PHX holds the better number, 113.1 to IND's 119.7 (league avg 115.8; IND 22nd vs PHX 14th of 30).\nConsistency check: IND's game margins over this stretch vary by ±16.4 points (one standard deviation) against ±18.7 for PHX; the steadier side is IND.\n## Schedule & Rest\nIND has one day off; PHX has one day off.\nPHX has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 224.5\nTempo check: this season the two offences combine for 227.1 points and the two defences concede 228.4; on record they attempt 77 threes between them (league pair average 73) with 30 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 226.6 total points against a line of 224.5, 2.1 points above the number. With totals spreading ±17.8 points around the line, that is a 55% probability of the over; published confidence is 65%.\n## Model Track Record\nThis season, published spread picks are 61-78 (44%); at 53%+ confidence they are 48-69; totals are 74-71 (51%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.5 points (52% cover probability), inside normal line noise; PHX's edge in Off. rebounds (11.9 vs 8.6) is the cleanest path to an upset of this read; IND's results swing ±16.4 points game to game, so any single-game edge is fragile.",
-      "analysis_content_zh": "## 結論\n數字指向 IND（客場）。\n市場開 IND +1.5，等於預期輸 1.5 分、勝率 46%；模型估 IND -1.0（勝率 47%），與盤口差 0.5 分，有利於過盤。\n以本季 424 場實際結果量得換算，0.5 分的優勢等於 52% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（53%）。\n## 本季至今\nIND 戰績 12-18（主 6-9、客 6-9），場均得 114.3（30 隊中第 11）、失 114.2（30 隊中第 19），淨勝 +0.1（30 隊中第 16），目前 L1。近況：主場負 POR 100-108、客場勝 LAC 132-124、客場負 LAL 108-109。\nPHX 戰績 15-16，場均得 112.8（30 隊中第 16）、失 114.2（30 隊中第 18），淨勝 -1.3（30 隊中第 19），目前 W5。近況：客場勝 MIL 119-113、客場勝 MEM 105-96、客場勝 MIN 119-113。\n對盤口表現：IND 讓分 16 勝 12 負 (57%)；大分 12 次、小分 16 次；PHX 讓分 12 勝 16 負 (43%)；大分 16 次、小分 12 次。\n近 3 次交手 IND 1 勝 2 負，平均分差 -10.7（最近一次 2026-03-12：負 108-123）。\n## 數據體質\n近 10 場的數據體質（有紀錄的比賽資料到 2026-04-12）解釋了大部分的預測結果。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **助攻**：IND 助攻 33.4 次，對手 21.1（聯盟平均 25.0；IND 第 1、PHX 第 29／30 隊）。\n• **板凳得分**：IND 板凳貢獻 47.9 分，對手 25.6（聯盟平均 35.3；IND 第 3、PHX 第 25／30 隊）。\n• **快攻得分**：IND 快攻 20.0 分，對手 9.7（聯盟平均 14.2；IND 第 4、PHX 第 28／30 隊）。\n• **得分**：IND 場均得 118.1 分，對手 106.8（聯盟平均 111.1；IND 第 3、PHX 第 23／30 隊）。\nPHX 能反擊的地方：\n• **進攻籃板**：PHX 這項較好，11.9 對 IND 的 8.6（聯盟平均 11.1；IND 第 28、PHX 第 9／30 隊）。\n• **失分**：PHX 這項較好，113.1 對 IND 的 119.7（聯盟平均 115.8；IND 第 22、PHX 第 14／30 隊）。\n穩定度：這段期間 IND 單場分差的標準差是 ±16.4 分，PHX 是 ±18.7 分；IND 的表現較穩。\n## 賽程與休息\nIND 休一天；PHX 休一天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 224.5\n節奏觀察：本季兩隊進攻合計 227.1 分，防守合計失 228.4 分；近況合計每場出手 77 記三分（聯盟兩隊平均 73）、快攻 30 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 226.6，盤口 224.5，高於盤口 2.1 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 55%；公布信心 65%。\n## 模型本季戰績\n本季至今，已發佈讓分 61 勝 78 負（44%）；信心 53% 以上的場次 48 勝 69 負；大小分 74 勝 71 負（51%）。\n## 風險\n坦白說：優勢只有 0.5 分（過盤機率 52%），落在盤口正常波動範圍內；PHX 在進攻籃板上的優勢（11.9 對 8.6）是翻掉這份判讀最直接的路徑；IND 單場分差起伏 ±16.4 分，單場優勢並不牢靠。",
-      "predicted_margin": -0.97,
-      "predicted_total": 226.62,
+      "ou_confidence": 53.0,
+      "analysis_content": "## The Call\nPHX at home is the side.\nThe market has PHX at -1.5, which implies a 1.5-point win and a 54% win probability. Our projection is +2.8 for PHX (58% to win), a gap of 1.3 points in favour of the cover.\nConverted with measured from 424 games this season, a 1.3-point edge is a 54% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 56%.\n## Season So Far\nPHX is 15-16 (7-9 home, 8-7 away), scoring 112.8 (16th of 30) and allowing 114.2 (18th of 30) for a -1.3 margin (19th of 30), currently on a W5 run. Last out: W 119-113 at MIL, W 105-96 at MEM, W 119-113 at MIN.\nIND is 12-18, scoring 114.3 (11th of 30) and allowing 114.2 (19th of 30) for a +0.1 margin (16th of 30), on a L1 run. Last out: L 100-108 vs POR, W 132-124 at LAC, L 108-109 at LAL.\nAgainst the number: PHX 12-16 against the spread (43%); 16 over / 12 under; IND 16-12 against the spread (57%); 12 over / 16 under.\nHead to head, PHX is 2-1 in the last 3 meetings with an average margin of +10.7 (most recent 2026-03-12: W 123-108).\n## Statistical Profile\nOver the last 10 games on record (box scores on record through 2026-04-27), PHX's edges are concrete rather than cosmetic. League averages and ranks across 30 teams are given for scale.\n• **Off. rebounds** — PHX grabs 11.9 offensive boards to 8.6 (league avg 11.1; PHX 9th vs IND 28th of 30).\n• **Points allowed** — PHX gives up 113.1 to 119.7 (league avg 115.8; PHX 14th vs IND 22nd of 30).\nWhere IND pushes back:\n• **Assists** — IND holds the better number, 33.4 to PHX's 21.1 (league avg 25.0; PHX 29th vs IND 1st of 30).\n• **Bench points** — IND holds the better number, 47.9 to PHX's 25.6 (league avg 35.3; PHX 25th vs IND 3rd of 30).\n• **Fast-break points** — IND holds the better number, 20.0 to PHX's 9.7 (league avg 14.2; PHX 28th vs IND 4th of 30).\nConsistency check: PHX's game margins over this stretch vary by ±18.7 points (one standard deviation) against ±16.4 for IND; the more volatile side is PHX.\n## Schedule & Rest\nPHX has one day off; IND has one day off.\nPHX has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 224.5\nTempo check: this season the two offences combine for 227.1 points and the two defences concede 228.4; on record they attempt 77 threes between them (league pair average 73) with 30 fast-break points (league pair average 28); the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 224.9 total points against a line of 224.5, 0.4 points above the number. With totals spreading ±17.8 points around the line, that is a 51% probability of the over; published confidence is 53%.\n## Model Track Record\nThis season, published spread picks are 61-78 (44%); at 56%+ confidence they are 41-61; totals are 74-71 (51%).\n## What Could Go Wrong\nHonest caveats: the edge is only 1.3 points (54% cover probability), inside normal line noise; IND's edge in Assists (33.4 vs 21.1) is the cleanest path to an upset of this read; PHX's results swing ±18.7 points game to game, so any single-game edge is fragile.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 PHX。\n市場開 PHX -1.5，等於預期贏 1.5 分、勝率 54%；模型估 PHX +2.8（勝率 58%），與盤口差 1.3 分，有利於過盤。\n以本季 424 場實際結果量得換算，1.3 分的優勢等於 54% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（56%）。\n## 本季至今\nPHX 戰績 15-16（主 7-9、客 8-7），場均得 112.8（30 隊中第 16）、失 114.2（30 隊中第 18），淨勝 -1.3（30 隊中第 19），目前 W5。近況：客場勝 MIL 119-113、客場勝 MEM 105-96、客場勝 MIN 119-113。\nIND 戰績 12-18，場均得 114.3（30 隊中第 11）、失 114.2（30 隊中第 19），淨勝 +0.1（30 隊中第 16），目前 L1。近況：主場負 POR 100-108、客場勝 LAC 132-124、客場負 LAL 108-109。\n對盤口表現：PHX 讓分 12 勝 16 負 (43%)；大分 16 次、小分 12 次；IND 讓分 16 勝 12 負 (57%)；大分 12 次、小分 16 次。\n近 3 次交手 PHX 2 勝 1 負，平均分差 +10.7（最近一次 2026-03-12：勝 123-108）。\n## 數據體質\n看近 10 場有紀錄的比賽（有紀錄的比賽資料到 2026-04-27），PHX 的優勢是實打實的數字，不是印象。括號內是 30 隊的聯盟平均與排名，方便對照。\n• **進攻籃板**：PHX 進攻籃板 11.9 個，對手 8.6（聯盟平均 11.1；PHX 第 9、IND 第 28／30 隊）。\n• **失分**：PHX 場均失 113.1 分，對手 119.7（聯盟平均 115.8；PHX 第 14、IND 第 22／30 隊）。\nIND 能反擊的地方：\n• **助攻**：IND 這項較好，33.4 對 PHX 的 21.1（聯盟平均 25.0；PHX 第 29、IND 第 1／30 隊）。\n• **板凳得分**：IND 這項較好，47.9 對 PHX 的 25.6（聯盟平均 35.3；PHX 第 25、IND 第 3／30 隊）。\n• **快攻得分**：IND 這項較好，20.0 對 PHX 的 9.7（聯盟平均 14.2；PHX 第 28、IND 第 4／30 隊）。\n穩定度：這段期間 PHX 單場分差的標準差是 ±18.7 分，IND 是 ±16.4 分；PHX 的表現起伏較大。\n## 賽程與休息\nPHX 休一天；IND 休一天。\nPHX 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 224.5\n節奏觀察：本季兩隊進攻合計 227.1 分，防守合計失 228.4 分；近況合計每場出手 77 記三分（聯盟兩隊平均 73）、快攻 30 分（聯盟兩隊平均 28）；近 3 季聯盟平均總分 227.9。\n模型預測總分 224.9，盤口 224.5，高於盤口 0.4 分。以總分相對盤口 ±17.8 分的分佈換算，大分機率 51%；公布信心 53%。\n## 模型本季戰績\n本季至今，已發佈讓分 61 勝 78 負（44%）；信心 56% 以上的場次 41 勝 61 負；大小分 74 勝 71 負（51%）。\n## 風險\n坦白說：優勢只有 1.3 分（過盤機率 54%），落在盤口正常波動範圍內；IND 在助攻上的優勢（33.4 對 21.1）是翻掉這份判讀最直接的路徑；PHX 單場分差起伏 ±18.7 分，單場優勢並不牢靠。",
+      "predicted_margin": 2.79,
+      "predicted_total": 224.95,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:30:46.326658",
+      "created_at": "2026-12-24T01:00:49.965768",
       "analysis_facts": {
         "profile_games": 10,
-        "profile_through": "2026-04-12",
+        "profile_through": "2026-04-27",
         "league_teams": 30,
         "season_teams": 30,
         "rows": [
@@ -186479,11 +186479,11 @@
             "key": "ppg",
             "en": "Points",
             "zh": "得分",
-            "rec": 118.1,
-            "opp": 106.8,
+            "rec": 106.8,
+            "opp": 118.1,
             "avg": 111.1,
-            "rec_rank": 3,
-            "opp_rank": 23,
+            "rec_rank": 23,
+            "opp_rank": 3,
             "unit": "",
             "better": "high"
           },
@@ -186491,11 +186491,11 @@
             "key": "papg",
             "en": "Points allowed",
             "zh": "失分",
-            "rec": 119.7,
-            "opp": 113.1,
+            "rec": 113.1,
+            "opp": 119.7,
             "avg": 115.8,
-            "rec_rank": 22,
-            "opp_rank": 14,
+            "rec_rank": 14,
+            "opp_rank": 22,
             "unit": "",
             "better": "low"
           },
@@ -186503,11 +186503,11 @@
             "key": "net",
             "en": "Net margin",
             "zh": "淨勝分",
-            "rec": -1.6,
-            "opp": -6.3,
+            "rec": -6.3,
+            "opp": -1.6,
             "avg": -4.7,
-            "rec_rank": 11,
-            "opp_rank": 17,
+            "rec_rank": 17,
+            "opp_rank": 11,
             "unit": "",
             "better": "high"
           },
@@ -186515,11 +186515,11 @@
             "key": "fg",
             "en": "FG%",
             "zh": "命中率",
-            "rec": 48.7,
-            "opp": 45.3,
+            "rec": 45.3,
+            "opp": 48.7,
             "avg": 45.8,
-            "rec_rank": 3,
-            "opp_rank": 18,
+            "rec_rank": 18,
+            "opp_rank": 3,
             "unit": "%",
             "better": "high"
           },
@@ -186527,11 +186527,11 @@
             "key": "tp",
             "en": "3P%",
             "zh": "三分命中率",
-            "rec": 38.5,
-            "opp": 33.8,
+            "rec": 33.8,
+            "opp": 38.5,
             "avg": 34.9,
-            "rec_rank": 6,
-            "opp_rank": 20,
+            "rec_rank": 20,
+            "opp_rank": 6,
             "unit": "%",
             "better": "high"
           },
@@ -186539,11 +186539,11 @@
             "key": "tpa",
             "en": "3PA",
             "zh": "三分出手",
-            "rec": 40.3,
-            "opp": 37.1,
+            "rec": 37.1,
+            "opp": 40.3,
             "avg": 36.4,
-            "rec_rank": 7,
-            "opp_rank": 13,
+            "rec_rank": 13,
+            "opp_rank": 7,
             "unit": "",
             "better": null
           },
@@ -186551,11 +186551,11 @@
             "key": "ft",
             "en": "FT%",
             "zh": "罰球命中率",
-            "rec": 80.3,
-            "opp": 77.4,
+            "rec": 77.4,
+            "opp": 80.3,
             "avg": 77.5,
-            "rec_rank": 8,
-            "opp_rank": 15,
+            "rec_rank": 15,
+            "opp_rank": 8,
             "unit": "%",
             "better": "high"
           },
@@ -186563,11 +186563,11 @@
             "key": "reb",
             "en": "Rebounds",
             "zh": "籃板",
-            "rec": 43.3,
-            "opp": 41.6,
+            "rec": 41.6,
+            "opp": 43.3,
             "avg": 41.9,
-            "rec_rank": 12,
-            "opp_rank": 18,
+            "rec_rank": 18,
+            "opp_rank": 12,
             "unit": "",
             "better": "high"
           },
@@ -186575,11 +186575,11 @@
             "key": "oreb",
             "en": "Off. rebounds",
             "zh": "進攻籃板",
-            "rec": 8.6,
-            "opp": 11.9,
+            "rec": 11.9,
+            "opp": 8.6,
             "avg": 11.1,
-            "rec_rank": 28,
-            "opp_rank": 9,
+            "rec_rank": 9,
+            "opp_rank": 28,
             "unit": "",
             "better": "high"
           },
@@ -186587,11 +186587,11 @@
             "key": "ast",
             "en": "Assists",
             "zh": "助攻",
-            "rec": 33.4,
-            "opp": 21.1,
+            "rec": 21.1,
+            "opp": 33.4,
             "avg": 25.0,
-            "rec_rank": 1,
-            "opp_rank": 29,
+            "rec_rank": 29,
+            "opp_rank": 1,
             "unit": "",
             "better": "high"
           },
@@ -186599,11 +186599,11 @@
             "key": "tov",
             "en": "Turnovers",
             "zh": "失誤",
-            "rec": 15.3,
-            "opp": 14.8,
+            "rec": 14.8,
+            "opp": 15.3,
             "avg": 13.6,
-            "rec_rank": 27,
-            "opp_rank": 24,
+            "rec_rank": 24,
+            "opp_rank": 27,
             "unit": "",
             "better": "low"
           },
@@ -186611,11 +186611,11 @@
             "key": "paint",
             "en": "Paint points",
             "zh": "禁區得分",
-            "rec": 49.6,
-            "opp": 39.4,
+            "rec": 39.4,
+            "opp": 49.6,
             "avg": 47.4,
-            "rec_rank": 11,
-            "opp_rank": 27,
+            "rec_rank": 27,
+            "opp_rank": 11,
             "unit": "",
             "better": "high"
           },
@@ -186623,11 +186623,11 @@
             "key": "fb",
             "en": "Fast-break points",
             "zh": "快攻得分",
-            "rec": 20.0,
-            "opp": 9.7,
+            "rec": 9.7,
+            "opp": 20.0,
             "avg": 14.2,
-            "rec_rank": 4,
-            "opp_rank": 28,
+            "rec_rank": 28,
+            "opp_rank": 4,
             "unit": "",
             "better": "high"
           },
@@ -186635,11 +186635,11 @@
             "key": "pot",
             "en": "Points off turnovers",
             "zh": "失誤轉換得分",
-            "rec": 17.7,
-            "opp": 15.1,
+            "rec": 15.1,
+            "opp": 17.7,
             "avg": 17.5,
-            "rec_rank": 14,
-            "opp_rank": 25,
+            "rec_rank": 25,
+            "opp_rank": 14,
             "unit": "",
             "better": "high"
           },
@@ -186647,50 +186647,17 @@
             "key": "bench",
             "en": "Bench points",
             "zh": "板凳得分",
-            "rec": 47.9,
-            "opp": 25.6,
+            "rec": 25.6,
+            "opp": 47.9,
             "avg": 35.3,
-            "rec_rank": 3,
-            "opp_rank": 25,
+            "rec_rank": 25,
+            "opp_rank": 3,
             "unit": "",
             "better": "high"
           }
         ],
         "form": {
           "rec": {
-            "games": 30,
-            "wins": 12,
-            "losses": 18,
-            "home": [
-              6,
-              9
-            ],
-            "away": [
-              6,
-              9
-            ],
-            "ppg": 114.3,
-            "papg": 114.2,
-            "margin": 0.1,
-            "rank": {
-              "ppg": 11,
-              "papg": 19,
-              "margin": 16
-            },
-            "streak": "L1",
-            "ats": [
-              16,
-              12,
-              0
-            ],
-            "ou": [
-              12,
-              16,
-              0
-            ],
-            "rest": 2
-          },
-          "opp": {
             "games": 31,
             "wins": 15,
             "losses": 16,
@@ -186722,47 +186689,80 @@
               0
             ],
             "rest": 2
+          },
+          "opp": {
+            "games": 30,
+            "wins": 12,
+            "losses": 18,
+            "home": [
+              6,
+              9
+            ],
+            "away": [
+              6,
+              9
+            ],
+            "ppg": 114.3,
+            "papg": 114.2,
+            "margin": 0.1,
+            "rank": {
+              "ppg": 11,
+              "papg": 19,
+              "margin": 16
+            },
+            "streak": "L1",
+            "ats": [
+              16,
+              12,
+              0
+            ],
+            "ou": [
+              12,
+              16,
+              0
+            ],
+            "rest": 2
           }
         },
         "volatility": {
-          "rec": 16.4,
-          "opp": 18.7
+          "rec": 18.7,
+          "opp": 16.4
         },
         "h2h": [
           {
             "date": "2025-01-04",
-            "won": true,
-            "for": 126,
-            "against": 108
+            "won": false,
+            "for": 108,
+            "against": 126
           },
           {
             "date": "2025-11-13",
-            "won": false,
-            "for": 98,
-            "against": 133
+            "won": true,
+            "for": 133,
+            "against": 98
           },
           {
             "date": "2026-03-12",
-            "won": false,
-            "for": 108,
-            "against": 123
+            "won": true,
+            "for": 123,
+            "against": 108
           }
         ],
         "projection": {
-          "model_margin": -1.0,
-          "raw_margin": -1.0,
-          "market_margin": -1.5,
-          "edge": 0.5,
-          "pred_total": 226.6,
+          "model_margin": 2.8,
+          "raw_margin": 2.8,
+          "market_margin": 1.5,
+          "edge": 1.3,
+          "pred_total": 224.9,
           "total_line": 224.5,
-          "total_edge": 2.1,
+          "total_edge": 0.4,
           "total_is_default": false
         },
         "probability": {
-          "cover": 0.515,
-          "win_model": 0.471,
-          "win_market": 0.456,
-          "total": 0.547,
+          "cover": 0.538,
+          "win_model": 0.581,
+          "win_market": 0.544,
+          "total": 0.51,
           "sigma_spread": 13.6,
           "sigma_total": 17.8,
           "sigma_measured": true
@@ -186788,11 +186788,11 @@
             71
           ],
           "spread_at_conf": [
-            48,
-            69
+            41,
+            61
           ]
         },
-        "generated_at": "2026-12-24T00:30:46",
+        "generated_at": "2026-12-24T01:00:49",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -186807,7 +186807,8 @@
             "IND": [
               "tyrese haliburton",
               "quenton jackson",
-              "ben sheppard"
+              "ben sheppard",
+              "braden smith"
             ]
           }
         }
@@ -186838,8 +186839,8 @@
         "away_team_nba_id": 1610612754
       },
       "recommended_team": {
-        "code": "IND",
-        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+        "code": "PHX",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
       }
     },
     {
@@ -186859,7 +186860,7 @@
       "predicted_total": 226.92,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:30:51.625892",
+      "created_at": "2026-12-24T01:00:55.715110",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-12",
@@ -187183,7 +187184,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-24T00:30:51",
+        "generated_at": "2026-12-24T01:00:55",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -187607,16 +187608,16 @@
         "home_team_id": 25,
         "away_team_id": 6,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 52,
-        "away_score": 50,
+        "home_score": 57,
+        "away_score": 61,
         "period_scores": {
           "home": [
             25,
-            27
+            32
           ],
           "away": [
             40,
-            8
+            21
           ]
         },
         "vegas_spread": 9.5,
@@ -188409,14 +188410,14 @@
         "home_team_id": 28,
         "away_team_id": 30,
         "status": "STATUS_IN_PROGRESS",
-        "home_score": 19,
-        "away_score": 15,
+        "home_score": 21,
+        "away_score": 21,
         "period_scores": {
           "home": [
-            19
+            21
           ],
           "away": [
-            15
+            21
           ]
         },
         "vegas_spread": -8.5,
@@ -188456,7 +188457,7 @@
       "predicted_total": 226.08,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:31:02.132777",
+      "created_at": "2026-12-24T01:01:03.222909",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-02",
@@ -188780,7 +188781,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-24T00:31:02",
+        "generated_at": "2026-12-24T01:01:03",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -188839,7 +188840,7 @@
       "predicted_total": 226.28,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:31:07.452357",
+      "created_at": "2026-12-24T01:01:12.222007",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-11",
@@ -189163,7 +189164,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-24T00:31:07",
+        "generated_at": "2026-12-24T01:01:12",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -189222,7 +189223,7 @@
       "predicted_total": 226.0,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:31:12.755952",
+      "created_at": "2026-12-24T01:01:19.573667",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-05-30",
@@ -189546,7 +189547,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-24T00:31:12",
+        "generated_at": "2026-12-24T01:01:19",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -189605,7 +189606,7 @@
       "predicted_total": 233.92,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:31:17.992729",
+      "created_at": "2026-12-24T01:01:25.409619",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-04-17",
@@ -189929,7 +189930,7 @@
             77
           ]
         },
-        "generated_at": "2026-12-24T00:31:17",
+        "generated_at": "2026-12-24T01:01:25",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -189988,7 +189989,7 @@
       "predicted_total": 214.31,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-24T00:31:23.253971",
+      "created_at": "2026-12-24T01:01:31.289787",
       "analysis_facts": {
         "profile_games": 10,
         "profile_through": "2026-06-13",
@@ -190312,7 +190313,7 @@
             78
           ]
         },
-        "generated_at": "2026-12-24T00:31:23",
+        "generated_at": "2026-12-24T01:01:31",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
