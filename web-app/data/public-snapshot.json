@@ -18307,7 +18307,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 4.5,
-      "vegas_total": 212.5,
+      "vegas_total": 211.5,
       "home_team": {
         "code": "NY",
         "full_name": "New York Knicks",
@@ -18407,7 +18407,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 4.5,
-      "vegas_total": 234.5,
+      "vegas_total": 235.5,
       "home_team": {
         "code": "GS",
         "full_name": "Golden State Warriors",
@@ -19020,6 +19020,231 @@
       },
       "home_team_nba_id": 1610612743,
       "away_team_nba_id": 1610612750
+    },
+    {
+      "id": 504,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T00:00Z",
+      "home_team_id": 1,
+      "away_team_id": 5,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "ATL",
+        "full_name": "Atlanta Hawks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
+      },
+      "away_team": {
+        "code": "CHI",
+        "full_name": "Chicago Bulls",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+      },
+      "home_team_nba_id": 1610612737,
+      "away_team_nba_id": 1610612741
+    },
+    {
+      "id": 505,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T00:00Z",
+      "home_team_id": 4,
+      "away_team_id": 19,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "CHA",
+        "full_name": "Charlotte Hornets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+      },
+      "away_team": {
+        "code": "ORL",
+        "full_name": "Orlando Magic",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+      },
+      "home_team_nba_id": 1610612766,
+      "away_team_nba_id": 1610612753
+    },
+    {
+      "id": 506,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T00:00Z",
+      "home_team_id": 11,
+      "away_team_id": 12,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "IND",
+        "full_name": "Indiana Pacers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+      },
+      "away_team": {
+        "code": "LAC",
+        "full_name": "LA Clippers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+      },
+      "home_team_nba_id": 1610612754,
+      "away_team_nba_id": 1610612746
+    },
+    {
+      "id": 507,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T01:00Z",
+      "home_team_id": 7,
+      "away_team_id": 15,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "DAL",
+        "full_name": "Dallas Mavericks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+      },
+      "away_team": {
+        "code": "MIA",
+        "full_name": "Miami Heat",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+      },
+      "home_team_nba_id": 1610612742,
+      "away_team_nba_id": 1610612748
+    },
+    {
+      "id": 508,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T01:00Z",
+      "home_team_id": 14,
+      "away_team_id": 29,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "MEM",
+        "full_name": "Memphis Grizzlies",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+      },
+      "away_team": {
+        "code": "SA",
+        "full_name": "San Antonio Spurs",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+      },
+      "home_team_nba_id": 1610612763,
+      "away_team_nba_id": 1610612759
+    },
+    {
+      "id": 509,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T01:00Z",
+      "home_team_id": 18,
+      "away_team_id": 16,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "OKC",
+        "full_name": "Oklahoma City Thunder",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+      },
+      "away_team": {
+        "code": "MIL",
+        "full_name": "Milwaukee Bucks",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png"
+      },
+      "home_team_nba_id": 1610612760,
+      "away_team_nba_id": 1610612749
+    },
+    {
+      "id": 510,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T03:00Z",
+      "home_team_id": 22,
+      "away_team_id": 3,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "POR",
+        "full_name": "Portland Trail Blazers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
+      },
+      "away_team": {
+        "code": "BKN",
+        "full_name": "Brooklyn Nets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+      },
+      "home_team_nba_id": 1610612757,
+      "away_team_nba_id": 1610612751
+    },
+    {
+      "id": 511,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T03:00Z",
+      "home_team_id": 23,
+      "away_team_id": 20,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "SAC",
+        "full_name": "Sacramento Kings",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
+      },
+      "away_team": {
+        "code": "PHI",
+        "full_name": "Philadelphia 76ers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
+      },
+      "home_team_nba_id": 1610612758,
+      "away_team_nba_id": 1610612755
+    },
+    {
+      "id": 512,
+      "date": "2026-12-29",
+      "start_time": "2026-12-30T03:30Z",
+      "home_team_id": 13,
+      "away_team_id": 10,
+      "status": "STATUS_SCHEDULED",
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": null,
+      "vegas_spread": null,
+      "vegas_total": null,
+      "home_team": {
+        "code": "LAL",
+        "full_name": "Los Angeles Lakers",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+      },
+      "away_team": {
+        "code": "HOU",
+        "full_name": "Houston Rockets",
+        "logo_url": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
+      },
+      "home_team_nba_id": 1610612747,
+      "away_team_nba_id": 1610612745
     }
   ],
   "picks": [
@@ -112729,7 +112954,7 @@
       "predicted_total": 225.98,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:30:26.979492",
+      "created_at": "2026-12-25T16:00:25.267316",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -112874,7 +113099,7 @@
             75
           ]
         },
-        "generated_at": "2026-12-25T15:30:26",
+        "generated_at": "2026-12-25T16:00:25",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -112935,7 +113160,7 @@
       "predicted_total": 219.33,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:30:33.846622",
+      "created_at": "2026-12-25T16:00:30.841319",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113080,7 +113305,7 @@
             68
           ]
         },
-        "generated_at": "2026-12-25T15:30:33",
+        "generated_at": "2026-12-25T16:00:30",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113144,7 +113369,7 @@
       "predicted_total": 224.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:30:40.562398",
+      "created_at": "2026-12-25T16:00:36.387252",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113289,7 +113514,7 @@
             72
           ]
         },
-        "generated_at": "2026-12-25T15:30:40",
+        "generated_at": "2026-12-25T16:00:36",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113352,15 +113577,15 @@
       "spread_logic_zh": "AI 預測 GS 輸 4.1 分",
       "line_info": "4.5",
       "ou_pick": "OVER",
-      "ou_line": 234.5,
+      "ou_line": 235.5,
       "ou_confidence": 51.0,
-      "analysis_content": "## The Call\nThe number says GS, at home.\nThe market has GS at +4.5 (implied margin -4.5, 37% win probability). Our model projects a -4.1 margin for GS (equivalent line +4.1, 38% to win), a same-convention margin edge of +0.4 points (-4.1 - (-4.5)), in favour of the cover.\nUsing the typical spread of results measured from 439 games this season, a 0.4-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nGS is 16-15 (11-3 home, 5-12 away), scoring 113.7 (12th of 30) and allowing 113.9 (18th of 30) for a -0.2 margin (17th of 30), currently on a L2 run. Last out: W 116-101 at MIL, L 118-128 vs DAL, L 109-114 at LAC.\nDEN is 17-13, scoring 116.1 (5th of 30) and allowing 114.8 (20th of 30) for a +1.3 margin (14th of 30), on a W2 run. Last out: L 106-114 vs LAL, W 126-88 at LAC, W 132-110 at LAL.\nAgainst the number: GS 13-16 against the spread (45%); 14 over / 15 under; DEN 12-16 against the spread (43%); 11 over / 17 under.\nHead to head, GS is 1-2 in the last 3 meetings with an average margin of -12.3 (most recent 2026-03-29: L 93-116).\n## Schedule & Rest\nGS has one day off; DEN has one day off.\nGS has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 234.5\nTempo check: this season the two offences combine for 229.8 points and the two defences concede 228.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 234.7 total points against a line of 234.5, 0.2 points above the number. With totals spreading ±17.9 points around the line, that is a 50% probability of the over; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 71-83 (46%); at 52%+ confidence they are 59-75; totals are 238-209 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.4 points (51% cover probability), inside normal line noise; GS is on a L2 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 GS。\n市場開 GS +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 GS 淨勝 -4.1 分（換算盤口 +4.1、勝率 38%），同口徑淨勝差 +0.4 分（-4.1 − (-4.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.4 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nGS 戰績 16-15（主 11-3、客 5-12），場均得 113.7（30 隊中第 12）、失 113.9（30 隊中第 18），淨勝 -0.2（30 隊中第 17），目前 L2。近況：客場勝 MIL 116-101、主場負 DAL 118-128、客場負 LAC 109-114。\nDEN 戰績 17-13，場均得 116.1（30 隊中第 5）、失 114.8（30 隊中第 20），淨勝 +1.3（30 隊中第 14），目前 W2。近況：主場負 LAL 106-114、客場勝 LAC 126-88、客場勝 LAL 132-110。\n對盤口表現：GS 讓分 13 勝 16 負 (45%)；大分 14 次、小分 15 次；DEN 讓分 12 勝 16 負 (43%)；大分 11 次、小分 17 次。\n近 3 次交手 GS 1 勝 2 負，平均分差 -12.3（最近一次 2026-03-29：負 93-116）。\n## 賽程與休息\nGS 休一天；DEN 休一天。\nGS 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 234.5\n節奏觀察：本季兩隊進攻合計 229.8 分，防守合計失 228.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 234.7，盤口 234.5，高於盤口 0.2 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 52% 以上的場次 59 勝 75 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.4 分（過盤機率 51%），落在盤口正常波動範圍內；GS 正吞 2 連敗，模型看不到更衣室氣氛。",
+      "analysis_content": "## The Call\nThe number says GS, at home.\nThe market has GS at +4.5 (implied margin -4.5, 37% win probability). Our model projects a -4.1 margin for GS (equivalent line +4.1, 38% to win), a same-convention margin edge of +0.4 points (-4.1 - (-4.5)), in favour of the cover.\nUsing the typical spread of results measured from 439 games this season, a 0.4-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nGS is 16-15 (11-3 home, 5-12 away), scoring 113.7 (12th of 30) and allowing 113.9 (18th of 30) for a -0.2 margin (17th of 30), currently on a L2 run. Last out: W 116-101 at MIL, L 118-128 vs DAL, L 109-114 at LAC.\nDEN is 17-13, scoring 116.1 (5th of 30) and allowing 114.8 (20th of 30) for a +1.3 margin (14th of 30), on a W2 run. Last out: L 106-114 vs LAL, W 126-88 at LAC, W 132-110 at LAL.\nAgainst the number: GS 13-16 against the spread (45%); 14 over / 15 under; DEN 12-16 against the spread (43%); 11 over / 17 under.\nHead to head, GS is 1-2 in the last 3 meetings with an average margin of -12.3 (most recent 2026-03-29: L 93-116).\n## Schedule & Rest\nGS has one day off; DEN has one day off.\nGS has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 235.5\nTempo check: this season the two offences combine for 229.8 points and the two defences concede 228.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 235.7 total points against a line of 235.5, 0.2 points above the number. With totals spreading ±17.9 points around the line, that is a 50% probability of the over; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 71-83 (46%); at 52%+ confidence they are 59-75; totals are 238-209 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.4 points (51% cover probability), inside normal line noise; GS is on a L2 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 GS。\n市場開 GS +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 GS 淨勝 -4.1 分（換算盤口 +4.1、勝率 38%），同口徑淨勝差 +0.4 分（-4.1 − (-4.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.4 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nGS 戰績 16-15（主 11-3、客 5-12），場均得 113.7（30 隊中第 12）、失 113.9（30 隊中第 18），淨勝 -0.2（30 隊中第 17），目前 L2。近況：客場勝 MIL 116-101、主場負 DAL 118-128、客場負 LAC 109-114。\nDEN 戰績 17-13，場均得 116.1（30 隊中第 5）、失 114.8（30 隊中第 20），淨勝 +1.3（30 隊中第 14），目前 W2。近況：主場負 LAL 106-114、客場勝 LAC 126-88、客場勝 LAL 132-110。\n對盤口表現：GS 讓分 13 勝 16 負 (45%)；大分 14 次、小分 15 次；DEN 讓分 12 勝 16 負 (43%)；大分 11 次、小分 17 次。\n近 3 次交手 GS 1 勝 2 負，平均分差 -12.3（最近一次 2026-03-29：負 93-116）。\n## 賽程與休息\nGS 休一天；DEN 休一天。\nGS 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 235.5\n節奏觀察：本季兩隊進攻合計 229.8 分，防守合計失 228.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 235.7，盤口 235.5，高於盤口 0.2 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 52% 以上的場次 59 勝 75 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.4 分（過盤機率 51%），落在盤口正常波動範圍內；GS 正吞 2 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": -4.12,
-      "predicted_total": 234.67,
+      "predicted_total": 235.68,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:30:47.309100",
+      "created_at": "2026-12-25T16:00:41.866850",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113466,8 +113691,8 @@
           "edge": 0.4,
           "market_line": 4.5,
           "model_line": 4.1,
-          "pred_total": 234.7,
-          "total_line": 234.5,
+          "pred_total": 235.7,
+          "total_line": 235.5,
           "total_edge": 0.2,
           "total_is_default": false
         },
@@ -113505,7 +113730,7 @@
             75
           ]
         },
-        "generated_at": "2026-12-25T15:30:47",
+        "generated_at": "2026-12-25T16:00:41",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113537,7 +113762,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 4.5,
-        "vegas_total": 234.5,
+        "vegas_total": 235.5,
         "home_team": {
           "code": "GS",
           "full_name": "Golden State Warriors",
@@ -113565,15 +113790,15 @@
       "spread_logic_zh": "AI 預測 NY 輸 4.2 分",
       "line_info": "4.5",
       "ou_pick": "OVER",
-      "ou_line": 212.5,
+      "ou_line": 211.5,
       "ou_confidence": 51.0,
-      "analysis_content": "## The Call\nNY at home is the side.\nThe market has NY at +4.5 (implied margin -4.5, 37% win probability). Our model projects a -4.2 margin for NY (equivalent line +4.2, 38% to win), a same-convention margin edge of +0.3 points (-4.2 - (-4.5)), in favour of the cover.\nUsing the typical spread of results measured from 439 games this season, a 0.3-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nNY is 16-15 (8-7 home, 8-8 away), scoring 109.6 (25th of 30) and allowing 107.7 (3rd of 30) for a +1.9 margin (10th of 30), currently on a L3 run. Last out: L 105-108 at WSH, L 100-107 at CLE, L 114-127 vs UTAH.\nSA is 28-7, scoring 115.2 (9th of 30) and allowing 105.0 (2nd of 30) for a +10.2 margin (1st of 30), on a W3 run. Last out: W 109-96 at NO, W 118-103 vs MIL, W 94-90 at BKN.\nAgainst the number: NY 12-17 against the spread (41%); 13 over / 16 under; SA 14-18 against the spread (44%); 12 over / 20 under.\nHead to head, NY is 2-1 in the last 3 meetings with an average margin of +0.3 (most recent 2026-06-13: W 94-90).\n## Schedule & Rest\nNY has one day off; SA has one day off.\nNY has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 212.5\nTempo check: this season the two offences combine for 224.8 points and the two defences concede 212.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 212.6 total points against a line of 212.5, 0.1 points above the number. With totals spreading ±17.9 points around the line, that is a 50% probability of the over; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 71-83 (46%); at 51%+ confidence they are 66-81; totals are 238-209 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.3 points (51% cover probability), inside normal line noise; NY is on a L3 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 NY 淨勝 -4.2 分（換算盤口 +4.2、勝率 38%），同口徑淨勝差 +0.3 分（-4.2 − (-4.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.3 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 212.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 212.6，盤口 212.5，高於盤口 0.1 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 51% 以上的場次 66 勝 81 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.3 分（過盤機率 51%），落在盤口正常波動範圍內；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
+      "analysis_content": "## The Call\nNY at home is the side.\nThe market has NY at +4.5 (implied margin -4.5, 37% win probability). Our model projects a -4.2 margin for NY (equivalent line +4.2, 38% to win), a same-convention margin edge of +0.3 points (-4.2 - (-4.5)), in favour of the cover.\nUsing the typical spread of results measured from 439 games this season, a 0.3-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nNY is 16-15 (8-7 home, 8-8 away), scoring 109.6 (25th of 30) and allowing 107.7 (3rd of 30) for a +1.9 margin (10th of 30), currently on a L3 run. Last out: L 105-108 at WSH, L 100-107 at CLE, L 114-127 vs UTAH.\nSA is 28-7, scoring 115.2 (9th of 30) and allowing 105.0 (2nd of 30) for a +10.2 margin (1st of 30), on a W3 run. Last out: W 109-96 at NO, W 118-103 vs MIL, W 94-90 at BKN.\nAgainst the number: NY 12-17 against the spread (41%); 13 over / 16 under; SA 14-18 against the spread (44%); 12 over / 20 under.\nHead to head, NY is 2-1 in the last 3 meetings with an average margin of +0.3 (most recent 2026-06-13: W 94-90).\n## Schedule & Rest\nNY has one day off; SA has one day off.\nNY has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 211.5\nTempo check: this season the two offences combine for 224.8 points and the two defences concede 212.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 211.6 total points against a line of 211.5, 0.1 points above the number. With totals spreading ±17.9 points around the line, that is a 50% probability of the over; published confidence is 51%.\n## Model Track Record\nThis season, published spread picks are 71-83 (46%); at 51%+ confidence they are 66-81; totals are 238-209 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.3 points (51% cover probability), inside normal line noise; NY is on a L3 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 NY 淨勝 -4.2 分（換算盤口 +4.2、勝率 38%），同口徑淨勝差 +0.3 分（-4.2 − (-4.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.3 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 211.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 211.6，盤口 211.5，高於盤口 0.1 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 51% 以上的場次 66 勝 81 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.3 分（過盤機率 51%），落在盤口正常波動範圍內；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": -4.23,
-      "predicted_total": 212.63,
+      "predicted_total": 211.63,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:30:54.172581",
+      "created_at": "2026-12-25T16:00:47.380629",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113679,8 +113904,8 @@
           "edge": 0.3,
           "market_line": 4.5,
           "model_line": 4.2,
-          "pred_total": 212.6,
-          "total_line": 212.5,
+          "pred_total": 211.6,
+          "total_line": 211.5,
           "total_edge": 0.1,
           "total_is_default": false
         },
@@ -113718,7 +113943,7 @@
             81
           ]
         },
-        "generated_at": "2026-12-25T15:30:54",
+        "generated_at": "2026-12-25T16:00:47",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113749,7 +113974,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 4.5,
-        "vegas_total": 212.5,
+        "vegas_total": 211.5,
         "home_team": {
           "code": "NY",
           "full_name": "New York Knicks",
@@ -113785,7 +114010,7 @@
       "predicted_total": 221.29,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:07.078957",
+      "created_at": "2026-12-25T16:00:59.387044",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113930,7 +114155,7 @@
             63
           ]
         },
-        "generated_at": "2026-12-25T15:31:07",
+        "generated_at": "2026-12-25T16:00:59",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -113986,7 +114211,7 @@
       "predicted_total": 231.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:13.778988",
+      "created_at": "2026-12-25T16:01:04.847191",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114131,7 +114356,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-25T15:31:13",
+        "generated_at": "2026-12-25T16:01:04",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114187,7 +114412,7 @@
       "predicted_total": 232.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:20.438686",
+      "created_at": "2026-12-25T16:01:10.343554",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114332,7 +114557,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-25T15:31:20",
+        "generated_at": "2026-12-25T16:01:10",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114388,7 +114613,7 @@
       "predicted_total": 229.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:27.486751",
+      "created_at": "2026-12-25T16:01:15.859865",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114533,7 +114758,7 @@
             41
           ]
         },
-        "generated_at": "2026-12-25T15:31:27",
+        "generated_at": "2026-12-25T16:01:15",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114589,7 +114814,7 @@
       "predicted_total": 233.78,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:34.235510",
+      "created_at": "2026-12-25T16:01:21.424521",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114734,7 +114959,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-25T15:31:34",
+        "generated_at": "2026-12-25T16:01:21",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114790,7 +115015,7 @@
       "predicted_total": 217.54,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:40.948137",
+      "created_at": "2026-12-25T16:01:26.914573",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114935,7 +115160,7 @@
             68
           ]
         },
-        "generated_at": "2026-12-25T15:31:40",
+        "generated_at": "2026-12-25T16:01:26",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114991,7 +115216,7 @@
       "predicted_total": 229.38,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:47.703987",
+      "created_at": "2026-12-25T16:01:32.411278",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115136,7 +115361,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-25T15:31:47",
+        "generated_at": "2026-12-25T16:01:32",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -115192,7 +115417,7 @@
       "predicted_total": 243.75,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T15:31:53.430503",
+      "created_at": "2026-12-25T16:01:37.998658",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115337,7 +115562,7 @@
             61
           ]
         },
-        "generated_at": "2026-12-25T15:31:53",
+        "generated_at": "2026-12-25T16:01:37",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
