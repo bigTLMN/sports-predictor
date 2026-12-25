@@ -18302,21 +18302,21 @@
       "start_time": "2026-12-25T17:00Z",
       "home_team_id": 28,
       "away_team_id": 29,
-      "status": "STATUS_IN_PROGRESS",
-      "home_score": 86,
-      "away_score": 91,
+      "status": "STATUS_FINISHED",
+      "home_score": 91,
+      "away_score": 93,
       "period_scores": {
         "home": [
           18,
           24,
           19,
-          25
+          30
         ],
         "away": [
           21,
           33,
           14,
-          23
+          25
         ]
       },
       "vegas_spread": 4.5,
@@ -18340,10 +18340,17 @@
       "start_time": "2026-12-25T19:30Z",
       "home_team_id": 2,
       "away_team_id": 15,
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_IN_PROGRESS",
       "home_score": 0,
       "away_score": 0,
-      "period_scores": null,
+      "period_scores": {
+        "home": [
+          0
+        ],
+        "away": [
+          0
+        ]
+      },
       "vegas_spread": -6.5,
       "vegas_total": 226.5,
       "home_team": {
@@ -113132,10 +113139,17 @@
         "start_time": "2026-12-25T19:30Z",
         "home_team_id": 2,
         "away_team_id": 15,
-        "status": "STATUS_SCHEDULED",
+        "status": "STATUS_IN_PROGRESS",
         "home_score": 0,
         "away_score": 0,
-        "period_scores": null,
+        "period_scores": {
+          "home": [
+            0
+          ],
+          "away": [
+            0
+          ]
+        },
         "vegas_spread": -6.5,
         "vegas_total": 226.5,
         "home_team": {
@@ -113810,8 +113824,8 @@
       "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 NY 淨勝 -4.2 分（換算盤口 +4.2、勝率 38%），同口徑淨勝差 +0.3 分（-4.2 − (-4.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.3 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 211.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 211.6，盤口 211.5，高於盤口 0.1 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 50%；公布信心 51%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 51% 以上的場次 66 勝 81 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.3 分（過盤機率 51%），落在盤口正常波動範圍內；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": -4.23,
       "predicted_total": 211.63,
-      "spread_outcome": null,
-      "total_outcome": null,
+      "spread_outcome": "WIN",
+      "total_outcome": "LOSS",
       "created_at": "2026-12-25T16:30:46.691455",
       "analysis_facts": {
         "profile_games": 0,
@@ -113983,21 +113997,21 @@
         "start_time": "2026-12-25T17:00Z",
         "home_team_id": 28,
         "away_team_id": 29,
-        "status": "STATUS_IN_PROGRESS",
-        "home_score": 86,
-        "away_score": 91,
+        "status": "STATUS_FINISHED",
+        "home_score": 91,
+        "away_score": 93,
         "period_scores": {
           "home": [
             18,
             24,
             19,
-            25
+            30
           ],
           "away": [
             21,
             33,
             14,
-            23
+            25
           ]
         },
         "vegas_spread": 4.5,
