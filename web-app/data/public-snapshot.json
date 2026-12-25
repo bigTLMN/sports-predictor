@@ -18307,7 +18307,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 5.5,
-      "vegas_total": 213.5,
+      "vegas_total": 212.5,
       "home_team": {
         "code": "NY",
         "full_name": "New York Knicks",
@@ -112729,7 +112729,7 @@
       "predicted_total": 225.98,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:23.339747",
+      "created_at": "2026-12-25T05:30:22.821744",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -112874,7 +112874,7 @@
             75
           ]
         },
-        "generated_at": "2026-12-25T05:00:23",
+        "generated_at": "2026-12-25T05:30:22",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -112935,7 +112935,7 @@
       "predicted_total": 219.33,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:28.887084",
+      "created_at": "2026-12-25T05:30:28.294257",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113080,7 +113080,7 @@
             68
           ]
         },
-        "generated_at": "2026-12-25T05:00:28",
+        "generated_at": "2026-12-25T05:30:28",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113144,7 +113144,7 @@
       "predicted_total": 224.18,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:34.426035",
+      "created_at": "2026-12-25T05:30:33.760184",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113289,7 +113289,7 @@
             72
           ]
         },
-        "generated_at": "2026-12-25T05:00:34",
+        "generated_at": "2026-12-25T05:30:33",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113360,7 +113360,7 @@
       "predicted_total": 233.67,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:39.936008",
+      "created_at": "2026-12-25T05:30:39.211012",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113505,7 +113505,7 @@
             75
           ]
         },
-        "generated_at": "2026-12-25T05:00:39",
+        "generated_at": "2026-12-25T05:30:39",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113565,15 +113565,15 @@
       "spread_logic_zh": "AI 預測 NY 輸 5.1 分",
       "line_info": "5.5",
       "ou_pick": "OVER",
-      "ou_line": 213.5,
+      "ou_line": 212.5,
       "ou_confidence": 52.0,
-      "analysis_content": "## The Call\nNY at home is the side.\nThe market has NY at +5.5 (implied margin -5.5, 35% win probability). Our model projects a -5.1 margin for NY (equivalent line +5.1, 36% to win), a same-convention margin edge of +0.4 points (-5.1 - (-5.5)), in favour of the cover.\nUsing the typical spread of results measured from 439 games this season, a 0.4-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nNY is 16-15 (8-7 home, 8-8 away), scoring 109.6 (25th of 30) and allowing 107.7 (3rd of 30) for a +1.9 margin (10th of 30), currently on a L3 run. Last out: L 105-108 at WSH, L 100-107 at CLE, L 114-127 vs UTAH.\nSA is 28-7, scoring 115.2 (9th of 30) and allowing 105.0 (2nd of 30) for a +10.2 margin (1st of 30), on a W3 run. Last out: W 109-96 at NO, W 118-103 vs MIL, W 94-90 at BKN.\nAgainst the number: NY 12-17 against the spread (41%); 13 over / 16 under; SA 14-18 against the spread (44%); 12 over / 20 under.\nHead to head, NY is 2-1 in the last 3 meetings with an average margin of +0.3 (most recent 2026-06-13: W 94-90).\n## Schedule & Rest\nNY has one day off; SA has one day off.\nNY has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 213.5\nTempo check: this season the two offences combine for 224.8 points and the two defences concede 212.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 213.8 total points against a line of 213.5, 0.3 points above the number. With totals spreading ±17.9 points around the line, that is a 51% probability of the over; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 71-83 (46%); at 52%+ confidence they are 59-75; totals are 238-209 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.4 points (51% cover probability), inside normal line noise; NY is on a L3 skid and the model does not read locker rooms.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +5.5（市場隱含淨勝 -5.5 分、勝率 35%）；模型預測 NY 淨勝 -5.1 分（換算盤口 +5.1、勝率 36%），同口徑淨勝差 +0.4 分（-5.1 − (-5.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.4 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 213.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 213.8，盤口 213.5，高於盤口 0.3 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 52% 以上的場次 59 勝 75 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.4 分（過盤機率 51%），落在盤口正常波動範圍內；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
+      "analysis_content": "## The Call\nNY at home is the side.\nThe market has NY at +5.5 (implied margin -5.5, 35% win probability). Our model projects a -5.1 margin for NY (equivalent line +5.1, 36% to win), a same-convention margin edge of +0.4 points (-5.1 - (-5.5)), in favour of the cover.\nUsing the typical spread of results measured from 439 games this season, a 0.4-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nNY is 16-15 (8-7 home, 8-8 away), scoring 109.6 (25th of 30) and allowing 107.7 (3rd of 30) for a +1.9 margin (10th of 30), currently on a L3 run. Last out: L 105-108 at WSH, L 100-107 at CLE, L 114-127 vs UTAH.\nSA is 28-7, scoring 115.2 (9th of 30) and allowing 105.0 (2nd of 30) for a +10.2 margin (1st of 30), on a W3 run. Last out: W 109-96 at NO, W 118-103 vs MIL, W 94-90 at BKN.\nAgainst the number: NY 12-17 against the spread (41%); 13 over / 16 under; SA 14-18 against the spread (44%); 12 over / 20 under.\nHead to head, NY is 2-1 in the last 3 meetings with an average margin of +0.3 (most recent 2026-06-13: W 94-90).\n## Schedule & Rest\nNY has one day off; SA has one day off.\nNY has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 212.5\nTempo check: this season the two offences combine for 224.8 points and the two defences concede 212.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 212.8 total points against a line of 212.5, 0.3 points above the number. With totals spreading ±17.9 points around the line, that is a 51% probability of the over; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 71-83 (46%); at 52%+ confidence they are 59-75; totals are 238-209 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.4 points (51% cover probability), inside normal line noise; NY is on a L3 skid and the model does not read locker rooms.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 NY。\n市場開 NY +5.5（市場隱含淨勝 -5.5 分、勝率 35%）；模型預測 NY 淨勝 -5.1 分（換算盤口 +5.1、勝率 36%），同口徑淨勝差 +0.4 分（-5.1 − (-5.5)），有利於過盤。\n依本季 439 場實際結果量得的典型分差換算，0.4 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nNY 戰績 16-15（主 8-7、客 8-8），場均得 109.6（30 隊中第 25）、失 107.7（30 隊中第 3），淨勝 +1.9（30 隊中第 10），目前 L3。近況：客場負 WSH 105-108、客場負 CLE 100-107、主場負 UTAH 114-127。\nSA 戰績 28-7，場均得 115.2（30 隊中第 9）、失 105.0（30 隊中第 2），淨勝 +10.2（30 隊中第 1），目前 W3。近況：客場勝 NO 109-96、主場勝 MIL 118-103、客場勝 BKN 94-90。\n對盤口表現：NY 讓分 12 勝 17 負 (41%)；大分 13 次、小分 16 次；SA 讓分 14 勝 18 負 (44%)；大分 12 次、小分 20 次。\n近 3 次交手 NY 2 勝 1 負，平均分差 +0.3（最近一次 2026-06-13：勝 94-90）。\n## 賽程與休息\nNY 休一天；SA 休一天。\nNY 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 212.5\n節奏觀察：本季兩隊進攻合計 224.8 分，防守合計失 212.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 212.8，盤口 212.5，高於盤口 0.3 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 71 勝 83 負（46%）；信心 52% 以上的場次 59 勝 75 負；大小分 238 勝 209 負（53%）。\n## 風險\n坦白說：優勢只有 0.4 分（過盤機率 51%），落在盤口正常波動範圍內；NY 正吞 3 連敗，模型看不到更衣室氣氛。",
       "predicted_margin": -5.05,
-      "predicted_total": 213.79,
+      "predicted_total": 212.79,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:45.488750",
+      "created_at": "2026-12-25T05:30:44.697867",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113679,8 +113679,8 @@
           "edge": 0.4,
           "market_line": 5.5,
           "model_line": 5.1,
-          "pred_total": 213.8,
-          "total_line": 213.5,
+          "pred_total": 212.8,
+          "total_line": 212.5,
           "total_edge": 0.3,
           "total_is_default": false
         },
@@ -113718,7 +113718,7 @@
             75
           ]
         },
-        "generated_at": "2026-12-25T05:00:45",
+        "generated_at": "2026-12-25T05:30:44",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -113749,7 +113749,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 5.5,
-        "vegas_total": 213.5,
+        "vegas_total": 212.5,
         "home_team": {
           "code": "NY",
           "full_name": "New York Knicks",
@@ -113785,7 +113785,7 @@
       "predicted_total": 221.29,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:51.081202",
+      "created_at": "2026-12-25T05:30:50.664270",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -113930,7 +113930,7 @@
             63
           ]
         },
-        "generated_at": "2026-12-25T05:00:51",
+        "generated_at": "2026-12-25T05:30:50",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -113986,7 +113986,7 @@
       "predicted_total": 231.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:00:56.632131",
+      "created_at": "2026-12-25T05:30:56.077557",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114131,7 +114131,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-25T05:00:56",
+        "generated_at": "2026-12-25T05:30:56",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114187,7 +114187,7 @@
       "predicted_total": 232.02,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:01:02.184022",
+      "created_at": "2026-12-25T05:31:01.525374",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114332,7 +114332,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-25T05:01:02",
+        "generated_at": "2026-12-25T05:31:01",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114388,7 +114388,7 @@
       "predicted_total": 229.97,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:01:07.702055",
+      "created_at": "2026-12-25T05:31:07.004238",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114533,7 +114533,7 @@
             41
           ]
         },
-        "generated_at": "2026-12-25T05:01:07",
+        "generated_at": "2026-12-25T05:31:07",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114589,7 +114589,7 @@
       "predicted_total": 233.78,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:01:14.702307",
+      "created_at": "2026-12-25T05:31:12.515099",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114734,7 +114734,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-25T05:01:14",
+        "generated_at": "2026-12-25T05:31:12",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114790,7 +114790,7 @@
       "predicted_total": 217.54,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:01:23.681062",
+      "created_at": "2026-12-25T05:31:17.969553",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114935,7 +114935,7 @@
             68
           ]
         },
-        "generated_at": "2026-12-25T05:01:23",
+        "generated_at": "2026-12-25T05:31:17",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -114991,7 +114991,7 @@
       "predicted_total": 229.38,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:01:29.488006",
+      "created_at": "2026-12-25T05:31:23.458181",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115136,7 +115136,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-25T05:01:29",
+        "generated_at": "2026-12-25T05:31:23",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -115192,7 +115192,7 @@
       "predicted_total": 243.75,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-25T05:01:35.100644",
+      "created_at": "2026-12-25T05:31:28.988267",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115337,7 +115337,7 @@
             61
           ]
         },
-        "generated_at": "2026-12-25T05:01:35",
+        "generated_at": "2026-12-25T05:31:28",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
