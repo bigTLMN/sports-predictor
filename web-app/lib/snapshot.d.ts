@@ -25,10 +25,12 @@ declare module "@/lib/snapshot.mjs" {
   };
 
   export function loadSnapshot(): Promise<Snapshot>;
+  export function resetSnapshotCache(): void;
   export function matchesOnDate(snapshot: Snapshot, yyyyMmDd: string): SnapshotMatch[];
   export function matchesOnTaipeiDate(snapshot: Snapshot, yyyyMmDd: string): SnapshotMatch[];
   export function latestDate(snapshot: Snapshot, today: string): string | null;
   export function latestTaipeiDate(snapshot: Snapshot, today: string): string | null;
   export function pickForMatch(snapshot: Snapshot, matchId: string | number): SnapshotPick | null;
+  export function matchById(snapshot: Snapshot, id: string | number): SnapshotMatch | null;
   export function historyPicks(snapshot: Snapshot): SnapshotPick[];
 }

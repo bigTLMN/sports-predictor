@@ -1,14 +1,19 @@
 'use client';
 
+import { useEffect } from 'react';
 import Link from 'next/link';
 import AppearanceSwitch from '@/app/components/AppearanceSwitch';
 import MemberSlot from '@/app/components/MemberSlot';
 import Footer from '@/app/components/Footer';
 import RetentionCta from '@/app/components/RetentionCta';
 import { useI18n } from '@/lib/i18n';
+import { trackEvent } from '@/lib/analytics';
 
 export default function MethodologyView() {
   const { t } = useI18n();
+  useEffect(() => {
+    trackEvent({ event: 'methodology_view' });
+  }, []);
 
   return (
     <div className="min-h-screen overflow-x-hidden bg-slate-100 text-slate-900 dark:bg-gradient-to-b dark:from-[#1F2937] dark:to-[#030712] dark:text-white font-sans flex flex-col tracking-tight font-medium">

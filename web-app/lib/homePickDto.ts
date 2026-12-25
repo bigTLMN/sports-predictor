@@ -5,6 +5,7 @@ export type HomeTeamDto = {
 };
 
 export type HomeMatchDto = {
+  date?: string;
   status?: string;
   start_time?: string | null;
   home_score?: unknown;
@@ -86,6 +87,7 @@ function slimAnalysisFacts(
 function slimMatch(raw: unknown): HomeMatchDto {
   const match = asRecord(raw) ?? {};
   return {
+    date: typeof match.date === "string" ? match.date : undefined,
     status: typeof match.status === "string" ? match.status : undefined,
     start_time:
       typeof match.start_time === "string" || match.start_time === null

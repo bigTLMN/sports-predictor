@@ -5,6 +5,7 @@ import { format, addDays, subDays, isValid, parseISO } from 'date-fns';
 import { useTransition, useRef } from 'react';
 import { useI18n } from '@/lib/i18n';
 import { formatNavDate, formatNavWeekday } from '@/lib/displayTime';
+import { trackEvent } from '@/lib/analytics';
 
 export default function DateNavigator({ currentDate: currentDateProp }: { currentDate?: string }) {
   const router = useRouter();
@@ -23,6 +24,7 @@ export default function DateNavigator({ currentDate: currentDateProp }: { curren
     const newDate = direction === 'prev' ? subDays(currentDate, 1) : addDays(currentDate, 1);
     const dateStr = format(newDate, 'yyyy-MM-dd');
 
+    trackEvent({ event: 'date_navigate', target: direction });
     startTransition(() => {
       router.push(`/?date=${dateStr}`);
     });
@@ -31,6 +33,7 @@ export default function DateNavigator({ currentDate: currentDateProp }: { curren
   const handleDateSelect = (e: React.ChangeEvent<HTMLInputElement>) => {
     const dateStr = e.target.value;
     if (dateStr) {
+      trackEvent({ event: 'date_navigate', target: dateStr });
       startTransition(() => {
         router.push(`/?date=${dateStr}`);
       });

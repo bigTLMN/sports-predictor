@@ -19,6 +19,21 @@ import { jsonLdString, SITE_NAME, SITE_URL } from '@/lib/seo';
 import { calculatePerformance } from '@/lib/performance';
 import { toHomeMatchPickDto } from '@/lib/homePickDto';
 
+const homePerformanceBySnapshot = new WeakMap<
+  object,
+  ReturnType<typeof calculatePerformance>
+>();
+
+function getHomePerformance(snapshot: object) {
+  const cached = homePerformanceBySnapshot.get(snapshot);
+  if (cached) return cached;
+  const performance = calculatePerformance(
+    historyPicks(snapshot as Parameters<typeof historyPicks>[0])
+  );
+  homePerformanceBySnapshot.set(snapshot, performance);
+  return performance;
+}
+
 // 強制動態渲染，確保每次進來都會重新跑邏輯
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -65,7 +80,7 @@ export default async function Home({
     return toHomeMatchPickDto({ ...prediction, matches: match, match_id: match.id });
   });
 
-  const performance = calculatePerformance(historyPicks(snapshot));
+  const performance = getHomePerformance(snapshot);
   const performanceSummary = {
     spreadWins: performance.spread.wins,
     spreadLosses: performance.spread.losses,

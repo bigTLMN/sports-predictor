@@ -22,6 +22,8 @@ export function matchPageUrl(id: string | number): string {
 type TeamLike = {
   code?: string | null;
   full_name?: string | null;
+  logo_url?: string | null;
+  short_name?: string | null;
 } | null;
 
 export type MatchLike = {
@@ -29,24 +31,88 @@ export type MatchLike = {
   date?: string | null;
   start_time?: string | null;
   status?: string | null;
+  home_score?: unknown;
+  away_score?: unknown;
+  home_team_id?: unknown;
+  away_team_id?: unknown;
   vegas_spread?: unknown;
   vegas_total?: unknown;
   home_team?: TeamLike;
   away_team?: TeamLike;
 } | null;
 
+function isMissingMatchField(value: unknown): boolean {
+  if (value == null) return true;
+  if (typeof value === "string" && value.trim() === "") return true;
+  return false;
+}
+
+function isMissingTeamField(value: unknown): boolean {
+  if (value == null) return true;
+  if (typeof value === "string" && value.trim() === "") return true;
+  return false;
+}
+
+function trimmedLowerTeamCode(raw: unknown): string | null {
+  if (raw == null) return null;
+  const trimmed = String(raw).trim().toLowerCase();
+  return trimmed === "" ? null : trimmed;
+}
+
+function mergeTeamDefaults(
+  nestedTeam: TeamLike | undefined,
+  snapshotTeam: TeamLike | undefined
+): TeamLike {
+  if (!nestedTeam || typeof nestedTeam !== "object") {
+    return snapshotTeam && typeof snapshotTeam === "object" ? snapshotTeam : nestedTeam ?? null;
+  }
+  if (!snapshotTeam || typeof snapshotTeam !== "object") {
+    return nestedTeam;
+  }
+  const nestedCode = trimmedLowerTeamCode(nestedTeam.code);
+  const snapshotCode = trimmedLowerTeamCode(snapshotTeam.code);
+  if (nestedCode && snapshotCode && nestedCode !== snapshotCode) {
+    return nestedTeam;
+  }
+  const merged: Record<string, unknown> = { ...(snapshotTeam as Record<string, unknown>) };
+  for (const [key, value] of Object.entries(nestedTeam as Record<string, unknown>)) {
+    if (!isMissingTeamField(value)) {
+      merged[key] = value;
+    }
+  }
+  return merged as NonNullable<TeamLike>;
+}
+
+function mergeSnapshotMatchDefaults(
+  nested: NonNullable<MatchLike>,
+  snapshotMatch: NonNullable<MatchLike>
+): NonNullable<MatchLike> {
+  const merged: Record<string, unknown> = { ...(snapshotMatch as Record<string, unknown>) };
+  for (const [key, value] of Object.entries(nested as Record<string, unknown>)) {
+    if (!isMissingMatchField(value)) {
+      merged[key] = value;
+    }
+  }
+  merged.home_team = mergeTeamDefaults(nested.home_team, snapshotMatch.home_team);
+  merged.away_team = mergeTeamDefaults(nested.away_team, snapshotMatch.away_team);
+  return merged as NonNullable<MatchLike>;
+}
+
 export function resolveMatchForPick(
   pick: { match_id?: unknown; matches?: MatchLike } | null | undefined,
   snapshot?: { matches?: Array<{ id?: unknown } & NonNullable<MatchLike>> } | null
 ): NonNullable<MatchLike> {
   const nested = pick?.matches;
-  if (nested && (nested.home_team || nested.away_team || nested.date || nested.start_time)) {
-    return nested;
-  }
   const matchId = pick?.match_id;
   const found = snapshot?.matches?.find(
     (m) => m.id === matchId || String(m.id) === String(matchId)
   );
+  if (nested && found) {
+    return mergeSnapshotMatchDefaults(nested, found);
+  }
+  if (nested && (nested.home_team || nested.away_team || nested.date || nested.start_time)) {
+    return nested;
+  }
   return found ?? nested ?? {};
 }
 

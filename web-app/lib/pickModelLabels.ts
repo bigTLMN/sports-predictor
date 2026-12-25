@@ -72,12 +72,12 @@ function sameTeamId(left: unknown, right: unknown): boolean {
 /** True if the pick is the home side, false if away, null if the side is unknown. */
 export function recommendedIsHome(
   pick: {
-    recommended_team?: { code?: string } | null;
+    recommended_team?: { code?: string | null } | null;
     recommended_team_id?: unknown;
   },
   match: {
-    home_team?: { code?: string } | null;
-    away_team?: { code?: string } | null;
+    home_team?: { code?: string | null } | null;
+    away_team?: { code?: string | null } | null;
     home_team_id?: unknown;
     away_team_id?: unknown;
   } | null | undefined

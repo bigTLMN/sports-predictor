@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect } from 'react';
 import Link from 'next/link';
 import AppearanceSwitch from '@/app/components/AppearanceSwitch';
 import MemberSlot from '@/app/components/MemberSlot';
@@ -11,6 +12,7 @@ import {
   buildPerformanceFaq,
   performanceFaqInputFromResult,
 } from '@/lib/performanceFaq';
+import { trackEvent } from '@/lib/analytics';
 
 function formatWinRate(rate: number | null): string {
   if (rate == null || !Number.isFinite(rate)) return '—';
@@ -73,6 +75,9 @@ export default function PerformanceView({
   performance: PerformanceResult;
 }) {
   const { t, locale } = useI18n();
+  useEffect(() => {
+    trackEvent({ event: 'performance_view' });
+  }, []);
   const hasSettled = performance.spread.settled > 0 || performance.total.settled > 0;
   const monthJoiner = locale === 'zh-TW' ? '、' : ', ';
   const monthList = performance.byMonth.map((row) => row.month).join(monthJoiner);

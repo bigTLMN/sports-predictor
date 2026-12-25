@@ -15,6 +15,12 @@ import {
   teamFullName,
 } from '@/lib/seo';
 import { polishPickAnalysisFields } from '@/lib/pickLocalized';
+import {
+  buildMatchSlug,
+  hydrateMatchTeams,
+  isConsistentMatchForSitemap,
+  parseMatchIdFromParam,
+} from '@/lib/matchSlug';
 
 export const revalidate = 0;
 
@@ -30,26 +36,33 @@ const NOT_FOUND_METADATA: Metadata = {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   try {
     const { id } = await params;
+    const matchId = parseMatchIdFromParam(id);
+    if (matchId == null) {
+      return NOT_FOUND_METADATA;
+    }
+
     const snapshot = await loadSnapshot();
-    const pick = pickForMatch(snapshot, id);
+    const pick = pickForMatch(snapshot, matchId);
 
     if (!pick) {
       return NOT_FOUND_METADATA;
     }
 
-    const match = resolveMatchForPick(pick, snapshot);
+    const match = hydrateMatchTeams(resolveMatchForPick(pick, snapshot), snapshot);
     const awayName = teamFullName(match.away_team, "客隊");
     const homeName = teamFullName(match.home_team, "主隊");
     const date = typeof match.date === "string" ? match.date : "";
     const title = matchSeoTitle(awayName, homeName, date);
-    const description = matchSeoDescription(awayName, homeName, date, match, pick);
-    const url = matchPageUrl(id);
+    const description = matchSeoDescription(awayName, homeName, date, match, pick as Record<string, unknown>);
+    const canonicalSlug = buildMatchSlug(match, matchId);
+    const url = matchPageUrl(canonicalSlug);
+    const consistent = isConsistentMatchForSitemap(pick, snapshot);
 
     return {
       title,
       description,
       alternates: {
-        canonical: `/match/${id}`,
+        canonical: `/match/${canonicalSlug}`,
       },
       openGraph: {
         type: "website",
@@ -66,6 +79,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         description,
         images: [OG_IMAGE_PATH],
       },
+      ...(consistent ? {} : { robots: { index: false, follow: true } }),
     };
   } catch {
     return NOT_FOUND_METADATA;
@@ -74,17 +88,32 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function MatchDetail({ params }: PageProps) {
   const { id } = await params;
+  const matchId = parseMatchIdFromParam(id);
+  if (matchId == null) {
+    return notFound();
+  }
 
   const snapshot = await loadSnapshot();
-  const pick = pickForMatch(snapshot, id);
+  const pick = pickForMatch(snapshot, matchId);
 
   if (!pick) {
     return notFound();
   }
 
-  const match = resolveMatchForPick(pick, snapshot);
+  const match = hydrateMatchTeams(resolveMatchForPick(pick, snapshot), snapshot);
+  if (
+    !match.home_team ||
+    !match.away_team ||
+    !match.home_team.code ||
+    !match.away_team.code ||
+    !match.home_team.full_name ||
+    !match.away_team.full_name
+  ) {
+    return notFound();
+  }
   const awayName = teamFullName(match.away_team, "客隊");
   const homeName = teamFullName(match.home_team, "主隊");
+  const canonicalSlug = buildMatchSlug(match, matchId);
   const eventJsonLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "SportsEvent",
@@ -99,7 +128,7 @@ export default async function MatchDetail({ params }: PageProps) {
       name: awayName,
     },
     eventStatus: matchEventStatus(match.status),
-    url: matchPageUrl(id),
+    url: matchPageUrl(canonicalSlug),
   };
 
   if (typeof match.start_time === "string" && match.start_time.trim()) {

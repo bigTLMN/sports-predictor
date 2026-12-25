@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useI18n } from '@/lib/i18n';
+import { trackEvent } from '@/lib/analytics';
 
 export default function RetentionCta() {
   const { t } = useI18n();
@@ -16,12 +17,18 @@ export default function RetentionCta() {
         <Link
           href="/member/register"
           className="inline-flex items-center rounded-full bg-orange-500 px-4 py-2 text-sm font-black text-black hover:bg-orange-400"
+          onClick={() => {
+            trackEvent({ event: 'member_cta_click', target: 'register' });
+          }}
         >
           {t('cta.register')}
         </Link>
         <Link
           href="/member/login"
           className="inline-flex items-center rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-black text-slate-800 hover:border-orange-400 hover:text-orange-600 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-orange-400 dark:hover:text-orange-300"
+          onClick={() => {
+            trackEvent({ event: 'member_cta_click', target: 'login' });
+          }}
         >
           {t('cta.login')}
         </Link>
@@ -30,12 +37,18 @@ export default function RetentionCta() {
         <Link
           href="/performance"
           className="text-orange-600 hover:text-orange-500 dark:text-orange-400 dark:hover:text-orange-300"
+          onClick={() => {
+            trackEvent({ event: 'cta_click', target: 'performance' });
+          }}
         >
           {t('cta.performance')}
         </Link>
         <Link
           href="/methodology"
           className="text-orange-600 hover:text-orange-500 dark:text-orange-400 dark:hover:text-orange-300"
+          onClick={() => {
+            trackEvent({ event: 'cta_click', target: 'methodology' });
+          }}
         >
           {t('cta.methodology')}
         </Link>

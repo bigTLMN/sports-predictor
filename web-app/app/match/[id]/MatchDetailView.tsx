@@ -1,7 +1,8 @@
 'use client';
 
+import { useEffect } from 'react';
 import Link from 'next/link';
-import { format } from 'date-fns';
+import { formatInTimeZone } from 'date-fns-tz';
 import { useI18n } from '@/lib/i18n';
 import {
   formatSignedLine,
@@ -30,10 +31,16 @@ import Glossary from '@/app/components/Glossary';
 import TermHint from '@/app/components/TermHint';
 import RetentionCta from '@/app/components/RetentionCta';
 import Footer from '@/app/components/Footer';
+import { trackEvent } from '@/lib/analytics';
 
 export default function MatchDetailView({ pick }: { pick: any }) {
   const { t, locale } = useI18n();
   const m = pick.matches;
+  const matchId = pick.match_id;
+
+  useEffect(() => {
+    trackEvent({ event: 'match_analysis_view', match_id: String(matchId) });
+  }, [matchId]);
 
   const spreadHomeLine = pickSpreadHomeLine(m, pick);
   const marketSpread = marketSpreadHomeLine(m);
@@ -88,6 +95,16 @@ export default function MatchDetailView({ pick }: { pick: any }) {
         ? t('detail.watchPick')
         : t('detail.officialPick');
   const etClock = formatMatchTipoffEt(m.start_time, locale);
+  const createdAtDate =
+    pick.created_at == null || pick.created_at === ""
+      ? null
+      : new Date(pick.created_at);
+  const updatedUtcTime =
+    createdAtDate &&
+    Number.isFinite(createdAtDate.getTime()) &&
+    !Number.isNaN(createdAtDate.getTime())
+      ? formatInTimeZone(createdAtDate, "UTC", "HH:mm")
+      : "—";
   const outcomeText = (value: string | null | undefined) => {
     if (value === 'WIN') return t('common.win');
     if (value === 'LOSS') return t('common.loss');
@@ -262,7 +279,7 @@ export default function MatchDetailView({ pick }: { pick: any }) {
                 </span>
               </div>
               <div className="text-sm text-slate-600 dark:text-slate-400 text-center mt-4">
-                {t('detail.updatedUtc', { time: format(new Date(pick.created_at), 'HH:mm') })}
+                {t('detail.updatedUtc', { time: updatedUtcTime })}
               </div>
             </div>
             {facts ? <NumbersCard facts={facts} recCode={recCode} ouPick={pick.ou_pick} withheld={!hasSpreadLine} /> : null}

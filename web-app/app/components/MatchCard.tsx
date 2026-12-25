@@ -21,6 +21,8 @@ import { useI18n } from '@/lib/i18n';
 import { pickSpreadLogic } from '@/lib/pickLocalized';
 import { formatMatchTipoff, formatMatchTipoffEt } from '@/lib/displayTime';
 import { pickStance } from '@/lib/pickStance';
+import { trackEvent } from '@/lib/analytics';
+import { buildMatchSlug } from '@/lib/matchSlug';
 
 interface MatchCardProps {
   pick: any;
@@ -91,17 +93,7 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
     return '-';
   };
 
-  return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.4, delay: index * 0.1 }}
-      className="group relative h-full"
-    >
-      <Link
-        href={hasPrediction ? `/match/${pick.match_id}` : '#'}
-        className={`block h-full ${!hasPrediction && 'cursor-default pointer-events-none'}`}
-      >
+  const cardInner = (
         <div
           className={twMerge(
             'bg-white dark:bg-[#161b22] rounded-2xl shadow-sm border overflow-hidden transition-all relative h-full text-slate-800 dark:text-slate-100',
@@ -394,7 +386,32 @@ export default function MatchCard({ pick, index }: MatchCardProps) {
             </div>
           )}
         </div>
-      </Link>
+  );
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.4, delay: index * 0.1 }}
+      className="group relative h-full"
+    >
+      {hasPrediction ? (
+        <Link
+          href={`/match/${buildMatchSlug(m, pick.match_id)}`}
+          className="block h-full"
+          onClick={() => {
+            trackEvent({
+              event: 'match_card_click',
+              target: 'match_card',
+              match_id: String(pick.match_id),
+            });
+          }}
+        >
+          {cardInner}
+        </Link>
+      ) : (
+        <div className="block h-full">{cardInner}</div>
+      )}
     </motion.div>
   );
 }
