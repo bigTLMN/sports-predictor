@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import { loadSnapshotNode } from '@/lib/snapshotNode.mjs';
 import {
-  loadSnapshot,
   latestTaipeiDate,
   matchesOnTaipeiDate,
   historyPicks,
@@ -34,9 +34,7 @@ function getHomePerformance(snapshot: object) {
   return performance;
 }
 
-// 強制動態渲染，確保每次進來都會重新跑邏輯
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+export const revalidate = 60;
 
 export const metadata: Metadata = {
   alternates: {
@@ -54,7 +52,7 @@ export default async function Home({
   const now = new Date();
   const todayStr = formatInTimeZone(now, 'Asia/Taipei', 'yyyy-MM-dd');
 
-  const snapshot = await loadSnapshot();
+  const snapshot = await loadSnapshotNode();
 
   const dateParam = Array.isArray(params.date)
     ? params.date[0]

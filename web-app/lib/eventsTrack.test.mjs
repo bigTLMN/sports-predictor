@@ -4,6 +4,7 @@ import { describe, it } from "node:test";
 const {
   MAX_EVENT_BODY_BYTES,
   classifyServerTraffic,
+  classifyServerTrafficDetails,
   readCappedEventBody,
   sanitizeEventPayload,
   summarizeEventLines,
@@ -58,6 +59,37 @@ describe("sanitizeEventPayload", () => {
     assert.equal(result.record.path, "/");
   });
 
+  it("normalizes trailing slashes except for the site root", () => {
+    const headers = new Headers();
+    const performance = sanitizeEventPayload(
+      { event: "performance_view", path: "/performance/?utm=1#top" },
+      headers
+    );
+    assert.equal(performance.ok, true);
+    assert.equal(performance.record.path, "/performance");
+
+    const match = sanitizeEventPayload(
+      { event: "match_analysis_view", path: "/match/475/" },
+      headers
+    );
+    assert.equal(match.ok, true);
+    assert.equal(match.record.path, "/match/475");
+
+    const root = sanitizeEventPayload({ event: "date_navigate", path: "/" }, headers);
+    assert.equal(root.ok, true);
+    assert.equal(root.record.path, "/");
+  });
+
+  it("records QA traffic as is_internal with traffic_type qa", () => {
+    const result = sanitizeEventPayload(
+      { event: "performance_view", path: "/performance", traffic_type: "qa", is_internal: true },
+      new Headers({ "user-agent": "Mozilla/5.0" })
+    );
+    assert.equal(result.ok, true);
+    assert.equal(result.record.traffic_type, "qa");
+    assert.equal(result.record.is_internal, true);
+  });
+
   it("drops unknown fields and never stores PII", () => {
     const result = sanitizeEventPayload(
       {
@@ -83,6 +115,7 @@ describe("sanitizeEventPayload", () => {
     assert.equal(result.record.target, "match_card");
     assert.equal(result.record.match_id, "475");
     assert.equal(result.record.traffic_type, "external");
+    assert.equal(result.record.is_internal, false);
     assert.equal(typeof result.record.ts, "string");
     for (const banned of [
       "ip",
@@ -115,11 +148,23 @@ describe("sanitizeEventPayload", () => {
       "/match/2026-12-26-sa-at-ny-12345678",
       "/performance?utm=1#top",
       "/match/475#analysis",
+      "/performance/",
+      "/match/475/",
+      "/methodology/",
+      "/member/",
     ];
     for (const path of allowed) {
       const result = sanitizeEventPayload({ event: "performance_view", path }, headers);
       assert.equal(result.ok, true, path);
     }
+    assert.equal(
+      sanitizeEventPayload({ event: "performance_view", path: "/performance/" }, headers).record.path,
+      "/performance"
+    );
+    assert.equal(
+      sanitizeEventPayload({ event: "performance_view", path: "/match/475/" }, headers).record.path,
+      "/match/475"
+    );
 
     const rejected = [
       "/secret",
@@ -127,7 +172,6 @@ describe("sanitizeEventPayload", () => {
       "/member/register",
       "/match/fan@example.com",
       "/match/foo/bar",
-      "/performance/",
       "/about",
       "https://evil.example/",
       "/PERFORMANCE?utm=1#top",
@@ -315,27 +359,71 @@ describe("classifyServerTraffic", () => {
       classifyServerTraffic("external", new Headers({ "user-agent": "Mozilla/5.0" })),
       "external"
     );
+    assert.deepEqual(
+      classifyServerTrafficDetails("external", new Headers({ "user-agent": "Mozilla/5.0" })),
+      { is_internal: false, traffic_type: "external" }
+    );
   });
 
-  it("returns internal for the X-TMF-Internal header", () => {
+  it("returns qa for X-QA-Traffic and X-TMF-Internal headers", () => {
     assert.equal(
       classifyServerTraffic("external", new Headers({ "X-TMF-Internal": "1" })),
-      "internal"
+      "qa"
     );
     assert.equal(
       classifyServerTraffic("external", new Headers({ "x-tmf-internal": "true" })),
-      "internal"
+      "qa"
+    );
+    assert.equal(
+      classifyServerTraffic("external", new Headers({ "X-QA-Traffic": " 1 " })),
+      "qa"
+    );
+    assert.deepEqual(
+      classifyServerTrafficDetails(
+        { traffic_type: "external" },
+        new Headers({ "x-qa-traffic": "TRUE" })
+      ),
+      { is_internal: true, traffic_type: "qa" }
     );
   });
 
-  it("returns internal when the client marks traffic as internal", () => {
+  it("returns qa when the client marks traffic as qa or internal", () => {
     assert.equal(
       classifyServerTraffic("internal", new Headers({ "user-agent": "Mozilla/5.0" })),
-      "internal"
+      "qa"
+    );
+    assert.equal(
+      classifyServerTraffic("qa", new Headers({ "user-agent": "Mozilla/5.0" })),
+      "qa"
+    );
+    assert.deepEqual(
+      classifyServerTrafficDetails(
+        { traffic_type: "external", is_internal: true },
+        new Headers({ "user-agent": "Mozilla/5.0" })
+      ),
+      { is_internal: true, traffic_type: "qa" }
     );
   });
 
-  it("returns bot for Googlebot, Playwright, and curl user agents", () => {
+  it("returns qa for HeadlessChrome, Playwright, Puppeteer, and curl user agents", () => {
+    for (const userAgent of [
+      "Mozilla/5.0 HeadlessChrome/120.0",
+      "Mozilla/5.0 Playwright/1.40",
+      "Mozilla/5.0 Puppeteer",
+      "curl/8.5.0",
+      "curl",
+      "libcurl/8.5.0",
+      "curlClient/1.0",
+    ]) {
+      assert.deepEqual(
+        classifyServerTrafficDetails("external", new Headers({ "user-agent": userAgent })),
+        { is_internal: true, traffic_type: "qa" },
+        userAgent
+      );
+    }
+  });
+
+  it("returns bot for Googlebot and other search crawlers", () => {
     assert.equal(
       classifyServerTraffic(
         "external",
@@ -343,16 +431,12 @@ describe("classifyServerTraffic", () => {
       ),
       "bot"
     );
-    assert.equal(
-      classifyServerTraffic(
+    assert.deepEqual(
+      classifyServerTrafficDetails(
         "external",
-        new Headers({ "user-agent": "Mozilla/5.0 Playwright/1.40" })
+        new Headers({ "user-agent": "Mozilla/5.0 (compatible; Googlebot/2.1)" })
       ),
-      "bot"
-    );
-    assert.equal(
-      classifyServerTraffic("external", new Headers({ "user-agent": "curl/8.5.0" })),
-      "bot"
+      { is_internal: false, traffic_type: "bot" }
     );
   });
 
@@ -423,23 +507,48 @@ describe("readCappedEventBody", () => {
 });
 
 describe("summarizeEventLines", () => {
-  it("aggregates counts by event and traffic type, excluding internal/bot from external_by_event", () => {
+  it("aggregates counts by event and traffic type, excluding qa/internal/bot from external_by_event", () => {
     const summary = summarizeEventLines([
       JSON.stringify({ event: "match_card_click", traffic_type: "external" }),
       JSON.stringify({ event: "match_card_click", traffic_type: "internal" }),
-      JSON.stringify({ event: "cta_click", traffic_type: "external" }),
+      JSON.stringify({
+        event: "match_card_click",
+        traffic_type: "qa",
+        is_internal: true,
+      }),
+      JSON.stringify({
+        event: "cta_click",
+        traffic_type: "external",
+        is_internal: false,
+      }),
+      JSON.stringify({
+        event: "cta_click",
+        traffic_type: "external",
+        is_internal: true,
+      }),
       JSON.stringify({ event: "performance_view", traffic_type: "bot" }),
       "not-json",
       "",
     ]);
-    assert.equal(summary.by_event.match_card_click, 2);
-    assert.equal(summary.by_event.cta_click, 1);
+    assert.equal(summary.by_event.match_card_click, 3);
+    assert.equal(summary.by_event.cta_click, 2);
     assert.equal(summary.by_event.performance_view, 1);
-    assert.equal(summary.by_traffic_type.external, 2);
+    assert.equal(summary.by_traffic_type.external, 3);
+    assert.equal(summary.by_traffic_type.qa, 1);
     assert.equal(summary.by_traffic_type.internal, 1);
     assert.equal(summary.by_traffic_type.bot, 1);
     assert.equal(summary.external_by_event.match_card_click, 1);
     assert.equal(summary.external_by_event.cta_click, 1);
     assert.equal(summary.external_by_event.performance_view, undefined);
+  });
+
+  it("initializes every traffic type counter to zero", () => {
+    const summary = summarizeEventLines([]);
+    assert.deepEqual(summary.by_traffic_type, {
+      external: 0,
+      qa: 0,
+      internal: 0,
+      bot: 0,
+    });
   });
 });

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { loadSnapshot, historyPicks } from "@/lib/snapshot.mjs";
+import { loadSnapshotNode } from "@/lib/snapshotNode.mjs";
+import { historyPicks } from "@/lib/snapshot.mjs";
 import { calculatePerformance } from "@/lib/performance";
 import {
   jsonLdString,
@@ -47,7 +48,7 @@ export const metadata: Metadata = {
 };
 
 export default async function PerformancePage() {
-  const snapshot = await loadSnapshot();
+  const snapshot = await loadSnapshotNode();
   const picks = historyPicks({
     ...snapshot,
     picks: Array.isArray(snapshot?.picks) ? snapshot.picks : [],

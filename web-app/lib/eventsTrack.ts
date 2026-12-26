@@ -11,7 +11,12 @@ export const EVENT_WHITELIST = [
 ] as const;
 
 export type EventName = (typeof EVENT_WHITELIST)[number];
-export type TrafficType = "external" | "internal" | "bot";
+export type TrafficType = "external" | "qa" | "internal" | "bot";
+
+export type TrafficClassification = {
+  is_internal: boolean;
+  traffic_type: TrafficType;
+};
 
 export type EventRecord = {
   ts: string;
@@ -20,6 +25,7 @@ export type EventRecord = {
   target?: string;
   match_id?: string;
   traffic_type: TrafficType;
+  is_internal: boolean;
 };
 
 export type SanitizeSuccess = { ok: true; record: EventRecord };
@@ -56,8 +62,9 @@ const DATE_TARGET_RE = /^\d{4}-\d{2}-\d{2}$/;
 const MIN_DATE_TARGET_YEAR = 2020;
 const MAX_DATE_TARGET_YEAR = 2035;
 const MAX_PATH_CHARS = 120;
+const QA_UA_RE = /HeadlessChrome|Playwright|Puppeteer|curl/i;
 const BOT_UA_RE =
-  /Googlebot|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|HeadlessChrome|Playwright|Puppeteer|Selenium|curl\/|python-requests|Wget|Go-http-client|node-fetch|undici|bot\b|spider\b|crawler\b/i;
+  /Googlebot|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|Selenium|python-requests|Wget|Go-http-client|node-fetch|undici|bot\b|spider\b|crawler\b/i;
 
 type HeaderSource =
   | Headers
@@ -80,25 +87,60 @@ function readHeader(headers: HeaderSource, name: string): string | null {
   return value == null ? null : String(value);
 }
 
-function isInternalHeader(headers: HeaderSource): boolean {
-  const value = readHeader(headers, "x-tmf-internal");
+function isTruthyFlagHeader(headers: HeaderSource, name: string): boolean {
+  const value = readHeader(headers, name);
   if (value == null) return false;
   const normalized = value.trim().toLowerCase();
   return normalized === "1" || normalized === "true";
+}
+
+function readClientTraffic(client: unknown): {
+  isInternal: boolean;
+  trafficType: string | null;
+} {
+  if (client && typeof client === "object" && !Array.isArray(client)) {
+    const payload = client as Record<string, unknown>;
+    return {
+      isInternal: payload.is_internal === true,
+      trafficType: typeof payload.traffic_type === "string" ? payload.traffic_type : null,
+    };
+  }
+  return {
+    isInternal: false,
+    trafficType: typeof client === "string" ? client : null,
+  };
+}
+
+export function classifyServerTrafficDetails(
+  client: unknown,
+  headers: HeaderSource
+): TrafficClassification {
+  if (isTruthyFlagHeader(headers, "x-qa-traffic") || isTruthyFlagHeader(headers, "x-tmf-internal")) {
+    return { is_internal: true, traffic_type: "qa" };
+  }
+
+  const userAgent = readHeader(headers, "user-agent") ?? "";
+  if (QA_UA_RE.test(userAgent)) {
+    return { is_internal: true, traffic_type: "qa" };
+  }
+
+  const { isInternal, trafficType } = readClientTraffic(client);
+  if (isInternal || trafficType === "qa" || trafficType === "internal") {
+    return { is_internal: true, traffic_type: "qa" };
+  }
+
+  if (trafficType === "bot" || BOT_UA_RE.test(userAgent)) {
+    return { is_internal: false, traffic_type: "bot" };
+  }
+
+  return { is_internal: false, traffic_type: "external" };
 }
 
 export function classifyServerTraffic(
   clientTrafficType: unknown,
   headers: HeaderSource
 ): TrafficType {
-  if (isInternalHeader(headers) || clientTrafficType === "internal") {
-    return "internal";
-  }
-  const userAgent = readHeader(headers, "user-agent") ?? "";
-  if (clientTrafficType === "bot" || BOT_UA_RE.test(userAgent)) {
-    return "bot";
-  }
-  return "external";
+  return classifyServerTrafficDetails(clientTrafficType, headers).traffic_type;
 }
 
 function isSafeMatchId(id: string): boolean {
@@ -117,11 +159,18 @@ function isAllowedPath(path: string): boolean {
   return false;
 }
 
+function normalizeTrailingSlash(path: string): string {
+  if (path.length > 1) {
+    return path.replace(/\/+$/, "") || "/";
+  }
+  return path;
+}
+
 function stripPath(rawPath: unknown): string | null {
   if (typeof rawPath !== "string") return null;
   const withoutHash = rawPath.split("#")[0] ?? "";
   const withoutQuery = withoutHash.split("?")[0] ?? "";
-  const path = withoutQuery.trim();
+  const path = normalizeTrailingSlash(withoutQuery.trim());
   if (!path.startsWith("/")) return null;
   if (path.length > MAX_PATH_CHARS) return null;
   if (!isAllowedPath(path)) return null;
@@ -233,11 +282,13 @@ export function sanitizeEventPayload(raw: unknown, headers: HeaderSource): Sanit
     return { ok: false, status: 400, error: "invalid_path" };
   }
 
+  const classified = classifyServerTrafficDetails(body, headers);
   const record: EventRecord = {
     ts: new Date().toISOString(),
     event: body.event as EventName,
     path,
-    traffic_type: classifyServerTraffic(body.traffic_type, headers),
+    traffic_type: classified.traffic_type,
+    is_internal: classified.is_internal,
   };
 
   const parsedTarget = parseOptionalTarget(body.target);
@@ -255,10 +306,14 @@ export function sanitizeEventPayload(raw: unknown, headers: HeaderSource): Sanit
   return { ok: true, record };
 }
 
+function isTrafficType(value: unknown): value is TrafficType {
+  return value === "external" || value === "qa" || value === "internal" || value === "bot";
+}
+
 export function summarizeEventLines(lines: unknown): EventSummary {
   const summary: EventSummary = {
     by_event: {},
-    by_traffic_type: { external: 0, internal: 0, bot: 0 },
+    by_traffic_type: { external: 0, qa: 0, internal: 0, bot: 0 },
     external_by_event: {},
   };
   if (!Array.isArray(lines)) return summary;
@@ -277,11 +332,11 @@ export function summarizeEventLines(lines: unknown): EventSummary {
     const trafficType = record.traffic_type;
     if (event) {
       summary.by_event[event] = (summary.by_event[event] ?? 0) + 1;
-      if (trafficType === "external") {
+      if (record.is_internal !== true && trafficType === "external") {
         summary.external_by_event[event] = (summary.external_by_event[event] ?? 0) + 1;
       }
     }
-    if (trafficType === "external" || trafficType === "internal" || trafficType === "bot") {
+    if (isTrafficType(trafficType)) {
       summary.by_traffic_type[trafficType] += 1;
     }
   }

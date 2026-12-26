@@ -3,7 +3,7 @@ const DEFAULT_SNAPSHOT_URL =
 
 const EMPTY_SNAPSHOT = { teams: [], matches: [], picks: [] };
 const FRESH_TTL_MS = 60_000;
-const STALE_TTL_MS = 600_000;
+const STALE_TTL_MS = 86_400_000;
 
 let cachedSnapshot = null;
 let cachedEtag = null;
@@ -23,7 +23,7 @@ export function resetSnapshotCache() {
   cacheEpoch += 1;
 }
 
-function normalizeSnapshot(data) {
+export function normalizeSnapshot(data) {
   return {
     teams: data?.teams ?? [],
     matches: data?.matches ?? [],
@@ -35,7 +35,7 @@ function isPlainObject(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
 }
 
-function isValidSnapshotPayload(data) {
+export function isValidSnapshotPayload(data) {
   return (
     isPlainObject(data) &&
     Array.isArray(data.teams) &&
@@ -83,7 +83,11 @@ async function fetchFromUpstream(epoch) {
   const headers = {};
   if (cachedEtag) headers["If-None-Match"] = cachedEtag;
 
-  const res = await fetch(url, { cache: "no-store", headers });
+  const fetchInit = { cache: "no-store", headers };
+  if (typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function") {
+    fetchInit.signal = AbortSignal.timeout(8000);
+  }
+  const res = await fetch(url, fetchInit);
   const now = Date.now();
 
   if (res.status === 304 && cachedSnapshot) {

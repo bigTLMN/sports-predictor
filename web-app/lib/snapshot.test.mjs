@@ -7,10 +7,14 @@ import {
   matchesOnTaipeiDate,
   pickForMatch,
   historyPicks,
+  isValidSnapshotPayload,
   loadSnapshot,
   matchById,
+  normalizeSnapshot,
   resetSnapshotCache,
 } from "./snapshot.mjs";
+
+const STALE_EXPIRE_MS = 60_000 + 86_400_000 + 1;
 
 const helperSnapshot = {
   teams: [],
@@ -39,6 +43,12 @@ describe("snapshot helpers", () => {
     assert.equal(pickForMatch(helperSnapshot, "9"), null);
     assert.deepEqual(historyPicks(helperSnapshot).map((p) => p.match_id), [1]);
     assert.equal(typeof loadSnapshot, "function");
+    assert.equal(isValidSnapshotPayload(helperSnapshot), true);
+    assert.deepEqual(normalizeSnapshot({ teams: null }), {
+      teams: [],
+      matches: [],
+      picks: [],
+    });
   });
 
   it("memoizes pick, match, history, and Taipei date lookups per snapshot object", () => {
@@ -134,7 +144,7 @@ describe("loadSnapshot cache", () => {
     });
 
     const first = await loadSnapshot();
-    now += 660_001;
+    now += STALE_EXPIRE_MS;
     const second = await loadSnapshot();
     assert.equal(fetchCalls.length, 2);
     const secondHeaders = new Headers(fetchCalls[1].init.headers);
@@ -215,7 +225,7 @@ describe("loadSnapshot cache", () => {
     assert.equal(withinStale, first);
     await new Promise((resolve) => setTimeout(resolve, 20));
 
-    now += 600_000;
+    now += 86_400_000;
     const expired = await loadSnapshot();
     assert.deepEqual(expired, { teams: [], matches: [], picks: [] });
 
@@ -230,7 +240,7 @@ describe("loadSnapshot cache", () => {
     });
 
     await loadSnapshot();
-    now += 660_001;
+    now += STALE_EXPIRE_MS;
     const expired = await loadSnapshot();
     assert.deepEqual(expired, { teams: [], matches: [], picks: [] });
   });
@@ -270,12 +280,12 @@ describe("loadSnapshot cache", () => {
     });
 
     await loadSnapshot();
-    now += 660_001;
+    now += STALE_EXPIRE_MS;
     await loadSnapshot();
     await new Promise((resolve) => setTimeout(resolve, 20));
     assert.equal(fetchCalls.length, 2);
 
-    now += 660_001;
+    now += STALE_EXPIRE_MS;
     await loadSnapshot();
     await new Promise((resolve) => setTimeout(resolve, 20));
     assert.equal(fetchCalls.length, 3);
@@ -283,7 +293,7 @@ describe("loadSnapshot cache", () => {
     assert.equal(thirdHeaders.get("If-None-Match"), null);
   });
 
-  it("keeps serving stale cache for a full 10 minutes after the 60s fresh TTL", async () => {
+  it("keeps serving stale cache for a full 24 hours after the 60s fresh TTL", async () => {
     let releaseRefresh;
     const refreshGate = new Promise((resolve) => {
       releaseRefresh = resolve;
@@ -301,6 +311,17 @@ describe("loadSnapshot cache", () => {
 
     const first = await loadSnapshot();
     now += 600_001;
+
+    const tenMinuteStale = await Promise.race([
+      loadSnapshot(),
+      new Promise((_, reject) => {
+        setTimeout(() => reject(new Error("stale return blocked on refresh")), 50);
+      }),
+    ]);
+    assert.equal(tenMinuteStale, first);
+    assert.equal(tenMinuteStale.matches[0].id, 11);
+
+    now += 86_400_000 - 600_000;
 
     const stale = await Promise.race([
       loadSnapshot(),
@@ -334,7 +355,7 @@ describe("loadSnapshot cache", () => {
     assert.equal(afterMalformed.matches[0].id, 11);
     assert.equal(afterMalformed.picks[0].match_id, 11);
 
-    now += 600_000;
+    now += 86_400_000;
     const expired = await loadSnapshot();
     assert.deepEqual(expired, { teams: [], matches: [], picks: [] });
   });
@@ -484,7 +505,7 @@ describe("loadSnapshot cache", () => {
     assert.equal(third, second);
   });
 
-  it("blocks on a refetch after the 60s fresh TTL plus the 10 minute stale TTL", async () => {
+  it("blocks on a refetch after the 60s fresh TTL plus the 24 hour stale TTL", async () => {
     mockFetch((_url, _init, call) => {
       if (call === 1) return jsonResponse(SAMPLE_SNAPSHOT, { headers: { etag: '"v1"' } });
       return jsonResponse(
@@ -497,9 +518,27 @@ describe("loadSnapshot cache", () => {
     });
 
     await loadSnapshot();
-    now += 660_001;
+    now += STALE_EXPIRE_MS;
     const expired = await loadSnapshot();
     assert.equal(fetchCalls.length, 2);
     assert.equal(expired.matches[0].id, 44);
+  });
+
+  it("attaches AbortSignal.timeout when the runtime supports it", async () => {
+    const originalTimeout = AbortSignal.timeout.bind(AbortSignal);
+    const timeoutArgs = [];
+    AbortSignal.timeout = (ms) => {
+      timeoutArgs.push(ms);
+      return originalTimeout(ms);
+    };
+    try {
+      mockFetch(() => jsonResponse(SAMPLE_SNAPSHOT, { headers: { etag: '"v1"' } }));
+      await loadSnapshot();
+      assert.equal(fetchCalls.length, 1);
+      assert.deepEqual(timeoutArgs, [8000]);
+      assert.equal(fetchCalls[0].init.signal instanceof AbortSignal, true);
+    } finally {
+      AbortSignal.timeout = originalTimeout;
+    }
   });
 });
