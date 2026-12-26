@@ -18547,7 +18547,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 2.5,
-      "vegas_total": 233.5,
+      "vegas_total": 232.5,
       "home_team": {
         "code": "UTAH",
         "full_name": "Utah Jazz",
@@ -18597,7 +18597,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": -3.5,
-      "vegas_total": 215.5,
+      "vegas_total": 216.5,
       "home_team": {
         "code": "ORL",
         "full_name": "Orlando Magic",
@@ -18622,7 +18622,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 4.5,
-      "vegas_total": 223.5,
+      "vegas_total": 224.5,
       "home_team": {
         "code": "CHI",
         "full_name": "Chicago Bulls",
@@ -18672,7 +18672,7 @@
       "away_score": 0,
       "period_scores": null,
       "vegas_spread": 9.5,
-      "vegas_total": 220.5,
+      "vegas_total": 221.5,
       "home_team": {
         "code": "LAC",
         "full_name": "LA Clippers",
@@ -114292,7 +114292,7 @@
       "predicted_total": 212.34,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:30:22.553513",
+      "created_at": "2026-12-26T18:00:31.707378",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114437,7 +114437,7 @@
             73
           ]
         },
-        "generated_at": "2026-12-26T17:30:22",
+        "generated_at": "2026-12-26T18:00:31",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -114507,7 +114507,7 @@
       "predicted_total": 225.53,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:30:27.944167",
+      "created_at": "2026-12-26T18:00:39.606500",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114652,7 +114652,7 @@
             53
           ]
         },
-        "generated_at": "2026-12-26T17:30:27",
+        "generated_at": "2026-12-26T18:00:39",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -114713,15 +114713,15 @@
       "spread_logic_zh": "AI 預測 CHI 輸 4.1 分",
       "line_info": "4.5",
       "ou_pick": "UNDER",
-      "ou_line": 223.5,
+      "ou_line": 224.5,
       "ou_confidence": 50.0,
-      "analysis_content": "## The Call\nWe land on CHI at home.\nThe market has CHI at +4.5 (implied margin -4.5, 37% win probability). Our model projects a -4.1 margin for CHI (equivalent line +4.1, 38% to win), a same-convention margin edge of +0.4 points (-4.1 - (-4.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.4-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nCHI is 15-17 (7-9 home, 8-8 away), scoring 116.7 (3rd of 30) and allowing 118.3 (28th of 30) for a -1.6 margin (21st of 30), currently on a W1 run. Last out: L 107-128 at DAL, L 122-128 at MIA, W 143-110 at MIA.\nDET is 19-13, scoring 112.3 (17th of 30) and allowing 108.8 (6th of 30) for a +3.6 margin (6th of 30), on a L1 run. Last out: L 115-118 at BOS, W 127-117 at OKC, L 102-129 at ATL.\nAgainst the number: CHI 20-9 against the spread (69%); 12 over / 17 under; DET 16-13 against the spread (55%); 16 over / 13 under.\nHead to head, CHI is 0-3 in the last 3 meetings with an average margin of -14.0 (most recent 2026-02-21: L 110-126).\n## Schedule & Rest\nCHI comes in with 2 days of rest; DET comes in with 2 days of rest.\nCHI has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 223.5\nTempo check: this season the two offences combine for 229.0 points and the two defences concede 227.1; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 223.5 total points against a line of 223.5, 0.0 points below the number. With totals spreading ±17.9 points around the line, that is a 50% probability of the under; published confidence is 50%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 52%+ confidence they are 61-76; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.4 points (51% cover probability), inside normal line noise.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 CHI。\n市場開 CHI +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 CHI 淨勝 -4.1 分（換算盤口 +4.1、勝率 38%），同口徑淨勝差 +0.4 分（-4.1 − (-4.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.4 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nCHI 戰績 15-17（主 7-9、客 8-8），場均得 116.7（30 隊中第 3）、失 118.3（30 隊中第 28），淨勝 -1.6（30 隊中第 21），目前 W1。近況：客場負 DAL 107-128、客場負 MIA 122-128、客場勝 MIA 143-110。\nDET 戰績 19-13，場均得 112.3（30 隊中第 17）、失 108.8（30 隊中第 6），淨勝 +3.6（30 隊中第 6），目前 L1。近況：客場負 BOS 115-118、客場勝 OKC 127-117、客場負 ATL 102-129。\n對盤口表現：CHI 讓分 20 勝 9 負 (69%)；大分 12 次、小分 17 次；DET 讓分 16 勝 13 負 (55%)；大分 16 次、小分 13 次。\n近 3 次交手 CHI 0 勝 3 負，平均分差 -14.0（最近一次 2026-02-21：負 110-126）。\n## 賽程與休息\nCHI 休了 2 天；DET 休了 2 天。\nCHI 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 223.5\n節奏觀察：本季兩隊進攻合計 229.0 分，防守合計失 227.1 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 223.5，盤口 223.5，低於盤口 0.0 分。以總分相對盤口 ±17.9 分的分佈換算，小分機率 50%；公布信心 50%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 52% 以上的場次 61 勝 76 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.4 分（過盤機率 51%），落在盤口正常波動範圍內。",
+      "analysis_content": "## The Call\nWe land on CHI at home.\nThe market has CHI at +4.5 (implied margin -4.5, 37% win probability). Our model projects a -4.1 margin for CHI (equivalent line +4.1, 38% to win), a same-convention margin edge of +0.4 points (-4.1 - (-4.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.4-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 52%.\n## Season So Far\nCHI is 15-17 (7-9 home, 8-8 away), scoring 116.7 (3rd of 30) and allowing 118.3 (28th of 30) for a -1.6 margin (21st of 30), currently on a W1 run. Last out: L 107-128 at DAL, L 122-128 at MIA, W 143-110 at MIA.\nDET is 19-13, scoring 112.3 (17th of 30) and allowing 108.8 (6th of 30) for a +3.6 margin (6th of 30), on a L1 run. Last out: L 115-118 at BOS, W 127-117 at OKC, L 102-129 at ATL.\nAgainst the number: CHI 20-9 against the spread (69%); 12 over / 17 under; DET 16-13 against the spread (55%); 16 over / 13 under.\nHead to head, CHI is 0-3 in the last 3 meetings with an average margin of -14.0 (most recent 2026-02-21: L 110-126).\n## Schedule & Rest\nCHI comes in with 2 days of rest; DET comes in with 2 days of rest.\nCHI has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 224.5\nTempo check: this season the two offences combine for 229.0 points and the two defences concede 227.1; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 224.5 total points against a line of 224.5, 0.0 points below the number. With totals spreading ±17.9 points around the line, that is a 50% probability of the under; published confidence is 50%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 52%+ confidence they are 61-76; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.4 points (51% cover probability), inside normal line noise.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 CHI。\n市場開 CHI +4.5（市場隱含淨勝 -4.5 分、勝率 37%）；模型預測 CHI 淨勝 -4.1 分（換算盤口 +4.1、勝率 38%），同口徑淨勝差 +0.4 分（-4.1 − (-4.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.4 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（52%）。\n## 本季至今\nCHI 戰績 15-17（主 7-9、客 8-8），場均得 116.7（30 隊中第 3）、失 118.3（30 隊中第 28），淨勝 -1.6（30 隊中第 21），目前 W1。近況：客場負 DAL 107-128、客場負 MIA 122-128、客場勝 MIA 143-110。\nDET 戰績 19-13，場均得 112.3（30 隊中第 17）、失 108.8（30 隊中第 6），淨勝 +3.6（30 隊中第 6），目前 L1。近況：客場負 BOS 115-118、客場勝 OKC 127-117、客場負 ATL 102-129。\n對盤口表現：CHI 讓分 20 勝 9 負 (69%)；大分 12 次、小分 17 次；DET 讓分 16 勝 13 負 (55%)；大分 16 次、小分 13 次。\n近 3 次交手 CHI 0 勝 3 負，平均分差 -14.0（最近一次 2026-02-21：負 110-126）。\n## 賽程與休息\nCHI 休了 2 天；DET 休了 2 天。\nCHI 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 224.5\n節奏觀察：本季兩隊進攻合計 229.0 分，防守合計失 227.1 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 224.5，盤口 224.5，低於盤口 0.0 分。以總分相對盤口 ±17.9 分的分佈換算，小分機率 50%；公布信心 50%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 52% 以上的場次 61 勝 76 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.4 分（過盤機率 51%），落在盤口正常波動範圍內。",
       "predicted_margin": -4.09,
-      "predicted_total": 223.48,
+      "predicted_total": 224.48,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:30:33.347368",
+      "created_at": "2026-12-26T18:00:46.301146",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -114827,8 +114827,8 @@
           "edge": 0.4,
           "market_line": 4.5,
           "model_line": 4.1,
-          "pred_total": 223.5,
-          "total_line": 223.5,
+          "pred_total": 224.5,
+          "total_line": 224.5,
           "total_edge": -0.0,
           "total_is_default": false
         },
@@ -114836,7 +114836,7 @@
           "cover": 0.512,
           "win_model": 0.385,
           "win_market": 0.374,
-          "total": 0.501,
+          "total": 0.5,
           "sigma_spread": 14.0,
           "sigma_total": 17.9,
           "sigma_measured": true
@@ -114866,7 +114866,7 @@
             76
           ]
         },
-        "generated_at": "2026-12-26T17:30:33",
+        "generated_at": "2026-12-26T18:00:46",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -114898,7 +114898,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 4.5,
-        "vegas_total": 223.5,
+        "vegas_total": 224.5,
         "home_team": {
           "code": "CHI",
           "full_name": "Chicago Bulls",
@@ -114934,7 +114934,7 @@
       "predicted_total": 221.66,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:30:38.682165",
+      "created_at": "2026-12-26T18:00:52.645903",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115079,7 +115079,7 @@
             76
           ]
         },
-        "generated_at": "2026-12-26T17:30:38",
+        "generated_at": "2026-12-26T18:00:52",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -115140,15 +115140,15 @@
       "spread_logic_zh": "AI 預測 MEM 贏 9.7 分",
       "line_info": "9.5",
       "ou_pick": "OVER",
-      "ou_line": 220.5,
+      "ou_line": 221.5,
       "ou_confidence": 52.0,
-      "analysis_content": "## The Call\nMEM on the road is the side.\nThe market has MEM at -9.5 (implied margin +9.5, 75% win probability). Our model projects a +9.7 margin for MEM (equivalent line -9.7, 76% to win), a same-convention margin edge of +0.2 points (+9.7 - (+9.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.2-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nMEM is 22-11 (10-8 home, 12-3 away), scoring 115.5 (6th of 30) and allowing 108.4 (5th of 30) for a +7.1 margin (4th of 30), currently on a W2 run. Last out: L 96-105 vs PHX, W 102-90 at NO, W 141-104 vs TOR.\nLAC is 7-23, scoring 108.8 (28th of 30) and allowing 115.6 (23rd of 30) for a -6.8 margin (28th of 30), on a W1 run. Last out: L 124-132 vs IND, L 88-126 vs DEN, W 114-109 vs GS.\nAgainst the number: MEM 20-11 against the spread (65%); 15 over / 16 under; LAC 14-14 against the spread (50%); 13 over / 15 under.\nHead to head, MEM is 2-1 in the last 3 meetings with an average margin of +8.0 (most recent 2026-03-07: L 120-123).\n## Schedule & Rest\nMEM comes in with 2 days of rest; LAC comes in with 2 days of rest.\nLAC has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 220.5\nTempo check: this season the two offences combine for 224.3 points and the two defences concede 224.1; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 220.8 total points against a line of 220.5, 0.3 points above the number. With totals spreading ±17.9 points around the line, that is a 51% probability of the over; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 51%+ confidence they are 69-83; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (51% cover probability), inside normal line noise; laying 9.5 asks MEM to win comfortably, not just win.",
-      "analysis_content_zh": "## 結論\n數字指向 MEM（客場）。\n市場開 MEM -9.5（市場隱含淨勝 +9.5 分、勝率 75%）；模型預測 MEM 淨勝 +9.7 分（換算盤口 -9.7、勝率 76%），同口徑淨勝差 +0.2 分（+9.7 − (+9.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.2 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nMEM 戰績 22-11（主 10-8、客 12-3），場均得 115.5（30 隊中第 6）、失 108.4（30 隊中第 5），淨勝 +7.1（30 隊中第 4），目前 W2。近況：主場負 PHX 96-105、客場勝 NO 102-90、主場勝 TOR 141-104。\nLAC 戰績 7-23，場均得 108.8（30 隊中第 28）、失 115.6（30 隊中第 23），淨勝 -6.8（30 隊中第 28），目前 W1。近況：主場負 IND 124-132、主場負 DEN 88-126、主場勝 GS 114-109。\n對盤口表現：MEM 讓分 20 勝 11 負 (65%)；大分 15 次、小分 16 次；LAC 讓分 14 勝 14 負 (50%)；大分 13 次、小分 15 次。\n近 3 次交手 MEM 2 勝 1 負，平均分差 +8.0（最近一次 2026-03-07：負 120-123）。\n## 賽程與休息\nMEM 休了 2 天；LAC 休了 2 天。\nLAC 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 220.5\n節奏觀察：本季兩隊進攻合計 224.3 分，防守合計失 224.1 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 220.8，盤口 220.5，高於盤口 0.3 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 51% 以上的場次 69 勝 83 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 51%），落在盤口正常波動範圍內；讓 9.5 分代表 MEM 不只要贏，還要贏得輕鬆。",
+      "analysis_content": "## The Call\nMEM on the road is the side.\nThe market has MEM at -9.5 (implied margin +9.5, 75% win probability). Our model projects a +9.7 margin for MEM (equivalent line -9.7, 76% to win), a same-convention margin edge of +0.2 points (+9.7 - (+9.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.2-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nMEM is 22-11 (10-8 home, 12-3 away), scoring 115.5 (6th of 30) and allowing 108.4 (5th of 30) for a +7.1 margin (4th of 30), currently on a W2 run. Last out: L 96-105 vs PHX, W 102-90 at NO, W 141-104 vs TOR.\nLAC is 7-23, scoring 108.8 (28th of 30) and allowing 115.6 (23rd of 30) for a -6.8 margin (28th of 30), on a W1 run. Last out: L 124-132 vs IND, L 88-126 vs DEN, W 114-109 vs GS.\nAgainst the number: MEM 20-11 against the spread (65%); 15 over / 16 under; LAC 14-14 against the spread (50%); 13 over / 15 under.\nHead to head, MEM is 2-1 in the last 3 meetings with an average margin of +8.0 (most recent 2026-03-07: L 120-123).\n## Schedule & Rest\nMEM comes in with 2 days of rest; LAC comes in with 2 days of rest.\nLAC has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 221.5\nTempo check: this season the two offences combine for 224.3 points and the two defences concede 224.1; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 221.8 total points against a line of 221.5, 0.3 points above the number. With totals spreading ±17.9 points around the line, that is a 51% probability of the over; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 51%+ confidence they are 69-83; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (51% cover probability), inside normal line noise; laying 9.5 asks MEM to win comfortably, not just win.",
+      "analysis_content_zh": "## 結論\n數字指向 MEM（客場）。\n市場開 MEM -9.5（市場隱含淨勝 +9.5 分、勝率 75%）；模型預測 MEM 淨勝 +9.7 分（換算盤口 -9.7、勝率 76%），同口徑淨勝差 +0.2 分（+9.7 − (+9.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.2 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nMEM 戰績 22-11（主 10-8、客 12-3），場均得 115.5（30 隊中第 6）、失 108.4（30 隊中第 5），淨勝 +7.1（30 隊中第 4），目前 W2。近況：主場負 PHX 96-105、客場勝 NO 102-90、主場勝 TOR 141-104。\nLAC 戰績 7-23，場均得 108.8（30 隊中第 28）、失 115.6（30 隊中第 23），淨勝 -6.8（30 隊中第 28），目前 W1。近況：主場負 IND 124-132、主場負 DEN 88-126、主場勝 GS 114-109。\n對盤口表現：MEM 讓分 20 勝 11 負 (65%)；大分 15 次、小分 16 次；LAC 讓分 14 勝 14 負 (50%)；大分 13 次、小分 15 次。\n近 3 次交手 MEM 2 勝 1 負，平均分差 +8.0（最近一次 2026-03-07：負 120-123）。\n## 賽程與休息\nMEM 休了 2 天；LAC 休了 2 天。\nLAC 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 221.5\n節奏觀察：本季兩隊進攻合計 224.3 分，防守合計失 224.1 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 221.8，盤口 221.5，高於盤口 0.3 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 51% 以上的場次 69 勝 83 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 51%），落在盤口正常波動範圍內；讓 9.5 分代表 MEM 不只要贏，還要贏得輕鬆。",
       "predicted_margin": 9.73,
-      "predicted_total": 220.76,
+      "predicted_total": 221.77,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:30:44.084285",
+      "created_at": "2026-12-26T18:00:59.435271",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115254,8 +115254,8 @@
           "edge": 0.2,
           "market_line": -9.5,
           "model_line": -9.7,
-          "pred_total": 220.8,
-          "total_line": 220.5,
+          "pred_total": 221.8,
+          "total_line": 221.5,
           "total_edge": 0.3,
           "total_is_default": false
         },
@@ -115293,7 +115293,7 @@
             83
           ]
         },
-        "generated_at": "2026-12-26T17:30:44",
+        "generated_at": "2026-12-26T18:00:59",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -115327,7 +115327,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 9.5,
-        "vegas_total": 220.5,
+        "vegas_total": 221.5,
         "home_team": {
           "code": "LAC",
           "full_name": "LA Clippers",
@@ -115355,15 +115355,15 @@
       "spread_logic_zh": "AI 預測 ORL 贏 3.7 分",
       "line_info": "-3.5",
       "ou_pick": "OVER",
-      "ou_line": 215.5,
+      "ou_line": 216.5,
       "ou_confidence": 57.0,
-      "analysis_content": "## The Call\nThe number says ORL, at home.\nThe market has ORL at -3.5 (implied margin +3.5, 60% win probability). Our model projects a +3.7 margin for ORL (equivalent line -3.7, 60% to win), a same-convention margin edge of +0.2 points (+3.7 - (+3.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.2-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nORL is 16-14 (4-9 home, 12-5 away), scoring 110.5 (23rd of 30) and allowing 109.4 (8th of 30) for a +1.0 margin (14th of 30), currently on a L1 run. Last out: L 91-99 at ATL, W 136-103 vs SAC, L 114-129 vs CHA.\nTOR is 12-20, scoring 112.0 (18th of 30) and allowing 113.2 (17th of 30) for a -1.2 margin (18th of 30), on a L2 run. Last out: W 108-106 vs HOU, L 102-109 at WSH, L 104-141 at MEM.\nAgainst the number: ORL 14-14 against the spread (50%); 13 over / 15 under; TOR 13-16 against the spread (45%); 15 over / 14 under.\nHead to head, ORL is 1-2 in the last 3 meetings with an average margin of -14.3 (most recent 2026-03-29: L 87-139).\n## Schedule & Rest\nORL comes in with 2 days of rest; TOR comes in with 2 days of rest.\nORL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 215.5\nTempo check: this season the two offences combine for 222.5 points and the two defences concede 222.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 216.4 total points against a line of 215.5, 0.9 points above the number. With totals spreading ±17.9 points around the line, that is a 52% probability of the over; published confidence is 57%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 51%+ confidence they are 69-83; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (51% cover probability), inside normal line noise.",
-      "analysis_content_zh": "## 結論\n本場站 主場的 ORL。\n市場開 ORL -3.5（市場隱含淨勝 +3.5 分、勝率 60%）；模型預測 ORL 淨勝 +3.7 分（換算盤口 -3.7、勝率 60%），同口徑淨勝差 +0.2 分（+3.7 − (+3.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.2 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nORL 戰績 16-14（主 4-9、客 12-5），場均得 110.5（30 隊中第 23）、失 109.4（30 隊中第 8），淨勝 +1.0（30 隊中第 14），目前 L1。近況：客場負 ATL 91-99、主場勝 SAC 136-103、主場負 CHA 114-129。\nTOR 戰績 12-20，場均得 112.0（30 隊中第 18）、失 113.2（30 隊中第 17），淨勝 -1.2（30 隊中第 18），目前 L2。近況：主場勝 HOU 108-106、客場負 WSH 102-109、客場負 MEM 104-141。\n對盤口表現：ORL 讓分 14 勝 14 負 (50%)；大分 13 次、小分 15 次；TOR 讓分 13 勝 16 負 (45%)；大分 15 次、小分 14 次。\n近 3 次交手 ORL 1 勝 2 負，平均分差 -14.3（最近一次 2026-03-29：負 87-139）。\n## 賽程與休息\nORL 休了 2 天；TOR 休了 2 天。\nORL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 215.5\n節奏觀察：本季兩隊進攻合計 222.5 分，防守合計失 222.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 216.4，盤口 215.5，高於盤口 0.9 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 52%；公布信心 57%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 51% 以上的場次 69 勝 83 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 51%），落在盤口正常波動範圍內。",
+      "analysis_content": "## The Call\nThe number says ORL, at home.\nThe market has ORL at -3.5 (implied margin +3.5, 60% win probability). Our model projects a +3.7 margin for ORL (equivalent line -3.7, 60% to win), a same-convention margin edge of +0.2 points (+3.7 - (+3.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.2-point edge is a 51% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nORL is 16-14 (4-9 home, 12-5 away), scoring 110.5 (23rd of 30) and allowing 109.4 (8th of 30) for a +1.0 margin (14th of 30), currently on a L1 run. Last out: L 91-99 at ATL, W 136-103 vs SAC, L 114-129 vs CHA.\nTOR is 12-20, scoring 112.0 (18th of 30) and allowing 113.2 (17th of 30) for a -1.2 margin (18th of 30), on a L2 run. Last out: W 108-106 vs HOU, L 102-109 at WSH, L 104-141 at MEM.\nAgainst the number: ORL 14-14 against the spread (50%); 13 over / 15 under; TOR 13-16 against the spread (45%); 15 over / 14 under.\nHead to head, ORL is 1-2 in the last 3 meetings with an average margin of -14.3 (most recent 2026-03-29: L 87-139).\n## Schedule & Rest\nORL comes in with 2 days of rest; TOR comes in with 2 days of rest.\nORL has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: OVER 216.5\nTempo check: this season the two offences combine for 222.5 points and the two defences concede 222.7; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 217.4 total points against a line of 216.5, 0.9 points above the number. With totals spreading ±17.9 points around the line, that is a 52% probability of the over; published confidence is 57%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 51%+ confidence they are 69-83; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (51% cover probability), inside normal line noise.",
+      "analysis_content_zh": "## 結論\n本場站 主場的 ORL。\n市場開 ORL -3.5（市場隱含淨勝 +3.5 分、勝率 60%）；模型預測 ORL 淨勝 +3.7 分（換算盤口 -3.7、勝率 60%），同口徑淨勝差 +0.2 分（+3.7 − (+3.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.2 分的優勢等於 51% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nORL 戰績 16-14（主 4-9、客 12-5），場均得 110.5（30 隊中第 23）、失 109.4（30 隊中第 8），淨勝 +1.0（30 隊中第 14），目前 L1。近況：客場負 ATL 91-99、主場勝 SAC 136-103、主場負 CHA 114-129。\nTOR 戰績 12-20，場均得 112.0（30 隊中第 18）、失 113.2（30 隊中第 17），淨勝 -1.2（30 隊中第 18），目前 L2。近況：主場勝 HOU 108-106、客場負 WSH 102-109、客場負 MEM 104-141。\n對盤口表現：ORL 讓分 14 勝 14 負 (50%)；大分 13 次、小分 15 次；TOR 讓分 13 勝 16 負 (45%)；大分 15 次、小分 14 次。\n近 3 次交手 ORL 1 勝 2 負，平均分差 -14.3（最近一次 2026-03-29：負 87-139）。\n## 賽程與休息\nORL 休了 2 天；TOR 休了 2 天。\nORL 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：大分 216.5\n節奏觀察：本季兩隊進攻合計 222.5 分，防守合計失 222.7 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 217.4，盤口 216.5，高於盤口 0.9 分。以總分相對盤口 ±17.9 分的分佈換算，大分機率 52%；公布信心 57%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 51% 以上的場次 69 勝 83 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 51%），落在盤口正常波動範圍內。",
       "predicted_margin": 3.69,
-      "predicted_total": 216.42,
+      "predicted_total": 217.42,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:30:49.518259",
+      "created_at": "2026-12-26T18:01:06.168140",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115469,8 +115469,8 @@
           "edge": 0.2,
           "market_line": -3.5,
           "model_line": -3.7,
-          "pred_total": 216.4,
-          "total_line": 215.5,
+          "pred_total": 217.4,
+          "total_line": 216.5,
           "total_edge": 0.9,
           "total_is_default": false
         },
@@ -115508,7 +115508,7 @@
             83
           ]
         },
-        "generated_at": "2026-12-26T17:30:49",
+        "generated_at": "2026-12-26T18:01:06",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -115544,7 +115544,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": -3.5,
-        "vegas_total": 215.5,
+        "vegas_total": 216.5,
         "home_team": {
           "code": "ORL",
           "full_name": "Orlando Magic",
@@ -115787,15 +115787,15 @@
       "spread_logic_zh": "AI 預測 UTAH 輸 2.3 分",
       "line_info": "2.5",
       "ou_pick": "UNDER",
-      "ou_line": 233.5,
+      "ou_line": 232.5,
       "ou_confidence": 52.0,
-      "analysis_content": "## The Call\nThe number says UTAH, at home.\nThe market has UTAH at +2.5 (implied margin -2.5, 43% win probability). Our model projects a -2.3 margin for UTAH (equivalent line +2.3, 43% to win), a same-convention margin edge of +0.2 points (-2.3 - (-2.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.2-point edge is a 50% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nUTAH is 9-23 (3-12 home, 6-11 away), scoring 111.6 (21st of 30) and allowing 117.3 (25th of 30) for a -5.7 margin (25th of 30), currently on a W1 run. Last out: L 129-144 at BOS, L 115-119 at CLE, W 127-114 at NY.\nIND is 13-18, scoring 114.2 (11th of 30) and allowing 113.2 (16th of 30) for a +1.0 margin (15th of 30), on a W1 run. Last out: W 132-124 at LAC, L 108-109 at LAL, W 111-82 at PHX.\nAgainst the number: UTAH 15-15 against the spread (50%); 15 over / 15 under; IND 17-12 against the spread (59%); 12 over / 17 under.\nHead to head, UTAH is 2-1 in the last 3 meetings with an average margin of +1.7 (most recent 2026-02-03: W 131-122).\n## Schedule & Rest\nUTAH comes in with 2 days of rest; IND comes in with 2 days of rest.\nUTAH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 233.5\nTempo check: this season the two offences combine for 225.8 points and the two defences concede 230.5; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 233.2 total points against a line of 233.5, 0.3 points below the number. With totals spreading ±17.9 points around the line, that is a 51% probability of the under; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 51%+ confidence they are 69-83; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (50% cover probability), inside normal line noise.",
-      "analysis_content_zh": "## 結論\n結論落在主場作戰的 UTAH。\n市場開 UTAH +2.5（市場隱含淨勝 -2.5 分、勝率 43%）；模型預測 UTAH 淨勝 -2.3 分（換算盤口 +2.3、勝率 43%），同口徑淨勝差 +0.2 分（-2.3 − (-2.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.2 分的優勢等於 50% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nUTAH 戰績 9-23（主 3-12、客 6-11），場均得 111.6（30 隊中第 21）、失 117.3（30 隊中第 25），淨勝 -5.7（30 隊中第 25），目前 W1。近況：客場負 BOS 129-144、客場負 CLE 115-119、客場勝 NY 127-114。\nIND 戰績 13-18，場均得 114.2（30 隊中第 11）、失 113.2（30 隊中第 16），淨勝 +1.0（30 隊中第 15），目前 W1。近況：客場勝 LAC 132-124、客場負 LAL 108-109、客場勝 PHX 111-82。\n對盤口表現：UTAH 讓分 15 勝 15 負 (50%)；大分 15 次、小分 15 次；IND 讓分 17 勝 12 負 (59%)；大分 12 次、小分 17 次。\n近 3 次交手 UTAH 2 勝 1 負，平均分差 +1.7（最近一次 2026-02-03：勝 131-122）。\n## 賽程與休息\nUTAH 休了 2 天；IND 休了 2 天。\nUTAH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 233.5\n節奏觀察：本季兩隊進攻合計 225.8 分，防守合計失 230.5 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 233.2，盤口 233.5，低於盤口 0.3 分。以總分相對盤口 ±17.9 分的分佈換算，小分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 51% 以上的場次 69 勝 83 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 50%），落在盤口正常波動範圍內。",
+      "analysis_content": "## The Call\nThe number says UTAH, at home.\nThe market has UTAH at +2.5 (implied margin -2.5, 43% win probability). Our model projects a -2.3 margin for UTAH (equivalent line +2.3, 43% to win), a same-convention margin edge of +0.2 points (-2.3 - (-2.5)), in favour of the cover.\nUsing the typical spread of results measured from 444 games this season, a 0.2-point edge is a 50% chance of covering; break-even at standard -110 pricing is 52.4%.\nConfidence is modest at 51%.\n## Season So Far\nUTAH is 9-23 (3-12 home, 6-11 away), scoring 111.6 (21st of 30) and allowing 117.3 (25th of 30) for a -5.7 margin (25th of 30), currently on a W1 run. Last out: L 129-144 at BOS, L 115-119 at CLE, W 127-114 at NY.\nIND is 13-18, scoring 114.2 (11th of 30) and allowing 113.2 (16th of 30) for a +1.0 margin (15th of 30), on a W1 run. Last out: W 132-124 at LAC, L 108-109 at LAL, W 111-82 at PHX.\nAgainst the number: UTAH 15-15 against the spread (50%); 15 over / 15 under; IND 17-12 against the spread (59%); 12 over / 17 under.\nHead to head, UTAH is 2-1 in the last 3 meetings with an average margin of +1.7 (most recent 2026-02-03: W 131-122).\n## Schedule & Rest\nUTAH comes in with 2 days of rest; IND comes in with 2 days of rest.\nUTAH has the floor. Home teams have outscored visitors by +2.0 per game and won 55% of games over the last 3 seasons (n = 4,161); that is already priced into the line, so it does not move our number on its own.\n## Total: UNDER 232.5\nTempo check: this season the two offences combine for 225.8 points and the two defences concede 230.5; the league-wide average total over the last 3 seasons is 227.9.\nThe model projects 232.2 total points against a line of 232.5, 0.3 points below the number. With totals spreading ±17.9 points around the line, that is a 51% probability of the under; published confidence is 52%.\n## Model Track Record\nThis season, published spread picks are 74-85 (47%); at 51%+ confidence they are 69-83; totals are 240-212 (53%).\n## What Could Go Wrong\nHonest caveats: the edge is only 0.2 points (50% cover probability), inside normal line noise.",
+      "analysis_content_zh": "## 結論\n結論落在主場作戰的 UTAH。\n市場開 UTAH +2.5（市場隱含淨勝 -2.5 分、勝率 43%）；模型預測 UTAH 淨勝 -2.3 分（換算盤口 +2.3、勝率 43%），同口徑淨勝差 +0.2 分（-2.3 − (-2.5)），有利於過盤。\n依本季 444 場實際結果量得的典型分差換算，0.2 分的優勢等於 50% 的過盤機率；一般 -110 賠率的損益兩平點是 52.4%。\n信心偏低（51%）。\n## 本季至今\nUTAH 戰績 9-23（主 3-12、客 6-11），場均得 111.6（30 隊中第 21）、失 117.3（30 隊中第 25），淨勝 -5.7（30 隊中第 25），目前 W1。近況：客場負 BOS 129-144、客場負 CLE 115-119、客場勝 NY 127-114。\nIND 戰績 13-18，場均得 114.2（30 隊中第 11）、失 113.2（30 隊中第 16），淨勝 +1.0（30 隊中第 15），目前 W1。近況：客場勝 LAC 132-124、客場負 LAL 108-109、客場勝 PHX 111-82。\n對盤口表現：UTAH 讓分 15 勝 15 負 (50%)；大分 15 次、小分 15 次；IND 讓分 17 勝 12 負 (59%)；大分 12 次、小分 17 次。\n近 3 次交手 UTAH 2 勝 1 負，平均分差 +1.7（最近一次 2026-02-03：勝 131-122）。\n## 賽程與休息\nUTAH 休了 2 天；IND 休了 2 天。\nUTAH 坐擁主場。近 3 季主隊平均淨勝 +2.0 分、勝率 55%（樣本 4,161 場）；這已反映在盤口裡，不會單獨改變我們的數字。\n## 大小分：小分 232.5\n節奏觀察：本季兩隊進攻合計 225.8 分，防守合計失 230.5 分；近 3 季聯盟平均總分 227.9。\n模型預測總分 232.2，盤口 232.5，低於盤口 0.3 分。以總分相對盤口 ±17.9 分的分佈換算，小分機率 51%；公布信心 52%。\n## 模型本季戰績\n本季至今，已發佈讓分 74 勝 85 負（47%）；信心 51% 以上的場次 69 勝 83 負；大小分 240 勝 212 負（53%）。\n## 風險\n坦白說：優勢只有 0.2 分（過盤機率 50%），落在盤口正常波動範圍內。",
       "predicted_margin": -2.35,
-      "predicted_total": 233.23,
+      "predicted_total": 232.23,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:00.244965",
+      "created_at": "2026-12-26T18:01:12.896768",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -115901,8 +115901,8 @@
           "edge": 0.2,
           "market_line": 2.5,
           "model_line": 2.3,
-          "pred_total": 233.2,
-          "total_line": 233.5,
+          "pred_total": 232.2,
+          "total_line": 232.5,
           "total_edge": -0.3,
           "total_is_default": false
         },
@@ -115940,7 +115940,7 @@
             83
           ]
         },
-        "generated_at": "2026-12-26T17:31:00",
+        "generated_at": "2026-12-26T18:01:12",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "nba_official_pdf",
@@ -115973,7 +115973,7 @@
         "away_score": 0,
         "period_scores": null,
         "vegas_spread": 2.5,
-        "vegas_total": 233.5,
+        "vegas_total": 232.5,
         "home_team": {
           "code": "UTAH",
           "full_name": "Utah Jazz",
@@ -116009,7 +116009,7 @@
       "predicted_total": 230.39,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:13.230757",
+      "created_at": "2026-12-26T18:01:28.567543",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -116154,7 +116154,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-26T17:31:13",
+        "generated_at": "2026-12-26T18:01:28",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -116210,7 +116210,7 @@
       "predicted_total": 234.03,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:18.682709",
+      "created_at": "2026-12-26T18:01:35.746806",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -116355,7 +116355,7 @@
             1
           ]
         },
-        "generated_at": "2026-12-26T17:31:18",
+        "generated_at": "2026-12-26T18:01:35",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -116411,7 +116411,7 @@
       "predicted_total": 219.41,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:24.044720",
+      "created_at": "2026-12-26T18:01:42.372797",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -116556,7 +116556,7 @@
             25
           ]
         },
-        "generated_at": "2026-12-26T17:31:24",
+        "generated_at": "2026-12-26T18:01:42",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -116612,7 +116612,7 @@
       "predicted_total": 215.95,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:29.406267",
+      "created_at": "2026-12-26T18:01:48.723393",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -116757,7 +116757,7 @@
             63
           ]
         },
-        "generated_at": "2026-12-26T17:31:29",
+        "generated_at": "2026-12-26T18:01:48",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -116813,7 +116813,7 @@
       "predicted_total": 221.07,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:34.877194",
+      "created_at": "2026-12-26T18:01:54.964619",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -116958,7 +116958,7 @@
             16
           ]
         },
-        "generated_at": "2026-12-26T17:31:34",
+        "generated_at": "2026-12-26T18:01:54",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -117014,7 +117014,7 @@
       "predicted_total": 225.32,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:40.393814",
+      "created_at": "2026-12-26T18:02:01.765599",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -117159,7 +117159,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-26T17:31:40",
+        "generated_at": "2026-12-26T18:02:01",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -117215,7 +117215,7 @@
       "predicted_total": 236.85,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:45.771903",
+      "created_at": "2026-12-26T18:02:08.201943",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -117360,7 +117360,7 @@
             61
           ]
         },
-        "generated_at": "2026-12-26T17:31:45",
+        "generated_at": "2026-12-26T18:02:08",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -117416,7 +117416,7 @@
       "predicted_total": 221.66,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:51.182959",
+      "created_at": "2026-12-26T18:02:14.583593",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -117561,7 +117561,7 @@
             12
           ]
         },
-        "generated_at": "2026-12-26T17:31:51",
+        "generated_at": "2026-12-26T18:02:14",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -117617,7 +117617,7 @@
       "predicted_total": 242.38,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:31:56.834233",
+      "created_at": "2026-12-26T18:02:21.424968",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -117762,7 +117762,7 @@
             43
           ]
         },
-        "generated_at": "2026-12-26T17:31:56",
+        "generated_at": "2026-12-26T18:02:21",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -117818,7 +117818,7 @@
       "predicted_total": 228.19,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:32:02.235536",
+      "created_at": "2026-12-26T18:02:28.101453",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -117963,7 +117963,7 @@
             76
           ]
         },
-        "generated_at": "2026-12-26T17:32:02",
+        "generated_at": "2026-12-26T18:02:28",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -118019,7 +118019,7 @@
       "predicted_total": 217.17,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:32:07.613043",
+      "created_at": "2026-12-26T18:02:34.727217",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -118164,7 +118164,7 @@
             0
           ]
         },
-        "generated_at": "2026-12-26T17:32:07",
+        "generated_at": "2026-12-26T18:02:34",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
@@ -118220,7 +118220,7 @@
       "predicted_total": 216.96,
       "spread_outcome": null,
       "total_outcome": null,
-      "created_at": "2026-12-26T17:32:13.066805",
+      "created_at": "2026-12-26T18:02:41.100265",
       "analysis_facts": {
         "profile_games": 0,
         "profile_through": null,
@@ -118365,7 +118365,7 @@
             32
           ]
         },
-        "generated_at": "2026-12-26T17:32:13",
+        "generated_at": "2026-12-26T18:02:41",
         "bplus": {
           "model_version": "bplus_r31b_v1",
           "injury_source": "fallback_unavailable",
